@@ -1,0 +1,392 @@
+{
+ "pack": "openkit-smithy-forge-b1",
+ "title": "Blacksmith & Forge Workshop",
+ "license": "CC0-1.0",
+ "units": "metres (1 unit = 1 m)",
+ "up": "Y (GLB and FBX)",
+ "engine_status": "3D ENGINE HOLD",
+ "engine_status_note": "Not yet engine tested. Local geometry, GLB, FBX, UV, pivot, scale and file checks passed.",
+ "formats": {
+  "glb": "glTF 2.0 binary, textures embedded",
+  "fbx": "binary FBX 7.4, Y-up, UnitScaleFactor 100, textures referenced as ../tex/<file>.png"
+ },
+ "materials_mode": "max three slots per mesh: Primary, Secondary, Accent",
+ "colliders": "colliders.json",
+ "assets": [
+  {
+   "name": "smithy_forge_hearth",
+   "files": {
+    "glb": "glb/smithy_forge_hearth.glb",
+    "fbx": "fbx/smithy_forge_hearth.fbx"
+   },
+   "tris": 3250,
+   "nodes": {
+    "smithy_forge_hearth": 2162,
+    "smithy_forge_hearth_hood": 1088
+   },
+   "size_xyz_m": [
+    2.0,
+    3.598,
+    1.36
+   ],
+   "bounds_min_m": [
+    -1.0,
+    0.0,
+    -0.68
+   ],
+   "bounds_max_m": [
+    1.0,
+    3.598,
+    0.68
+   ],
+   "materials": {
+    "Primary": "stone",
+    "Secondary": "ember",
+    "Accent": "iron"
+   },
+   "pivot": "bottom centre (x/z centred, lowest point at y = 0)",
+   "category": "architectural",
+   "budget": 3500,
+   "facing_raw_frame": "firebox arch and fire face +Z; tuyere on −X",
+   "desc": "Coursed stone forge hearth with a nine-stone arched firebox, a recessed ember bed behind a stone sill and iron fire-bar, a chamfered hearth table, and an iron tuyere pipe on the left (−X) side for a bellows. Above it, a chimney breast, two iron canopy posts, an iron hood lip, a tapered stone hood with two weathering bands, and a flue stack with an open iron collar. Body and hood are separate mesh nodes."
+  },
+  {
+   "name": "smithy_chimney_wall",
+   "files": {
+    "glb": "glb/smithy_chimney_wall.glb",
+    "fbx": "fbx/smithy_chimney_wall.fbx"
+   },
+   "tris": 3412,
+   "nodes": {
+    "smithy_chimney_wall": 3412
+   },
+   "size_xyz_m": [
+    4.0,
+    4.08,
+    0.86
+   ],
+   "bounds_min_m": [
+    -2.0,
+    0.0,
+    -0.43
+   ],
+   "bounds_max_m": [
+    2.0,
+    4.08,
+    0.43
+   ],
+   "materials": {
+    "Primary": "stone",
+    "Secondary": "timber",
+    "Accent": "iron"
+   },
+   "pivot": "bottom centre (x/z centred, lowest point at y = 0)",
+   "category": "architectural",
+   "budget": 3500,
+   "facing_raw_frame": "masonry face, breast and beams face +Z; the −Z face is the plain core",
+   "desc": "Kit wall segment, 4.0 m wide and 3.2 m high, 0.5 m thick at the core, with running-bond ashlar on the front face, a plinth course, coping stones, a projecting chimney breast that steps back at a sloped weathering into a flue relief, and a flue stack with a cap and an open iron collar above the wall top. Two timber header beams sit on stone corbels either side of the breast, each with two iron straps."
+  },
+  {
+   "name": "smithy_anvil_stump",
+   "files": {
+    "glb": "glb/smithy_anvil_stump.glb",
+    "fbx": "fbx/smithy_anvil_stump.fbx"
+   },
+   "tris": 1460,
+   "nodes": {
+    "smithy_anvil_stump": 1460
+   },
+   "size_xyz_m": [
+    0.818,
+    0.835,
+    0.678
+   ],
+   "bounds_min_m": [
+    -0.4091,
+    0.0,
+    -0.339
+   ],
+   "bounds_max_m": [
+    0.4091,
+    0.835,
+    0.339
+   ],
+   "materials": {
+    "Primary": "timber",
+    "Secondary": "iron",
+    "Accent": "steel"
+   },
+   "pivot": "bottom centre (x/z centred, lowest point at y = 0)",
+   "category": "prop",
+   "budget": 2500,
+   "facing_raw_frame": "horn toward −X, heel toward +X",
+   "desc": "Horn-and-heel anvil (iron body, steel face, step, tapered horn, a hardy-hole plug in the heel) on four feet and a foot plate, held to a flared oak stump by two iron straps that run down the stump to the upper hoop, with bolt heads. The stump has two iron hoops."
+  },
+  {
+   "name": "smithy_quench_trough",
+   "files": {
+    "glb": "glb/smithy_quench_trough.glb",
+    "fbx": "fbx/smithy_quench_trough.fbx"
+   },
+   "tris": 1584,
+   "nodes": {
+    "smithy_quench_trough": 1584
+   },
+   "size_xyz_m": [
+    1.36,
+    0.645,
+    0.66
+   ],
+   "bounds_min_m": [
+    -0.68,
+    0.0,
+    -0.33
+   ],
+   "bounds_max_m": [
+    0.68,
+    0.645,
+    0.33
+   ],
+   "materials": {
+    "Primary": "timber",
+    "Secondary": "water",
+    "Accent": "iron"
+   },
+   "pivot": "bottom centre (x/z centred, lowest point at y = 0)",
+   "category": "prop",
+   "budget": 2500,
+   "facing_raw_frame": "long sides face ±Z; ring handles on ±X",
+   "desc": "Plank-built timber quench trough on two sled feet, with rim caps, two iron bands with rivet heads, iron angle irons on the four corners, iron ring handles on both ends, and a water surface about 10 cm below the rim."
+  },
+  {
+   "name": "smithy_bellows_stand",
+   "files": {
+    "glb": "glb/smithy_bellows_stand.glb",
+    "fbx": "fbx/smithy_bellows_stand.fbx"
+   },
+   "tris": 2072,
+   "nodes": {
+    "smithy_bellows_stand": 2072
+   },
+   "size_xyz_m": [
+    1.91,
+    1.185,
+    0.74
+   ],
+   "bounds_min_m": [
+    -0.9551,
+    0.0,
+    -0.37
+   ],
+   "bounds_max_m": [
+    0.9551,
+    1.1852,
+    0.37
+   ],
+   "materials": {
+    "Primary": "timber",
+    "Secondary": "leather",
+    "Accent": "iron"
+   },
+   "pivot": "bottom centre (x/z centred, lowest point at y = 0)",
+   "category": "prop",
+   "budget": 2500,
+   "facing_raw_frame": "nozzle toward +X; lever end toward −X",
+   "desc": "Double-chamber forge bellows: three teardrop timber boards with leather chambers between them, iron nail heads round the back of the boards, a timber nose block with iron hinge plates, and a tapered iron nozzle angled down toward +X. It sits on two timber A-frames with ground sills and rails. A pivot post with fork cheeks carries a timber lever with an iron end ferrule and a drop rod to the top board."
+  },
+  {
+   "name": "smithy_tool_rack",
+   "files": {
+    "glb": "glb/smithy_tool_rack.glb",
+    "fbx": "fbx/smithy_tool_rack.fbx"
+   },
+   "tris": 1720,
+   "nodes": {
+    "smithy_tool_rack": 1720
+   },
+   "size_xyz_m": [
+    1.21,
+    1.64,
+    0.5
+   ],
+   "bounds_min_m": [
+    -0.605,
+    0.0,
+    -0.25
+   ],
+   "bounds_max_m": [
+    0.605,
+    1.64,
+    0.25
+   ],
+   "materials": {
+    "Primary": "timber",
+    "Secondary": "dark_timber",
+    "Accent": "iron"
+   },
+   "pivot": "bottom centre (x/z centred, lowest point at y = 0)",
+   "category": "prop",
+   "budget": 2500,
+   "facing_raw_frame": "hooks, tools and shelf lips face +Z",
+   "desc": "Standing two-post timber rack on sled feet with braces: a top rail with four iron hooks, three pairs of closed tongs and a fuller hanging from it, a middle shelf with two hammers and a punch, and a lower shelf of iron bar stock."
+  },
+  {
+   "name": "smithy_coal_bin",
+   "files": {
+    "glb": "glb/smithy_coal_bin.glb",
+    "fbx": "fbx/smithy_coal_bin.fbx"
+   },
+   "tris": 2194,
+   "nodes": {
+    "smithy_coal_bin": 2194
+   },
+   "size_xyz_m": [
+    1.341,
+    0.954,
+    0.806
+   ],
+   "bounds_min_m": [
+    -0.6705,
+    0.0,
+    -0.403
+   ],
+   "bounds_max_m": [
+    0.6705,
+    0.9543,
+    0.403
+   ],
+   "materials": {
+    "Primary": "timber",
+    "Secondary": "coal",
+    "Accent": "iron"
+   },
+   "pivot": "bottom centre (x/z centred, lowest point at y = 0)",
+   "category": "prop",
+   "budget": 2500,
+   "facing_raw_frame": "low front faces +Z; shovel on +X",
+   "desc": "Slatted timber coal bunker: four corner posts, a slatted back, a low slatted front, sloped slatted sides with a top rail, a board floor, iron corner brackets on the front posts, a coal heap of overlapping lumps, and a coal shovel leaning on the right (+X) side."
+  },
+  {
+   "name": "smithy_grindstone",
+   "files": {
+    "glb": "glb/smithy_grindstone.glb",
+    "fbx": "fbx/smithy_grindstone.fbx"
+   },
+   "tris": 1560,
+   "nodes": {
+    "smithy_grindstone": 1560
+   },
+   "size_xyz_m": [
+    1.06,
+    1.236,
+    0.784
+   ],
+   "bounds_min_m": [
+    -0.53,
+    0.0,
+    -0.3919
+   ],
+   "bounds_max_m": [
+    0.53,
+    1.236,
+    0.3919
+   ],
+   "materials": {
+    "Primary": "timber",
+    "Secondary": "whetstone",
+    "Accent": "iron"
+   },
+   "pivot": "bottom centre (x/z centred, lowest point at y = 0)",
+   "category": "prop",
+   "budget": 2500,
+   "facing_raw_frame": "wheel faces ±Z; crank on +Z",
+   "desc": "Hand-crank sharpening wheel: a chamfered 0.74 m whetstone wheel on an iron axle with hub washers, carried on timber bearing blocks over an open timber water trough, on a splayed four-leg timber frame with stretchers and one brace per side. Iron crank with a timber grip on the front (+Z) side."
+  },
+  {
+   "name": "smithy_workbench",
+   "files": {
+    "glb": "glb/smithy_workbench.glb",
+    "fbx": "fbx/smithy_workbench.fbx"
+   },
+   "tris": 1432,
+   "nodes": {
+    "smithy_workbench": 1432
+   },
+   "size_xyz_m": [
+    1.844,
+    1.08,
+    0.758
+   ],
+   "bounds_min_m": [
+    -0.9221,
+    0.0,
+    -0.3792
+   ],
+   "bounds_max_m": [
+    0.9221,
+    1.08,
+    0.3792
+   ],
+   "materials": {
+    "Primary": "timber",
+    "Secondary": "dark_timber",
+    "Accent": "iron"
+   },
+   "pivot": "bottom centre (x/z centred, lowest point at y = 0)",
+   "category": "prop",
+   "budget": 2500,
+   "facing_raw_frame": "vise at the front left (+Z, −X)",
+   "desc": "Heavy timber bench with a three-plank top, legs, aprons, low stretchers and a lower shelf. An iron bench vise is bolted at the front left, with its screw and a tommy bar at the screw end. A stack of six iron ingots and a hammer sit on the top, and three more ingots lie on the shelf."
+  }
+ ],
+ "textures": [
+  "tex/smithy_coal_BaseColor.png",
+  "tex/smithy_dark_timber_BaseColor.png",
+  "tex/smithy_ember_BaseColor.png",
+  "tex/smithy_iron_BaseColor.png",
+  "tex/smithy_leather_BaseColor.png",
+  "tex/smithy_steel_BaseColor.png",
+  "tex/smithy_stone_BaseColor.png",
+  "tex/smithy_timber_BaseColor.png",
+  "tex/smithy_water_BaseColor.png",
+  "tex/smithy_whetstone_BaseColor.png"
+ ],
+ "pack_files": [
+  "CONTACT_SHEET.png",
+  "CREDITS.md",
+  "HONEST_LOOK.md",
+  "LICENSE",
+  "MANIFEST.json",
+  "README.md",
+  "SHA256SUMS",
+  "colliders.json",
+  "fbx/smithy_anvil_stump.fbx",
+  "fbx/smithy_bellows_stand.fbx",
+  "fbx/smithy_chimney_wall.fbx",
+  "fbx/smithy_coal_bin.fbx",
+  "fbx/smithy_forge_hearth.fbx",
+  "fbx/smithy_grindstone.fbx",
+  "fbx/smithy_quench_trough.fbx",
+  "fbx/smithy_tool_rack.fbx",
+  "fbx/smithy_workbench.fbx",
+  "glb/smithy_anvil_stump.glb",
+  "glb/smithy_bellows_stand.glb",
+  "glb/smithy_chimney_wall.glb",
+  "glb/smithy_coal_bin.glb",
+  "glb/smithy_forge_hearth.glb",
+  "glb/smithy_grindstone.glb",
+  "glb/smithy_quench_trough.glb",
+  "glb/smithy_tool_rack.glb",
+  "glb/smithy_workbench.glb",
+  "tex/smithy_coal_BaseColor.png",
+  "tex/smithy_dark_timber_BaseColor.png",
+  "tex/smithy_ember_BaseColor.png",
+  "tex/smithy_iron_BaseColor.png",
+  "tex/smithy_leather_BaseColor.png",
+  "tex/smithy_steel_BaseColor.png",
+  "tex/smithy_stone_BaseColor.png",
+  "tex/smithy_timber_BaseColor.png",
+  "tex/smithy_water_BaseColor.png",
+  "tex/smithy_whetstone_BaseColor.png"
+ ]
+}

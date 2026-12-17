@@ -1,0 +1,195 @@
+{
+ "status": "3D ENGINE HOLD",
+ "unity_test": "not run (pre-engine-test)",
+ "method": "Blender 5.2.1 FBX and glTF importers re-reading the exported files; an independent GLB binary parse; raw FBX vertex read-back; numpy/mathutils measurements",
+ "gates": {
+  "mine_tunnel_wall_4m": {
+   "checks": {
+    "tris_within_cap_fbx_glb": true,
+    "material_slots_<=3_named": true,
+    "pivot_and_ground_contact": true,
+    "fbx_glb_agree": true,
+    "uv_present": true,
+    "flat_shaded": true,
+    "glb_closed_edges": true,
+    "glb_no_inward_parts": true,
+    "glb_no_degenerate_tris": true,
+    "glb_no_coplanar_same_facing_overlaps": true,
+    "glb_no_images": true,
+    "raw_fbx_points_equal_glb_turned_180": true,
+    "collider_matches_visual_size": true,
+    "all_parts_supported_floor_or_touching": true,
+    "no_timber_member_passes_through_another": true,
+    "module_is_4m_grid_size": true,
+    "tiles_at_4m_without_intersections": true
+   },
+   "measured_geometry": "PASS"
+  },
+  "mine_support_arch_4m": {
+   "checks": {
+    "tris_within_cap_fbx_glb": true,
+    "material_slots_<=3_named": true,
+    "pivot_and_ground_contact": true,
+    "fbx_glb_agree": true,
+    "uv_present": true,
+    "flat_shaded": true,
+    "glb_closed_edges": true,
+    "glb_no_inward_parts": true,
+    "glb_no_degenerate_tris": true,
+    "glb_no_coplanar_same_facing_overlaps": true,
+    "glb_no_images": true,
+    "raw_fbx_points_equal_glb_turned_180": true,
+    "collider_matches_visual_size": true,
+    "all_parts_supported_floor_or_touching": true,
+    "no_timber_member_passes_through_another": true,
+    "module_is_4m_grid_size": true,
+    "tiles_at_4m_without_intersections": true
+   },
+   "measured_geometry": "PASS"
+  },
+  "mine_rail_straight_4m": {
+   "checks": {
+    "tris_within_cap_fbx_glb": true,
+    "material_slots_<=3_named": true,
+    "pivot_and_ground_contact": true,
+    "fbx_glb_agree": true,
+    "uv_present": true,
+    "flat_shaded": true,
+    "glb_closed_edges": true,
+    "glb_no_inward_parts": true,
+    "glb_no_degenerate_tris": true,
+    "glb_no_coplanar_same_facing_overlaps": true,
+    "glb_no_images": true,
+    "raw_fbx_points_equal_glb_turned_180": true,
+    "collider_matches_visual_size": true,
+    "all_parts_supported_floor_or_touching": true,
+    "no_timber_member_passes_through_another": true,
+    "module_is_4m_grid_size": true,
+    "tiles_at_4m_without_intersections": true,
+    "walkable_solid_collider_box": true
+   },
+   "measured_geometry": "PASS"
+  },
+  "mine_rail_buffer": {
+   "checks": {
+    "tris_within_cap_fbx_glb": true,
+    "material_slots_<=3_named": true,
+    "pivot_and_ground_contact": true,
+    "fbx_glb_agree": true,
+    "uv_present": true,
+    "flat_shaded": true,
+    "glb_closed_edges": true,
+    "glb_no_inward_parts": true,
+    "glb_no_degenerate_tris": true,
+    "glb_no_coplanar_same_facing_overlaps": true,
+    "glb_no_images": true,
+    "raw_fbx_points_equal_glb_turned_180": true,
+    "collider_matches_visual_size": true,
+    "all_parts_supported_floor_or_touching": true,
+    "no_timber_member_passes_through_another": true
+   },
+   "measured_geometry": "PASS"
+  },
+  "mine_ore_cart": {
+   "checks": {
+    "tris_within_cap_fbx_glb": true,
+    "material_slots_<=3_named": true,
+    "pivot_and_ground_contact": true,
+    "fbx_glb_agree": true,
+    "uv_present": true,
+    "flat_shaded": true,
+    "glb_closed_edges": true,
+    "glb_no_inward_parts": true,
+    "glb_no_degenerate_tris": true,
+    "glb_no_coplanar_same_facing_overlaps": true,
+    "glb_no_images": true,
+    "raw_fbx_points_equal_glb_turned_180": true,
+    "collider_matches_visual_size": true,
+    "all_parts_supported_floor_or_touching": true,
+    "no_timber_member_passes_through_another": true
+   },
+   "measured_geometry": "PASS"
+  },
+  "mine_ore_vein_cluster": {
+   "checks": {
+    "tris_within_cap_fbx_glb": true,
+    "material_slots_<=3_named": true,
+    "pivot_and_ground_contact": true,
+    "fbx_glb_agree": true,
+    "uv_present": true,
+    "flat_shaded": true,
+    "glb_closed_edges": true,
+    "glb_no_inward_parts": true,
+    "glb_no_degenerate_tris": true,
+    "glb_no_coplanar_same_facing_overlaps": true,
+    "glb_no_images": true,
+    "raw_fbx_points_equal_glb_turned_180": true,
+    "collider_matches_visual_size": true,
+    "all_parts_supported_floor_or_touching": true,
+    "no_timber_member_passes_through_another": true
+   },
+   "measured_geometry": "PASS"
+  },
+  "mine_ore_chute": {
+   "checks": {
+    "tris_within_cap_fbx_glb": true,
+    "material_slots_<=3_named": true,
+    "pivot_and_ground_contact": true,
+    "fbx_glb_agree": true,
+    "uv_present": true,
+    "flat_shaded": true,
+    "glb_closed_edges": true,
+    "glb_no_inward_parts": true,
+    "glb_no_degenerate_tris": true,
+    "glb_no_coplanar_same_facing_overlaps": true,
+    "glb_no_images": true,
+    "raw_fbx_points_equal_glb_turned_180": true,
+    "collider_matches_visual_size": true,
+    "all_parts_supported_floor_or_touching": true,
+    "no_timber_member_passes_through_another": true
+   },
+   "measured_geometry": "PASS"
+  },
+  "mine_tool_rack": {
+   "checks": {
+    "tris_within_cap_fbx_glb": true,
+    "material_slots_<=3_named": true,
+    "pivot_and_ground_contact": true,
+    "fbx_glb_agree": true,
+    "uv_present": true,
+    "flat_shaded": true,
+    "glb_closed_edges": true,
+    "glb_no_inward_parts": true,
+    "glb_no_degenerate_tris": true,
+    "glb_no_coplanar_same_facing_overlaps": true,
+    "glb_no_images": true,
+    "raw_fbx_points_equal_glb_turned_180": true,
+    "collider_matches_visual_size": true,
+    "all_parts_supported_floor_or_touching": true,
+    "no_timber_member_passes_through_another": true
+   },
+   "measured_geometry": "PASS"
+  },
+  "mine_supply_crate": {
+   "checks": {
+    "tris_within_cap_fbx_glb": true,
+    "material_slots_<=3_named": true,
+    "pivot_and_ground_contact": true,
+    "fbx_glb_agree": true,
+    "uv_present": true,
+    "flat_shaded": true,
+    "glb_closed_edges": true,
+    "glb_no_inward_parts": true,
+    "glb_no_degenerate_tris": true,
+    "glb_no_coplanar_same_facing_overlaps": true,
+    "glb_no_images": true,
+    "raw_fbx_points_equal_glb_turned_180": true,
+    "collider_matches_visual_size": true,
+    "all_parts_supported_floor_or_touching": true,
+    "no_timber_member_passes_through_another": true
+   },
+   "measured_geometry": "PASS"
+  }
+ },
+ "all_local_checks_pass": true
+}

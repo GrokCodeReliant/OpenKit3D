@@ -1,0 +1,2999 @@
+{
+  "pack": "openkit-scifi-outpost-b1",
+  "license": "CC0-1.0",
+  "units": "metres (1 BU = 1 m)",
+  "up": "Z (Blender) / Y (GLB, FBX)",
+  "grid_m": 4.0,
+  "materials_mode": "flat colour slots only (no embedded or linked images in GLB or FBX), FBX path_mode STRIP",
+  "engine_status": "3D ENGINE HOLD",
+  "renames": [],
+  "collision_check": "Names checked against the live OpenKit3D pack-folder list, the earlier Open Kit 3D plan folders and every staged Open Kit pack manifest. No other pack or asset is named for outpost, landing pad, pad deck, blast wall, perimeter rail, comms dish, solar array, fuel tank skid, floodlight tower, supply pallet or field generator. The nearest pack (the sci-fi corridor set) shares the scifi_ prefix and palette but no asset names.",
+  "judgment_calls": [
+    "Asset names use the scifi_ snake_case stems shared with the sci-fi corridor set. Earlier Open Kit 3D packs used prop-, wall- and tile- kebab-case names.",
+    "The deck plate, blast wall and perimeter rail are 4 m modules on a 4 m grid, matching the sci-fi corridor set rather than the 1.5 m cell of the earlier medieval kit modules.",
+    "The deck plate uses a floor_top pivot (walking surface at height 0, plate extends 0.20 m below), the same as the corridor deck plate. All other pieces are bottom-centre.",
+    "Facing in the raw exported frames: GLB front +Z, raw FBX front -Z (Y-up); the FBX copy is the GLB copy turned 180 deg about the vertical. No engine import frame has been measured yet.",
+    "Tiled deck plates show their border seams as a plated grid with tie-down pockets at the plate corners. The border band is hull-coloured (same slot as the deck plates) so the grid reads as low-contrast plate seams.",
+    "The comms dish has one feed boom from the lower rim (no radial struts). The floodlight heads sit on a V yoke and the mast ends at the yoke. The rail's infill panels end at the post sides and the top rail rides on the posts. The fuel manifold gauge is set off the support post line.",
+    "The deck plate, rail and generator colliders fill their recesses and gaps (solid boxes). The comms dish tripod hull fills the space between the legs. The solar array's tilt strut has no collider shell of its own.",
+    "Vertex positions are quantised to a 0.1 mm grid at export so raw FBX and GLB read-backs agree exactly after rounding.",
+    "Slot albedos in tex/ are optional and not referenced by the model materials; they are the same four files as the sci-fi corridor set."
+  ],
+  "assets": [
+    {
+      "name": "scifi_pad_deck_4m",
+      "files": [
+        "glb/scifi_pad_deck_4m.glb",
+        "fbx/scifi_pad_deck_4m.fbx"
+      ],
+      "tris": 2836,
+      "tri_cap": 3500,
+      "category": "Architecture",
+      "size_m_width_height_depth": [
+        4.0,
+        0.2,
+        4.0
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "floor_top (walking surface at height 0, centred)",
+      "front": "none (no one-sided front)",
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "one solid box over the whole 4 x 4 m cell, top at the walking surface. The corner pockets, expansion channels and marker well are filled by the collider.",
+        "shells": [
+          {
+            "node": "scifi_pad_deck_4m-col-00",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              -0.1,
+              0.0
+            ],
+            "bounds_size": [
+              4.0,
+              0.2,
+              4.0
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              -0.1,
+              0.0
+            ],
+            "size": [
+              4.0,
+              0.2,
+              4.0
+            ]
+          }
+        ]
+      },
+      "desc": "Walkable 4 × 4 m landing pad deck plate: a hull border band in bevelled blocks, four corner tie-down pockets each holding a bevelled lug with a low loop, hull deck plates with two offset armour seams on each outer strip, two parallel expansion channels with recessed amber joint fillers, and a centre marker well with an amber ring around a hull disc. Everything sits at or below the walking surface at height 0; the plate extends 0.20 m below."
+    },
+    {
+      "name": "scifi_blast_wall_4m",
+      "files": [
+        "glb/scifi_blast_wall_4m.glb",
+        "fbx/scifi_blast_wall_4m.fbx"
+      ],
+      "tris": 684,
+      "tri_cap": 3500,
+      "category": "Architecture",
+      "size_m_width_height_depth": [
+        4.0,
+        2.8,
+        1.72
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "GLB +Z, raw FBX -Z (Y-up)",
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "one box for the base shoe and one convex hull over the angled slab, panels, cap and rear ribs.",
+        "shells": [
+          {
+            "node": "scifi_blast_wall_4m-col-00",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.125,
+              0.0
+            ],
+            "bounds_size": [
+              4.0,
+              0.25,
+              1.72
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              0.125,
+              0.0
+            ],
+            "size": [
+              4.0,
+              0.25,
+              1.72
+            ]
+          },
+          {
+            "node": "scifi_blast_wall_4m-col-01",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              1.585,
+              0.2969
+            ],
+            "bounds_size": [
+              4.0,
+              2.43,
+              0.8337
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                -2.0,
+                2.685,
+                0.145
+              ],
+              [
+                2.0,
+                2.685,
+                0.145
+              ],
+              [
+                -2.0,
+                2.685,
+                -0.095
+              ],
+              [
+                -1.975,
+                2.685,
+                -0.12
+              ],
+              [
+                1.975,
+                2.685,
+                -0.12
+              ],
+              [
+                2.0,
+                2.685,
+                -0.095
+              ],
+              [
+                -2.0,
+                2.775,
+                0.145
+              ],
+              [
+                -1.975,
+                2.775,
+                0.17
+              ],
+              [
+                -1.975,
+                2.8,
+                0.145
+              ],
+              [
+                1.975,
+                2.775,
+                0.17
+              ],
+              [
+                2.0,
+                2.775,
+                0.145
+              ],
+              [
+                1.975,
+                2.8,
+                0.145
+              ],
+              [
+                -2.0,
+                2.775,
+                -0.095
+              ],
+              [
+                -1.975,
+                2.8,
+                -0.095
+              ],
+              [
+                -1.975,
+                2.775,
+                -0.12
+              ],
+              [
+                2.0,
+                2.775,
+                -0.095
+              ],
+              [
+                1.975,
+                2.775,
+                -0.12
+              ],
+              [
+                1.975,
+                2.8,
+                -0.095
+              ],
+              [
+                -1.96,
+                0.37,
+                0.6681
+              ],
+              [
+                -1.96,
+                0.3814,
+                0.7137
+              ],
+              [
+                1.96,
+                0.37,
+                0.6681
+              ],
+              [
+                1.96,
+                0.3814,
+                0.7137
+              ],
+              [
+                -2.0,
+                2.3708,
+                0.012
+              ],
+              [
+                2.0,
+                2.3708,
+                0.012
+              ]
+            ]
+          }
+        ]
+      },
+      "desc": "Angled jet-blast deflector wall: a bolted gunmetal base shoe, a sloped deflector slab faced with three hull armour panels (vertical seams only) and an amber band under a gunmetal top cap, and four rear buttress ribs (half ribs at the module edges)."
+    },
+    {
+      "name": "scifi_perimeter_rail_4m",
+      "files": [
+        "glb/scifi_perimeter_rail_4m.glb",
+        "fbx/scifi_perimeter_rail_4m.fbx"
+      ],
+      "tris": 360,
+      "tri_cap": 3500,
+      "category": "Architecture",
+      "size_m_width_height_depth": [
+        4.0,
+        1.1,
+        0.34
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "GLB +Z, raw FBX -Z (Y-up)",
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "one solid box over the curb, posts, infill panels and top rail. The rail is a solid barrier (no gaps to walk or shoot through).",
+        "shells": [
+          {
+            "node": "scifi_perimeter_rail_4m-col-00",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.55,
+              0.0
+            ],
+            "bounds_size": [
+              4.0,
+              1.1,
+              0.34
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              0.55,
+              0.0
+            ],
+            "size": [
+              4.0,
+              1.1,
+              0.34
+            ]
+          }
+        ]
+      },
+      "desc": "Outpost safety rail: a continuous kick curb, two angled bumper posts with amber bumper pads and bolt heads, solid hull infill panels that end at the post sides, and a chamfered top rail riding on the posts with a continuous amber reflector strip."
+    },
+    {
+      "name": "scifi_comms_dish",
+      "files": [
+        "glb/scifi_comms_dish.glb",
+        "fbx/scifi_comms_dish.fbx"
+      ],
+      "tris": 1204,
+      "tri_cap": 2500,
+      "category": "Props",
+      "size_m_width_height_depth": [
+        1.83,
+        3.3624,
+        1.9008
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "GLB +Z, raw FBX -Z (Y-up)",
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "one convex hull around the tripod legs and collar, one around the mast and turntable, one around the yoke, dish and feed horn. The space between the tripod legs is filled.",
+        "shells": [
+          {
+            "node": "scifi_comms_dish-col-00",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.685,
+              -0.1954
+            ],
+            "bounds_size": [
+              1.7096,
+              1.37,
+              1.51
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                -0.11,
+                0.012,
+                -0.9384
+              ],
+              [
+                -0.098,
+                0.012,
+                -0.9504
+              ],
+              [
+                -0.098,
+                0.0,
+                -0.9384
+              ],
+              [
+                0.098,
+                0.012,
+                -0.9504
+              ],
+              [
+                0.11,
+                0.012,
+                -0.9384
+              ],
+              [
+                0.098,
+                0.0,
+                -0.9384
+              ],
+              [
+                -0.11,
+                0.038,
+                -0.9384
+              ],
+              [
+                -0.098,
+                0.038,
+                -0.9504
+              ],
+              [
+                0.11,
+                0.038,
+                -0.9384
+              ],
+              [
+                0.098,
+                0.038,
+                -0.9504
+              ],
+              [
+                -0.8428,
+                0.012,
+                0.5596
+              ],
+              [
+                -0.8548,
+                0.012,
+                0.5476
+              ],
+              [
+                -0.8428,
+                0.0,
+                0.5476
+              ],
+              [
+                -0.8548,
+                0.012,
+                0.3516
+              ],
+              [
+                -0.8428,
+                0.0,
+                0.3516
+              ],
+              [
+                -0.8548,
+                0.038,
+                0.5476
+              ],
+              [
+                -0.8428,
+                0.038,
+                0.5596
+              ],
+              [
+                -0.8548,
+                0.038,
+                0.3516
+              ],
+              [
+                0.8428,
+                0.012,
+                0.5596
+              ],
+              [
+                0.8428,
+                0.0,
+                0.5476
+              ],
+              [
+                0.8548,
+                0.012,
+                0.5476
+              ],
+              [
+                0.8548,
+                0.012,
+                0.3516
+              ],
+              [
+                0.8428,
+                0.0,
+                0.3516
+              ],
+              [
+                0.8428,
+                0.038,
+                0.5596
+              ],
+              [
+                0.8548,
+                0.038,
+                0.5476
+              ],
+              [
+                0.8548,
+                0.038,
+                0.3516
+              ],
+              [
+                0.1386,
+                1.34,
+                -0.0378
+              ],
+              [
+                0.0574,
+                1.34,
+                -0.119
+              ],
+              [
+                -0.0574,
+                1.34,
+                -0.119
+              ],
+              [
+                -0.1386,
+                1.34,
+                -0.0378
+              ],
+              [
+                -0.1386,
+                1.34,
+                0.077
+              ],
+              [
+                -0.0574,
+                1.34,
+                0.1582
+              ],
+              [
+                0.0574,
+                1.34,
+                0.1582
+              ],
+              [
+                0.1386,
+                1.34,
+                0.077
+              ],
+              [
+                0.1109,
+                1.37,
+                -0.0263
+              ],
+              [
+                0.0459,
+                1.37,
+                -0.0913
+              ],
+              [
+                -0.0459,
+                1.37,
+                -0.0913
+              ],
+              [
+                -0.1109,
+                1.37,
+                -0.0263
+              ],
+              [
+                -0.1109,
+                1.37,
+                0.0655
+              ],
+              [
+                -0.0459,
+                1.37,
+                0.1304
+              ],
+              [
+                0.0459,
+                1.37,
+                0.1304
+              ],
+              [
+                0.1109,
+                1.37,
+                0.0655
+              ]
+            ]
+          },
+          {
+            "node": "scifi_comms_dish-col-01",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              1.7025,
+              0.0196
+            ],
+            "bounds_size": [
+              0.68,
+              0.665,
+              0.44
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                0.1109,
+                1.37,
+                -0.0263
+              ],
+              [
+                0.0459,
+                1.37,
+                -0.0913
+              ],
+              [
+                -0.0459,
+                1.37,
+                -0.0913
+              ],
+              [
+                -0.1109,
+                1.37,
+                -0.0263
+              ],
+              [
+                -0.1109,
+                1.37,
+                0.0655
+              ],
+              [
+                -0.0459,
+                1.37,
+                0.1304
+              ],
+              [
+                0.0459,
+                1.37,
+                0.1304
+              ],
+              [
+                0.1109,
+                1.37,
+                0.0655
+              ],
+              [
+                0.11,
+                1.92,
+                -0.1709
+              ],
+              [
+                0.0,
+                1.92,
+                -0.2004
+              ],
+              [
+                -0.11,
+                1.92,
+                -0.1709
+              ],
+              [
+                -0.11,
+                1.92,
+                0.2101
+              ],
+              [
+                -0.0,
+                1.92,
+                0.2396
+              ],
+              [
+                0.11,
+                1.92,
+                0.2101
+              ],
+              [
+                0.11,
+                1.99,
+                -0.1709
+              ],
+              [
+                0.0,
+                1.99,
+                -0.2004
+              ],
+              [
+                -0.11,
+                1.99,
+                -0.1709
+              ],
+              [
+                -0.11,
+                1.99,
+                0.2101
+              ],
+              [
+                -0.0,
+                1.99,
+                0.2396
+              ],
+              [
+                0.11,
+                1.99,
+                0.2101
+              ],
+              [
+                0.09,
+                2.02,
+                -0.1363
+              ],
+              [
+                0.0,
+                2.02,
+                -0.1604
+              ],
+              [
+                -0.09,
+                2.02,
+                -0.1363
+              ],
+              [
+                -0.09,
+                2.02,
+                0.1755
+              ],
+              [
+                -0.0,
+                2.02,
+                0.1996
+              ],
+              [
+                0.09,
+                2.02,
+                0.1755
+              ],
+              [
+                -0.325,
+                2.035,
+                0.0896
+              ],
+              [
+                -0.34,
+                2.035,
+                0.0746
+              ],
+              [
+                -0.34,
+                2.035,
+                -0.0354
+              ],
+              [
+                -0.325,
+                2.035,
+                -0.0504
+              ],
+              [
+                0.325,
+                2.035,
+                0.0896
+              ],
+              [
+                0.34,
+                2.035,
+                0.0746
+              ],
+              [
+                0.325,
+                2.035,
+                -0.0504
+              ],
+              [
+                0.34,
+                2.035,
+                -0.0354
+              ]
+            ]
+          },
+          {
+            "node": "scifi_comms_dish-col-02",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              2.6987,
+              0.4315
+            ],
+            "bounds_size": [
+              1.83,
+              1.3274,
+              1.0378
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                -0.325,
+                2.035,
+                0.0896
+              ],
+              [
+                -0.34,
+                2.035,
+                0.0746
+              ],
+              [
+                -0.34,
+                2.035,
+                -0.0354
+              ],
+              [
+                -0.325,
+                2.035,
+                -0.0504
+              ],
+              [
+                -0.325,
+                2.365,
+                -0.0504
+              ],
+              [
+                0.325,
+                2.035,
+                0.0896
+              ],
+              [
+                0.34,
+                2.035,
+                0.0746
+              ],
+              [
+                0.325,
+                2.035,
+                -0.0504
+              ],
+              [
+                0.34,
+                2.035,
+                -0.0354
+              ],
+              [
+                0.325,
+                2.365,
+                -0.0504
+              ],
+              [
+                0.0,
+                2.3653,
+                -0.0874
+              ],
+              [
+                0.9,
+                2.575,
+                0.4959
+              ],
+              [
+                0.856,
+                2.8159,
+                0.3568
+              ],
+              [
+                0.7281,
+                3.0331,
+                0.2314
+              ],
+              [
+                0.529,
+                3.2056,
+                0.1318
+              ],
+              [
+                0.2781,
+                3.3163,
+                0.0679
+              ],
+              [
+                0.0,
+                3.3544,
+                0.0459
+              ],
+              [
+                -0.2781,
+                3.3163,
+                0.0679
+              ],
+              [
+                -0.529,
+                3.2056,
+                0.1318
+              ],
+              [
+                -0.7281,
+                3.0331,
+                0.2314
+              ],
+              [
+                -0.856,
+                2.8159,
+                0.3568
+              ],
+              [
+                -0.9,
+                2.575,
+                0.4959
+              ],
+              [
+                -0.856,
+                2.3341,
+                0.6349
+              ],
+              [
+                -0.7281,
+                2.1169,
+                0.7604
+              ],
+              [
+                0.7281,
+                2.1169,
+                0.7604
+              ],
+              [
+                0.856,
+                2.3341,
+                0.6349
+              ],
+              [
+                0.915,
+                2.53,
+                0.4179
+              ],
+              [
+                0.8702,
+                2.7749,
+                0.2766
+              ],
+              [
+                0.7403,
+                2.9958,
+                0.149
+              ],
+              [
+                0.5378,
+                3.1711,
+                0.0478
+              ],
+              [
+                0.2828,
+                3.2836,
+                -0.0172
+              ],
+              [
+                0.0,
+                3.3224,
+                -0.0396
+              ],
+              [
+                -0.2828,
+                3.2836,
+                -0.0172
+              ],
+              [
+                -0.5378,
+                3.1711,
+                0.0478
+              ],
+              [
+                -0.7403,
+                2.9958,
+                0.149
+              ],
+              [
+                -0.8702,
+                2.7749,
+                0.2766
+              ],
+              [
+                -0.915,
+                2.53,
+                0.4179
+              ],
+              [
+                -0.8702,
+                2.2851,
+                0.5593
+              ],
+              [
+                -0.7403,
+                2.0642,
+                0.6869
+              ],
+              [
+                0.7403,
+                2.0642,
+                0.6869
+              ],
+              [
+                0.8702,
+                2.2851,
+                0.5593
+              ],
+              [
+                0.915,
+                2.57,
+                0.4872
+              ],
+              [
+                0.8702,
+                2.8149,
+                0.3459
+              ],
+              [
+                0.7403,
+                3.0358,
+                0.2183
+              ],
+              [
+                0.5378,
+                3.2111,
+                0.1171
+              ],
+              [
+                0.2828,
+                3.3236,
+                0.0521
+              ],
+              [
+                0.0,
+                3.3624,
+                0.0297
+              ],
+              [
+                -0.2828,
+                3.3236,
+                0.0521
+              ],
+              [
+                -0.5378,
+                3.2111,
+                0.1171
+              ],
+              [
+                -0.7403,
+                3.0358,
+                0.2183
+              ],
+              [
+                -0.8702,
+                2.8149,
+                0.3459
+              ],
+              [
+                -0.915,
+                2.57,
+                0.4872
+              ],
+              [
+                -0.8702,
+                2.3251,
+                0.6286
+              ],
+              [
+                -0.7403,
+                2.1042,
+                0.7561
+              ],
+              [
+                0.7403,
+                2.1042,
+                0.7561
+              ],
+              [
+                0.8702,
+                2.3251,
+                0.6286
+              ],
+              [
+                0.095,
+                2.81,
+                0.9029
+              ],
+              [
+                0.0672,
+                2.8682,
+                0.8693
+              ],
+              [
+                0.0,
+                2.8923,
+                0.8554
+              ],
+              [
+                -0.0672,
+                2.8682,
+                0.8693
+              ],
+              [
+                -0.095,
+                2.81,
+                0.9029
+              ],
+              [
+                -0.0672,
+                2.7518,
+                0.9365
+              ],
+              [
+                -0.0,
+                2.7277,
+                0.9504
+              ],
+              [
+                0.0672,
+                2.7518,
+                0.9365
+              ]
+            ]
+          }
+        ]
+      },
+      "desc": "Communications relay dish: three tubular tripod legs on footed pads with a triangular brace ring, a collar and mast with a teal band, a turntable and gimbal yoke with a horizontal axle, a parabolic hull dish with a gunmetal rim band, and a single feed boom from the lower rim to a feed horn with a teal tip."
+    },
+    {
+      "name": "scifi_solar_array",
+      "files": [
+        "glb/scifi_solar_array.glb",
+        "fbx/scifi_solar_array.fbx"
+      ],
+      "tris": 460,
+      "tri_cap": 2500,
+      "category": "Props",
+      "size_m_width_height_depth": [
+        3.29,
+        1.904,
+        1.0412
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "GLB +Z, raw FBX -Z (Y-up)",
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "one box for the pedestal, one for the column, one convex hull over the bearing, wings and torque tube. The thin tilt strut has no shell of its own.",
+        "shells": [
+          {
+            "node": "scifi_solar_array-col-00",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.15,
+              -0.0175
+            ],
+            "bounds_size": [
+              0.92,
+              0.3,
+              0.92
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              0.15,
+              -0.0175
+            ],
+            "size": [
+              0.92,
+              0.3,
+              0.92
+            ]
+          },
+          {
+            "node": "scifi_solar_array-col-01",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.83,
+              -0.0175
+            ],
+            "bounds_size": [
+              0.34,
+              1.06,
+              0.34
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              0.83,
+              -0.0175
+            ],
+            "size": [
+              0.34,
+              1.06,
+              0.34
+            ]
+          },
+          {
+            "node": "scifi_solar_array-col-02",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              1.5803,
+              0.0
+            ],
+            "bounds_size": [
+              3.29,
+              0.6473,
+              1.0412
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                0.0497,
+                1.36,
+                -0.1376
+              ],
+              [
+                -0.0497,
+                1.36,
+                -0.1376
+              ],
+              [
+                -0.14,
+                1.36,
+                -0.1175
+              ],
+              [
+                0.14,
+                1.36,
+                -0.1175
+              ],
+              [
+                -1.58,
+                1.4738,
+                -0.0547
+              ],
+              [
+                1.58,
+                1.4738,
+                -0.0547
+              ],
+              [
+                -0.13,
+                1.2567,
+                0.4806
+              ],
+              [
+                0.13,
+                1.2567,
+                0.4806
+              ],
+              [
+                -0.13,
+                1.8347,
+                -0.5206
+              ],
+              [
+                0.13,
+                1.8347,
+                -0.5206
+              ],
+              [
+                -0.13,
+                1.326,
+                0.5206
+              ],
+              [
+                0.13,
+                1.326,
+                0.5206
+              ],
+              [
+                -0.13,
+                1.904,
+                -0.4806
+              ],
+              [
+                0.13,
+                1.904,
+                -0.4806
+              ],
+              [
+                -1.645,
+                1.26,
+                0.4848
+              ],
+              [
+                -1.645,
+                1.84,
+                -0.5198
+              ],
+              [
+                -1.645,
+                1.312,
+                0.5148
+              ],
+              [
+                -1.645,
+                1.892,
+                -0.4898
+              ],
+              [
+                -1.61,
+                1.3411,
+                0.4923
+              ],
+              [
+                -1.61,
+                1.7751,
+                -0.2594
+              ],
+              [
+                -1.61,
+                1.7891,
+                -0.2836
+              ],
+              [
+                -1.61,
+                1.8871,
+                -0.4533
+              ],
+              [
+                1.645,
+                1.26,
+                0.4848
+              ],
+              [
+                1.645,
+                1.84,
+                -0.5198
+              ],
+              [
+                1.645,
+                1.312,
+                0.5148
+              ],
+              [
+                1.645,
+                1.892,
+                -0.4898
+              ],
+              [
+                1.61,
+                1.3411,
+                0.4923
+              ],
+              [
+                1.61,
+                1.7751,
+                -0.2594
+              ],
+              [
+                1.61,
+                1.7891,
+                -0.2836
+              ],
+              [
+                1.61,
+                1.8871,
+                -0.4533
+              ]
+            ]
+          }
+        ]
+      },
+      "desc": "Dual-wing solar array: a heavy two-step pedestal, an octagonal column and bearing block, a torque tube, a gunmetal centre hub and two gunmetal wing frames each carrying five parallel teal cell strips, tilted 30° toward the front, with a hydraulic tilt strut under one wing."
+    },
+    {
+      "name": "scifi_fuel_tank_skid",
+      "files": [
+        "glb/scifi_fuel_tank_skid.glb",
+        "fbx/scifi_fuel_tank_skid.fbx"
+      ],
+      "tris": 1896,
+      "tri_cap": 2500,
+      "category": "Props",
+      "size_m_width_height_depth": [
+        2.9,
+        1.31,
+        2.48
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "GLB +Z, raw FBX -Z (Y-up)",
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "one box for the skid frame, one convex hull over both tanks and cradles, one convex hull over the valve manifold.",
+        "shells": [
+          {
+            "node": "scifi_fuel_tank_skid-col-00",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.12,
+              -0.04
+            ],
+            "bounds_size": [
+              2.9,
+              0.24,
+              2.4
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              0.12,
+              -0.04
+            ],
+            "size": [
+              2.9,
+              0.24,
+              2.4
+            ]
+          },
+          {
+            "node": "scifi_fuel_tank_skid-col-01",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.803,
+              -0.04
+            ],
+            "bounds_size": [
+              2.4,
+              1.014,
+              1.948
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                -0.78,
+                0.44,
+                0.84
+              ],
+              [
+                0.78,
+                0.44,
+                0.84
+              ],
+              [
+                -1.2,
+                0.75,
+                0.48
+              ],
+              [
+                -1.16,
+                0.9915,
+                0.5447
+              ],
+              [
+                -1.16,
+                0.9268,
+                0.6568
+              ],
+              [
+                -1.16,
+                0.8147,
+                0.7215
+              ],
+              [
+                -1.16,
+                0.6853,
+                0.7215
+              ],
+              [
+                -1.16,
+                0.5732,
+                0.6568
+              ],
+              [
+                -1.16,
+                0.5085,
+                0.5447
+              ],
+              [
+                1.16,
+                0.9915,
+                0.5447
+              ],
+              [
+                1.16,
+                0.9268,
+                0.6568
+              ],
+              [
+                1.16,
+                0.8147,
+                0.7215
+              ],
+              [
+                1.16,
+                0.6853,
+                0.7215
+              ],
+              [
+                1.16,
+                0.5732,
+                0.6568
+              ],
+              [
+                1.16,
+                0.5085,
+                0.5447
+              ],
+              [
+                1.2,
+                0.75,
+                0.48
+              ],
+              [
+                -0.745,
+                1.0823,
+                0.8123
+              ],
+              [
+                -0.745,
+                0.8716,
+                0.934
+              ],
+              [
+                -0.745,
+                0.6284,
+                0.934
+              ],
+              [
+                -0.745,
+                0.4177,
+                0.8123
+              ],
+              [
+                -0.745,
+                0.296,
+                0.6016
+              ],
+              [
+                0.745,
+                1.0823,
+                0.8123
+              ],
+              [
+                0.745,
+                0.8716,
+                0.934
+              ],
+              [
+                0.745,
+                0.6284,
+                0.934
+              ],
+              [
+                0.745,
+                0.4177,
+                0.8123
+              ],
+              [
+                0.745,
+                0.296,
+                0.6016
+              ],
+              [
+                -1.05,
+                1.1895,
+                0.5978
+              ],
+              [
+                -1.05,
+                1.0717,
+                0.8017
+              ],
+              [
+                -1.05,
+                0.8678,
+                0.9195
+              ],
+              [
+                -1.05,
+                0.6322,
+                0.9195
+              ],
+              [
+                -1.05,
+                0.4283,
+                0.8017
+              ],
+              [
+                -1.05,
+                0.3105,
+                0.5978
+              ],
+              [
+                1.05,
+                1.1895,
+                0.5978
+              ],
+              [
+                1.05,
+                1.0717,
+                0.8017
+              ],
+              [
+                1.05,
+                0.8678,
+                0.9195
+              ],
+              [
+                1.05,
+                0.6322,
+                0.9195
+              ],
+              [
+                1.05,
+                0.4283,
+                0.8017
+              ],
+              [
+                1.05,
+                0.3105,
+                0.5978
+              ],
+              [
+                0.09,
+                1.31,
+                0.48
+              ],
+              [
+                -0.09,
+                1.31,
+                0.48
+              ],
+              [
+                -0.0636,
+                1.31,
+                0.5436
+              ],
+              [
+                -0.0,
+                1.31,
+                0.57
+              ],
+              [
+                0.0636,
+                1.31,
+                0.5436
+              ],
+              [
+                -0.78,
+                0.44,
+                -0.92
+              ],
+              [
+                0.78,
+                0.44,
+                -0.92
+              ],
+              [
+                -1.2,
+                0.75,
+                -0.56
+              ],
+              [
+                -1.16,
+                0.5085,
+                -0.6247
+              ],
+              [
+                -1.16,
+                0.5732,
+                -0.7368
+              ],
+              [
+                -1.16,
+                0.6853,
+                -0.8015
+              ],
+              [
+                -1.16,
+                0.8147,
+                -0.8015
+              ],
+              [
+                -1.16,
+                0.9268,
+                -0.7368
+              ],
+              [
+                -1.16,
+                0.9915,
+                -0.6247
+              ],
+              [
+                1.16,
+                0.5085,
+                -0.6247
+              ],
+              [
+                1.16,
+                0.5732,
+                -0.7368
+              ],
+              [
+                1.16,
+                0.6853,
+                -0.8015
+              ],
+              [
+                1.16,
+                0.8147,
+                -0.8015
+              ],
+              [
+                1.16,
+                0.9268,
+                -0.7368
+              ],
+              [
+                1.16,
+                0.9915,
+                -0.6247
+              ],
+              [
+                1.2,
+                0.75,
+                -0.56
+              ],
+              [
+                -0.745,
+                0.296,
+                -0.6816
+              ],
+              [
+                -0.745,
+                0.4177,
+                -0.8923
+              ],
+              [
+                -0.745,
+                0.6284,
+                -1.014
+              ],
+              [
+                -0.745,
+                0.8716,
+                -1.014
+              ],
+              [
+                -0.745,
+                1.0823,
+                -0.8923
+              ],
+              [
+                0.745,
+                0.296,
+                -0.6816
+              ],
+              [
+                0.745,
+                0.4177,
+                -0.8923
+              ],
+              [
+                0.745,
+                0.6284,
+                -1.014
+              ],
+              [
+                0.745,
+                0.8716,
+                -1.014
+              ],
+              [
+                0.745,
+                1.0823,
+                -0.8923
+              ],
+              [
+                -1.05,
+                0.3105,
+                -0.6778
+              ],
+              [
+                -1.05,
+                0.4283,
+                -0.8817
+              ],
+              [
+                -1.05,
+                0.6322,
+                -0.9995
+              ],
+              [
+                -1.05,
+                0.8678,
+                -0.9995
+              ],
+              [
+                -1.05,
+                1.0717,
+                -0.8817
+              ],
+              [
+                -1.05,
+                1.1895,
+                -0.6778
+              ],
+              [
+                1.05,
+                0.3105,
+                -0.6778
+              ],
+              [
+                1.05,
+                0.4283,
+                -0.8817
+              ],
+              [
+                1.05,
+                0.6322,
+                -0.9995
+              ],
+              [
+                1.05,
+                0.8678,
+                -0.9995
+              ],
+              [
+                1.05,
+                1.0717,
+                -0.8817
+              ],
+              [
+                1.05,
+                1.1895,
+                -0.6778
+              ],
+              [
+                0.09,
+                1.31,
+                -0.56
+              ],
+              [
+                0.0636,
+                1.31,
+                -0.6236
+              ],
+              [
+                0.0,
+                1.31,
+                -0.65
+              ],
+              [
+                -0.0636,
+                1.31,
+                -0.6236
+              ],
+              [
+                -0.09,
+                1.31,
+                -0.56
+              ]
+            ]
+          },
+          {
+            "node": "scifi_fuel_tank_skid-col-02",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.565,
+              1.05
+            ],
+            "bounds_size": [
+              1.1,
+              0.65,
+              0.38
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                -0.42,
+                0.75,
+                0.86
+              ],
+              [
+                -0.4083,
+                0.7217,
+                0.86
+              ],
+              [
+                -0.38,
+                0.71,
+                0.86
+              ],
+              [
+                -0.38,
+                0.79,
+                0.86
+              ],
+              [
+                -0.4083,
+                0.7783,
+                0.86
+              ],
+              [
+                -0.38,
+                0.85,
+                1.21
+              ],
+              [
+                -0.43,
+                0.8366,
+                1.21
+              ],
+              [
+                -0.38,
+                0.85,
+                1.24
+              ],
+              [
+                -0.43,
+                0.8366,
+                1.24
+              ],
+              [
+                -0.4666,
+                0.8,
+                1.24
+              ],
+              [
+                -0.48,
+                0.75,
+                1.24
+              ],
+              [
+                -0.4666,
+                0.7,
+                1.24
+              ],
+              [
+                -0.43,
+                0.6634,
+                1.24
+              ],
+              [
+                -0.38,
+                0.65,
+                1.24
+              ],
+              [
+                0.38,
+                0.71,
+                0.86
+              ],
+              [
+                0.4083,
+                0.7217,
+                0.86
+              ],
+              [
+                0.42,
+                0.75,
+                0.86
+              ],
+              [
+                0.4083,
+                0.7783,
+                0.86
+              ],
+              [
+                0.38,
+                0.79,
+                0.86
+              ],
+              [
+                0.43,
+                0.8366,
+                1.21
+              ],
+              [
+                0.38,
+                0.85,
+                1.21
+              ],
+              [
+                0.48,
+                0.75,
+                1.24
+              ],
+              [
+                0.4666,
+                0.8,
+                1.24
+              ],
+              [
+                0.43,
+                0.8366,
+                1.24
+              ],
+              [
+                0.38,
+                0.85,
+                1.24
+              ],
+              [
+                0.38,
+                0.65,
+                1.24
+              ],
+              [
+                0.43,
+                0.6634,
+                1.24
+              ],
+              [
+                0.4666,
+                0.7,
+                1.24
+              ],
+              [
+                -0.55,
+                0.75,
+                1.15
+              ],
+              [
+                -0.55,
+                0.7146,
+                1.1354
+              ],
+              [
+                -0.55,
+                0.7,
+                1.1
+              ],
+              [
+                -0.55,
+                0.7146,
+                1.0646
+              ],
+              [
+                -0.55,
+                0.75,
+                1.05
+              ],
+              [
+                -0.55,
+                0.7854,
+                1.0646
+              ],
+              [
+                -0.55,
+                0.8,
+                1.1
+              ],
+              [
+                -0.55,
+                0.7854,
+                1.1354
+              ],
+              [
+                0.55,
+                0.75,
+                1.15
+              ],
+              [
+                0.55,
+                0.7146,
+                1.1354
+              ],
+              [
+                0.55,
+                0.7,
+                1.1
+              ],
+              [
+                0.55,
+                0.7146,
+                1.0646
+              ],
+              [
+                0.55,
+                0.75,
+                1.05
+              ],
+              [
+                0.55,
+                0.7854,
+                1.0646
+              ],
+              [
+                0.55,
+                0.8,
+                1.1
+              ],
+              [
+                0.55,
+                0.7854,
+                1.1354
+              ],
+              [
+                0.0,
+                0.24,
+                1.065
+              ],
+              [
+                -0.0247,
+                0.24,
+                1.0753
+              ],
+              [
+                -0.035,
+                0.24,
+                1.1
+              ],
+              [
+                -0.0247,
+                0.24,
+                1.1247
+              ],
+              [
+                -0.0,
+                0.24,
+                1.135
+              ],
+              [
+                0.0247,
+                0.24,
+                1.1247
+              ],
+              [
+                0.035,
+                0.24,
+                1.1
+              ],
+              [
+                0.0247,
+                0.24,
+                1.0753
+              ],
+              [
+                0.222,
+                0.89,
+                1.15
+              ],
+              [
+                0.118,
+                0.89,
+                1.15
+              ],
+              [
+                0.222,
+                0.89,
+                1.17
+              ],
+              [
+                0.118,
+                0.89,
+                1.17
+              ]
+            ]
+          }
+        ]
+      },
+      "desc": "Twin horizontal pressurised tanks on a bevelled steel skid: front and back rails, end beams and two transverse beams, V-notched cradles, gunmetal straps, amber end bands, top fill ports, corner lifting lugs, and a front valve manifold with two amber valve wheels, a header pipe, a support post and a pressure gauge."
+    },
+    {
+      "name": "scifi_floodlight_tower",
+      "files": [
+        "glb/scifi_floodlight_tower.glb",
+        "fbx/scifi_floodlight_tower.fbx"
+      ],
+      "tris": 692,
+      "tri_cap": 2500,
+      "category": "Props",
+      "size_m_width_height_depth": [
+        2.16,
+        5.6582,
+        1.12
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "GLB +Z, raw FBX -Z (Y-up)",
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "one box for the base housing, one convex hull for the mast, one convex hull for each lamp head and its arm.",
+        "shells": [
+          {
+            "node": "scifi_floodlight_tower-col-00",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.44,
+              0.0
+            ],
+            "bounds_size": [
+              1.12,
+              0.88,
+              1.12
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              0.44,
+              0.0
+            ],
+            "size": [
+              1.12,
+              0.88,
+              1.12
+            ]
+          },
+          {
+            "node": "scifi_floodlight_tower-col-01",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              3.05,
+              0.0
+            ],
+            "bounds_size": [
+              0.3142,
+              4.34,
+              0.3142
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                0.1571,
+                0.88,
+                -0.0651
+              ],
+              [
+                0.0651,
+                0.88,
+                -0.1571
+              ],
+              [
+                -0.0651,
+                0.88,
+                -0.1571
+              ],
+              [
+                -0.1571,
+                0.88,
+                -0.0651
+              ],
+              [
+                -0.1571,
+                0.88,
+                0.0651
+              ],
+              [
+                -0.0651,
+                0.88,
+                0.1571
+              ],
+              [
+                0.0651,
+                0.88,
+                0.1571
+              ],
+              [
+                0.1571,
+                0.88,
+                0.0651
+              ],
+              [
+                0.1293,
+                5.06,
+                -0.0536
+              ],
+              [
+                0.0536,
+                5.06,
+                -0.1293
+              ],
+              [
+                -0.0536,
+                5.06,
+                -0.1293
+              ],
+              [
+                -0.1293,
+                5.06,
+                -0.0536
+              ],
+              [
+                -0.1293,
+                5.06,
+                0.0536
+              ],
+              [
+                -0.0536,
+                5.06,
+                0.1293
+              ],
+              [
+                0.0536,
+                5.06,
+                0.1293
+              ],
+              [
+                0.1293,
+                5.06,
+                0.0536
+              ],
+              [
+                0.05,
+                5.2,
+                -0.0
+              ],
+              [
+                0.0354,
+                5.2,
+                -0.0354
+              ],
+              [
+                0.0,
+                5.2,
+                -0.05
+              ],
+              [
+                -0.0354,
+                5.2,
+                -0.0354
+              ],
+              [
+                -0.05,
+                5.2,
+                -0.0
+              ],
+              [
+                -0.0354,
+                5.2,
+                0.0354
+              ],
+              [
+                -0.0,
+                5.2,
+                0.05
+              ],
+              [
+                0.0354,
+                5.2,
+                0.0354
+              ],
+              [
+                0.0,
+                5.22,
+                -0.0
+              ]
+            ]
+          },
+          {
+            "node": "scifi_floodlight_tower-col-02",
+            "convex": true,
+            "bounds_center": [
+              0.565,
+              5.2991,
+              0.0885
+            ],
+            "bounds_size": [
+              1.03,
+              0.7182,
+              0.5223
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                0.1293,
+                4.94,
+                -0.0536
+              ],
+              [
+                0.0536,
+                4.94,
+                -0.1293
+              ],
+              [
+                0.0536,
+                4.94,
+                0.1293
+              ],
+              [
+                0.1293,
+                4.94,
+                0.0536
+              ],
+              [
+                0.0536,
+                5.06,
+                -0.1293
+              ],
+              [
+                0.0536,
+                5.06,
+                0.1293
+              ],
+              [
+                0.05,
+                5.2,
+                -0.0
+              ],
+              [
+                1.06,
+                5.3575,
+                -0.1663
+              ],
+              [
+                0.54,
+                5.6582,
+                -0.0568
+              ],
+              [
+                1.06,
+                5.6582,
+                -0.0568
+              ],
+              [
+                1.06,
+                5.2618,
+                0.0968
+              ],
+              [
+                1.08,
+                5.5841,
+                0.0971
+              ],
+              [
+                0.52,
+                5.6067,
+                0.1053
+              ],
+              [
+                1.08,
+                5.6067,
+                0.1053
+              ],
+              [
+                0.52,
+                5.4952,
+                0.3414
+              ],
+              [
+                1.08,
+                5.4952,
+                0.3414
+              ],
+              [
+                0.52,
+                5.5177,
+                0.3496
+              ],
+              [
+                1.08,
+                5.5177,
+                0.3496
+              ],
+              [
+                0.62,
+                5.4131,
+                -0.1727
+              ],
+              [
+                0.98,
+                5.4131,
+                -0.1727
+              ],
+              [
+                0.62,
+                5.6198,
+                -0.0974
+              ],
+              [
+                0.98,
+                5.6198,
+                -0.0974
+              ]
+            ]
+          },
+          {
+            "node": "scifi_floodlight_tower-col-03",
+            "convex": true,
+            "bounds_center": [
+              -0.565,
+              5.2991,
+              0.0885
+            ],
+            "bounds_size": [
+              1.03,
+              0.7182,
+              0.5223
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                -0.0536,
+                4.94,
+                -0.1293
+              ],
+              [
+                -0.1293,
+                4.94,
+                -0.0536
+              ],
+              [
+                -0.1293,
+                4.94,
+                0.0536
+              ],
+              [
+                -0.0536,
+                4.94,
+                0.1293
+              ],
+              [
+                -0.0536,
+                5.06,
+                -0.1293
+              ],
+              [
+                -0.0536,
+                5.06,
+                0.1293
+              ],
+              [
+                -0.05,
+                5.2,
+                -0.0
+              ],
+              [
+                -1.06,
+                5.3575,
+                -0.1663
+              ],
+              [
+                -1.06,
+                5.6582,
+                -0.0568
+              ],
+              [
+                -0.54,
+                5.6582,
+                -0.0568
+              ],
+              [
+                -1.06,
+                5.2618,
+                0.0968
+              ],
+              [
+                -1.08,
+                5.5841,
+                0.0971
+              ],
+              [
+                -1.08,
+                5.6067,
+                0.1053
+              ],
+              [
+                -0.52,
+                5.6067,
+                0.1053
+              ],
+              [
+                -1.08,
+                5.4952,
+                0.3414
+              ],
+              [
+                -0.52,
+                5.4952,
+                0.3414
+              ],
+              [
+                -1.08,
+                5.5177,
+                0.3496
+              ],
+              [
+                -0.52,
+                5.5177,
+                0.3496
+              ],
+              [
+                -0.98,
+                5.4131,
+                -0.1727
+              ],
+              [
+                -0.62,
+                5.4131,
+                -0.1727
+              ],
+              [
+                -0.98,
+                5.6198,
+                -0.0974
+              ],
+              [
+                -0.62,
+                5.6198,
+                -0.0974
+              ]
+            ]
+          }
+        ]
+      },
+      "desc": "Outpost floodlight and beacon tower: a bolted base flange, a chamfered base housing with an access door and an amber status light, a tapered octagonal mast with two collars, an amber beacon at the head collar, and two hooded lamp heads with amber lenses on a V yoke, tilted 20° down toward the front."
+    },
+    {
+      "name": "scifi_supply_pallet",
+      "files": [
+        "glb/scifi_supply_pallet.glb",
+        "fbx/scifi_supply_pallet.fbx"
+      ],
+      "tris": 1080,
+      "tri_cap": 2500,
+      "category": "Props",
+      "size_m_width_height_depth": [
+        1.6,
+        0.934,
+        1.2
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "GLB +Z, raw FBX -Z (Y-up)",
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "one box for the pallet and one box per case (straps and latches included).",
+        "shells": [
+          {
+            "node": "scifi_supply_pallet-col-00",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.095,
+              0.0
+            ],
+            "bounds_size": [
+              1.6,
+              0.19,
+              1.2
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              0.095,
+              0.0
+            ],
+            "size": [
+              1.6,
+              0.19,
+              1.2
+            ]
+          },
+          {
+            "node": "scifi_supply_pallet-col-01",
+            "convex": true,
+            "bounds_center": [
+              -0.26,
+              0.396,
+              0.0
+            ],
+            "bounds_size": [
+              0.92,
+              0.472,
+              0.644
+            ],
+            "type": "box",
+            "center": [
+              -0.26,
+              0.396,
+              0.0
+            ],
+            "size": [
+              0.92,
+              0.472,
+              0.644
+            ]
+          },
+          {
+            "node": "scifi_supply_pallet-col-02",
+            "convex": true,
+            "bounds_center": [
+              -0.28,
+              0.78,
+              0.0
+            ],
+            "bounds_size": [
+              0.52,
+              0.32,
+              0.464
+            ],
+            "type": "box",
+            "center": [
+              -0.28,
+              0.78,
+              0.0
+            ],
+            "size": [
+              0.52,
+              0.32,
+              0.464
+            ]
+          },
+          {
+            "node": "scifi_supply_pallet-col-03",
+            "convex": true,
+            "bounds_center": [
+              0.51,
+              0.366,
+              0.08
+            ],
+            "bounds_size": [
+              0.46,
+              0.412,
+              0.544
+            ],
+            "type": "box",
+            "center": [
+              0.51,
+              0.366,
+              0.08
+            ],
+            "size": [
+              0.46,
+              0.412,
+              0.544
+            ]
+          }
+        ]
+      },
+      "desc": "Ruggedised metal cargo pallet on three runners with a perimeter lip, carrying three chamfered field equipment cases (one stacked) with gunmetal end caps, front latches, amber straps and amber ID plates."
+    },
+    {
+      "name": "scifi_field_generator",
+      "files": [
+        "glb/scifi_field_generator.glb",
+        "fbx/scifi_field_generator.fbx"
+      ],
+      "tris": 972,
+      "tri_cap": 2500,
+      "category": "Props",
+      "size_m_width_height_depth": [
+        1.56,
+        1.71,
+        0.955
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "GLB +Z, raw FBX -Z (Y-up)",
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "one box for the body, skid and radiators, one convex hull over the exhaust stack, air inlet hood and lifting eyes.",
+        "shells": [
+          {
+            "node": "scifi_field_generator-col-00",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.555,
+              -0.0025
+            ],
+            "bounds_size": [
+              1.56,
+              1.11,
+              0.95
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              0.555,
+              -0.0025
+            ],
+            "size": [
+              1.56,
+              1.11,
+              0.95
+            ]
+          },
+          {
+            "node": "scifi_field_generator-col-01",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              1.42,
+              -0.0075
+            ],
+            "bounds_size": [
+              1.076,
+              0.58,
+              0.67
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                0.53,
+                1.13,
+                -0.1675
+              ],
+              [
+                0.5052,
+                1.13,
+                -0.2439
+              ],
+              [
+                0.4402,
+                1.13,
+                -0.2911
+              ],
+              [
+                0.3598,
+                1.13,
+                -0.2911
+              ],
+              [
+                0.2948,
+                1.13,
+                -0.2439
+              ],
+              [
+                0.27,
+                1.13,
+                -0.1675
+              ],
+              [
+                0.2948,
+                1.13,
+                -0.0911
+              ],
+              [
+                0.3598,
+                1.13,
+                -0.0439
+              ],
+              [
+                0.4402,
+                1.13,
+                -0.0439
+              ],
+              [
+                0.5052,
+                1.13,
+                -0.0911
+              ],
+              [
+                0.53,
+                1.65,
+                -0.1675
+              ],
+              [
+                0.5052,
+                1.65,
+                -0.2439
+              ],
+              [
+                0.4402,
+                1.65,
+                -0.2911
+              ],
+              [
+                0.3598,
+                1.65,
+                -0.2911
+              ],
+              [
+                0.3598,
+                1.65,
+                -0.0439
+              ],
+              [
+                0.4402,
+                1.65,
+                -0.0439
+              ],
+              [
+                0.5052,
+                1.65,
+                -0.0911
+              ],
+              [
+                0.46,
+                1.71,
+                -0.1675
+              ],
+              [
+                0.4485,
+                1.71,
+                -0.2028
+              ],
+              [
+                0.4185,
+                1.71,
+                -0.2246
+              ],
+              [
+                0.3815,
+                1.71,
+                -0.2246
+              ],
+              [
+                0.3515,
+                1.71,
+                -0.2028
+              ],
+              [
+                0.34,
+                1.71,
+                -0.1675
+              ],
+              [
+                0.3515,
+                1.71,
+                -0.1322
+              ],
+              [
+                0.3815,
+                1.71,
+                -0.1104
+              ],
+              [
+                0.4185,
+                1.71,
+                -0.1104
+              ],
+              [
+                0.4485,
+                1.71,
+                -0.1322
+              ],
+              [
+                -0.5,
+                1.23,
+                0.1925
+              ],
+              [
+                -0.5,
+                1.23,
+                0.2925
+              ],
+              [
+                -0.06,
+                1.23,
+                0.2925
+              ],
+              [
+                -0.538,
+                1.16,
+                0.3275
+              ],
+              [
+                -0.538,
+                1.16,
+                -0.3425
+              ],
+              [
+                0.538,
+                1.16,
+                0.3275
+              ],
+              [
+                0.538,
+                1.16,
+                0.2575
+              ]
+            ]
+          }
+        ]
+      },
+      "desc": "Portable field generator: a chamfered hull body on two skid runners with gunmetal end frames, louvred radiator slats on both ends, a recessed front readout (four-bar bezel around a teal screen set back), two teal status lights, an access panel with a latch, an exhaust stack with a teal band and a rain cap on three stays, an air inlet hood and three lifting eyes."
+    }
+  ],
+  "pack_files": [
+    "CONTACT_SHEET.png",
+    "CREDITS.md",
+    "HONEST_LOOK.md",
+    "LICENSE",
+    "MANIFEST.json",
+    "README.md",
+    "VALIDATION.json",
+    "glb/scifi_blast_wall_4m.glb",
+    "glb/scifi_comms_dish.glb",
+    "glb/scifi_field_generator.glb",
+    "glb/scifi_floodlight_tower.glb",
+    "glb/scifi_fuel_tank_skid.glb",
+    "glb/scifi_pad_deck_4m.glb",
+    "glb/scifi_perimeter_rail_4m.glb",
+    "glb/scifi_solar_array.glb",
+    "glb/scifi_supply_pallet.glb",
+    "fbx/scifi_blast_wall_4m.fbx",
+    "fbx/scifi_comms_dish.fbx",
+    "fbx/scifi_field_generator.fbx",
+    "fbx/scifi_floodlight_tower.fbx",
+    "fbx/scifi_fuel_tank_skid.fbx",
+    "fbx/scifi_pad_deck_4m.fbx",
+    "fbx/scifi_perimeter_rail_4m.fbx",
+    "fbx/scifi_solar_array.fbx",
+    "fbx/scifi_supply_pallet.fbx",
+    "tex/mat_amber_indicator_BaseColor.png",
+    "tex/mat_gunmetal_BaseColor.png",
+    "tex/mat_hull_brushed_BaseColor.png",
+    "tex/mat_teal_indicator_BaseColor.png",
+    "SHA256SUMS"
+  ]
+}

@@ -1,0 +1,185 @@
+{
+ "status": "3D ENGINE HOLD",
+ "unity_test": "not run (pre-engine-test)",
+ "method": "Blender 5.2.1 FBX and glTF importers re-reading the exported files; an independent GLB binary parse; raw FBX vertex read-back; numpy/mathutils measurements",
+ "gates": {
+  "market_plaza_tile_4m": {
+   "checks": {
+    "tris_within_cap_fbx_glb": true,
+    "material_slots_<=3_named": true,
+    "pivot_and_ground_contact": true,
+    "fbx_glb_agree": true,
+    "uv_present": true,
+    "flat_shaded": true,
+    "glb_closed_edges": true,
+    "glb_no_inward_parts": true,
+    "glb_no_degenerate_tris": true,
+    "glb_no_coplanar_same_facing_overlaps": true,
+    "glb_no_images": true,
+    "raw_fbx_points_equal_glb_turned_180": true,
+    "no_floating_parts": true,
+    "collider_matches_visual_size": true,
+    "module_is_4m_grid_size": true,
+    "tiles_at_4m_without_intersections": true,
+    "walkable_solid_collider_box": true,
+    "no_four_way_joints_in_3x3_field": true
+   },
+   "measured_geometry": "PASS"
+  },
+  "market_awning_stall_4m": {
+   "checks": {
+    "tris_within_cap_fbx_glb": true,
+    "material_slots_<=3_named": true,
+    "pivot_and_ground_contact": true,
+    "fbx_glb_agree": true,
+    "uv_present": true,
+    "flat_shaded": true,
+    "glb_closed_edges": true,
+    "glb_no_inward_parts": true,
+    "glb_no_degenerate_tris": true,
+    "glb_no_coplanar_same_facing_overlaps": true,
+    "glb_no_images": true,
+    "raw_fbx_points_equal_glb_turned_180": true,
+    "no_floating_parts": true,
+    "collider_matches_visual_size": true,
+    "module_is_4m_grid_size": true,
+    "tiles_at_4m_without_intersections": true
+   },
+   "measured_geometry": "PASS"
+  },
+  "market_handcart": {
+   "checks": {
+    "tris_within_cap_fbx_glb": true,
+    "material_slots_<=3_named": true,
+    "pivot_and_ground_contact": true,
+    "fbx_glb_agree": true,
+    "uv_present": true,
+    "flat_shaded": true,
+    "glb_closed_edges": true,
+    "glb_no_inward_parts": true,
+    "glb_no_degenerate_tris": true,
+    "glb_no_coplanar_same_facing_overlaps": true,
+    "glb_no_images": true,
+    "raw_fbx_points_equal_glb_turned_180": true,
+    "no_floating_parts": true,
+    "collider_matches_visual_size": true
+   },
+   "measured_geometry": "PASS"
+  },
+  "market_grain_sacks": {
+   "checks": {
+    "tris_within_cap_fbx_glb": true,
+    "material_slots_<=3_named": true,
+    "pivot_and_ground_contact": true,
+    "fbx_glb_agree": true,
+    "uv_present": true,
+    "flat_shaded": true,
+    "glb_closed_edges": true,
+    "glb_no_inward_parts": true,
+    "glb_no_degenerate_tris": true,
+    "glb_no_coplanar_same_facing_overlaps": true,
+    "glb_no_images": true,
+    "raw_fbx_points_equal_glb_turned_180": true,
+    "no_floating_parts": true,
+    "collider_matches_visual_size": true
+   },
+   "measured_geometry": "PASS"
+  },
+  "market_fabric_stand": {
+   "checks": {
+    "tris_within_cap_fbx_glb": true,
+    "material_slots_<=3_named": true,
+    "pivot_and_ground_contact": true,
+    "fbx_glb_agree": true,
+    "uv_present": true,
+    "flat_shaded": true,
+    "glb_closed_edges": true,
+    "glb_no_inward_parts": true,
+    "glb_no_degenerate_tris": true,
+    "glb_no_coplanar_same_facing_overlaps": true,
+    "glb_no_images": true,
+    "raw_fbx_points_equal_glb_turned_180": true,
+    "no_floating_parts": true,
+    "collider_matches_visual_size": true
+   },
+   "measured_geometry": "PASS"
+  },
+  "market_produce_bins": {
+   "checks": {
+    "tris_within_cap_fbx_glb": true,
+    "material_slots_<=3_named": true,
+    "pivot_and_ground_contact": true,
+    "fbx_glb_agree": true,
+    "uv_present": true,
+    "flat_shaded": true,
+    "glb_closed_edges": true,
+    "glb_no_inward_parts": true,
+    "glb_no_degenerate_tris": true,
+    "glb_no_coplanar_same_facing_overlaps": true,
+    "glb_no_images": true,
+    "raw_fbx_points_equal_glb_turned_180": true,
+    "no_floating_parts": true,
+    "collider_matches_visual_size": true
+   },
+   "measured_geometry": "PASS"
+  },
+  "market_merchant_counter": {
+   "checks": {
+    "tris_within_cap_fbx_glb": true,
+    "material_slots_<=3_named": true,
+    "pivot_and_ground_contact": true,
+    "fbx_glb_agree": true,
+    "uv_present": true,
+    "flat_shaded": true,
+    "glb_closed_edges": true,
+    "glb_no_inward_parts": true,
+    "glb_no_degenerate_tris": true,
+    "glb_no_coplanar_same_facing_overlaps": true,
+    "glb_no_images": true,
+    "raw_fbx_points_equal_glb_turned_180": true,
+    "no_floating_parts": true,
+    "collider_matches_visual_size": true
+   },
+   "measured_geometry": "PASS"
+  },
+  "market_stone_fountain": {
+   "checks": {
+    "tris_within_cap_fbx_glb": true,
+    "material_slots_<=3_named": true,
+    "pivot_and_ground_contact": true,
+    "fbx_glb_agree": true,
+    "uv_present": true,
+    "flat_shaded": true,
+    "glb_closed_edges": true,
+    "glb_no_inward_parts": true,
+    "glb_no_degenerate_tris": true,
+    "glb_no_coplanar_same_facing_overlaps": true,
+    "glb_no_images": true,
+    "raw_fbx_points_equal_glb_turned_180": true,
+    "no_floating_parts": true,
+    "collider_matches_visual_size": true
+   },
+   "measured_geometry": "PASS"
+  },
+  "market_lantern_post": {
+   "checks": {
+    "tris_within_cap_fbx_glb": true,
+    "material_slots_<=3_named": true,
+    "pivot_and_ground_contact": true,
+    "fbx_glb_agree": true,
+    "uv_present": true,
+    "flat_shaded": true,
+    "glb_closed_edges": true,
+    "glb_no_inward_parts": true,
+    "glb_no_degenerate_tris": true,
+    "glb_no_coplanar_same_facing_overlaps": true,
+    "glb_no_images": true,
+    "raw_fbx_points_equal_glb_turned_180": true,
+    "no_floating_parts": true,
+    "collider_matches_visual_size": true
+   },
+   "measured_geometry": "PASS"
+  }
+ },
+ "all_local_checks_pass": true
+}

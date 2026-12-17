@@ -1,0 +1,554 @@
+{
+  "pack": "openkit-alchemy-lab-b1",
+  "license": "CC0-1.0",
+  "units": "metres (1 unit = 1 m)",
+  "up": "Y (GLB and FBX)",
+  "grid": "4 m snap; alchemy_lab_wall_4m 4.00 m wide × 3.20 m high, back face at z = 0",
+  "facing": "GLB front +Z; raw FBX front −Z (FBX mesh = GLB mesh turned 180° about Y)",
+  "materials_mode": "slot colours only (no embedded or linked images), FBX path_mode STRIP; optional tiling albedos in tex/",
+  "engine_status": "3D ENGINE HOLD (pre-engine test; local geometry, GLB, FBX, UV, pivot and privacy checks passed)",
+  "camera_fade": "alchemy_lab_wall_4m is one mesh with three opaque slots and closed shells on a flat-backed core; nothing projects behind the back face or past the 4.00 m ends",
+  "renames": [],
+  "collision_check": "Names checked against the Open Kit 3D and 2D pack lists and earlier Open Kit families. The nearest existing items are an earlier alchemy props pack (alembic, hanging herb rack, mortar and pestle, potion bottle) and an apothecary props pack (balance scale). Every file here uses the alchemy_ prefix, so no file name collides; the models here are new.",
+  "judgment_calls": [
+    "Pack and file names follow the requested alchemy_ underscore names rather than the earlier kit's prop-/wall-/tile- hyphen style.",
+    "The wall pivot is on its flat back face (x centred, base at y = 0) rather than the bounds centre, so segments sit on a room boundary line.",
+    "The cauldron embers use the emerald brew slot (alchemical green fire) because the mesh already uses three slots.",
+    "A few herb leaf tips reach about 6 mm past the herb rack's 0.58 m collider box.",
+    "The cauldron charcoal lumps rest up to 9 mm above the floor on top of one another."
+  ],
+  "assets": [
+    {
+      "name": "alchemy_distill_bench",
+      "files": [
+        "glb/alchemy_distill_bench.glb",
+        "fbx/alchemy_distill_bench.fbx"
+      ],
+      "tris": 2288,
+      "tris_glb": 2288,
+      "material_slots": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "size_m_w_h_d": [
+        1.6,
+        1.595,
+        0.8
+      ],
+      "pivot": "bottom centre of the bounds (x and z centred, base at y = 0)",
+      "budget_tris": 2500,
+      "category": "Props",
+      "facing": "long side toward the front; the receiving flask sits front right of the still",
+      "desc": "Heavy timber worktable (top at 0.88 m) with aprons, stretchers and a lower shelf. On top: a brass brazier under a brass boiler and still head, a beak pipe to a brass condenser tub wrapped in a two-and-a-half-turn coil, an outlet pipe to a round-bottom receiving flask on a brass ring, a tall-necked corked flask, and a brass rack of three corked vials. Two corked bottles and a brass pot sit on the lower shelf.",
+      "colliders": {
+        "axes": "GLB axes: x right, y up, z front; metres",
+        "note": "one box for the table from the floor to the 0.88 m top, one convex shell for the brazier, boiler and still head, and one for the condenser, flasks and vial rack.",
+        "shells": [
+          {
+            "type": "box",
+            "center_m": [
+              0.0,
+              0.44,
+              0.0
+            ],
+            "size_m": [
+              1.6,
+              0.88,
+              0.8
+            ]
+          },
+          {
+            "type": "convex_mesh",
+            "bounds_center_m": [
+              -0.42,
+              1.2375,
+              -0.0326
+            ],
+            "bounds_size_m": [
+              0.32,
+              0.715,
+              0.3192
+            ]
+          },
+          {
+            "type": "convex_mesh",
+            "bounds_center_m": [
+              0.3114,
+              1.09,
+              0.006
+            ],
+            "bounds_size_m": [
+              0.8773,
+              0.42,
+              0.588
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "alchemy_potion_shelf",
+      "files": [
+        "glb/alchemy_potion_shelf.glb",
+        "fbx/alchemy_potion_shelf.fbx"
+      ],
+      "tris": 2456,
+      "tris_glb": 2456,
+      "material_slots": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "size_m_w_h_d": [
+        1.28,
+        2.25,
+        0.41
+      ],
+      "pivot": "bottom centre of the bounds (x and z centred, base at y = 0)",
+      "budget_tris": 2500,
+      "category": "Props",
+      "facing": "open shelves toward the front; plank back at the back",
+      "desc": "Tall open apothecary rack: two uprights on feet, plank back, four shelves with front gallery rails, a top board and an arched crest board. Holds twenty-four bottles, jars and vial groups of six kinds (tall and squat faceted bottles, round flasks, groups of three corked vials, large and small stoneware jars), with two more jars on the top board.",
+      "colliders": {
+        "axes": "GLB axes: x right, y up, z front; metres",
+        "note": "one box for the whole rack, 1.28 x 2.05 x 0.41 m (bottles, jars and the crest are inside or above it and need no collider of their own).",
+        "shells": [
+          {
+            "type": "box",
+            "center_m": [
+              0.0,
+              1.025,
+              0.0
+            ],
+            "size_m": [
+              1.28,
+              2.05,
+              0.41
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "alchemy_mortar_table",
+      "files": [
+        "glb/alchemy_mortar_table.glb",
+        "fbx/alchemy_mortar_table.fbx"
+      ],
+      "tris": 1548,
+      "tris_glb": 1548,
+      "material_slots": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "size_m_w_h_d": [
+        0.8,
+        1.117,
+        0.55
+      ],
+      "pivot": "bottom centre of the bounds (x and z centred, base at y = 0)",
+      "budget_tris": 2500,
+      "category": "Props",
+      "facing": "long side toward the front; bowls along the front edge",
+      "desc": "Compact preparation table (top at 0.77 m) on four turned legs with aprons, stretchers and a lower shelf. On top: a carved stone mortar with its pestle, a brass balance with two hanging pans, three brass weights and three small stone bowls. A stone jar and a brass bowl sit on the lower shelf.",
+      "colliders": {
+        "axes": "GLB axes: x right, y up, z front; metres",
+        "note": "one box for the table from the floor to the 0.77 m top, and one convex shell over the mortar, pestle, scale and bowls.",
+        "shells": [
+          {
+            "type": "box",
+            "center_m": [
+              0.0,
+              0.385,
+              0.0
+            ],
+            "size_m": [
+              0.8,
+              0.77,
+              0.55
+            ]
+          },
+          {
+            "type": "convex_mesh",
+            "bounds_center_m": [
+              0.001,
+              0.9435,
+              0.0
+            ],
+            "bounds_size_m": [
+              0.782,
+              0.3471,
+              0.53
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "alchemy_cauldron_tripod",
+      "files": [
+        "glb/alchemy_cauldron_tripod.glb",
+        "fbx/alchemy_cauldron_tripod.fbx"
+      ],
+      "tris": 2072,
+      "tris_glb": 2072,
+      "material_slots": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "size_m_w_h_d": [
+        1.506,
+        1.815,
+        1.355
+      ],
+      "pivot": "bottom centre of the bounds (x and z centred, base at y = 0)",
+      "budget_tris": 2500,
+      "category": "Props",
+      "facing": "one tripod leg toward the back; bail handle runs left to right",
+      "desc": "Cast-iron cauldron with a brewing emerald surface and bubbles, hung by a bail handle from an S-hook and a seven-link chain under the apex cap of a three-legged iron tripod. Below: a ring of ten hearth stones round a heap of charcoal lumps and emerald embers.",
+      "colliders": {
+        "axes": "GLB axes: x right, y up, z front; metres",
+        "note": "one low 10-sided cylinder over the hearth stones and charcoal, and one 12-sided cylinder round the cauldron; the three legs are thin enough to leave open (add capsules along them if needed).",
+        "shells": [
+          {
+            "type": "convex_mesh",
+            "bounds_center_m": [
+              0.0,
+              0.07,
+              0.1744
+            ],
+            "bounds_size_m": [
+              1.12,
+              0.14,
+              1.0652
+            ]
+          },
+          {
+            "type": "convex_mesh",
+            "bounds_center_m": [
+              0.0,
+              0.51,
+              0.1744
+            ],
+            "bounds_size_m": [
+              0.64,
+              0.5,
+              0.64
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "alchemy_herb_rack",
+      "files": [
+        "glb/alchemy_herb_rack.glb",
+        "fbx/alchemy_herb_rack.fbx"
+      ],
+      "tris": 2468,
+      "tris_glb": 2468,
+      "material_slots": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "size_m_w_h_d": [
+        1.4,
+        1.8,
+        0.591
+      ],
+      "pivot": "bottom centre of the bounds (x and z centred, base at y = 0)",
+      "budget_tris": 2500,
+      "category": "Props",
+      "facing": "long side toward the front",
+      "desc": "Freestanding timber drying frame, 1.40 m wide: two end frames on foot sleds, two hanging poles and a ridge pole, ten twine-tied herb bundles hanging from the poles, and a rimmed lower tray with four leafy sprigs laid out to dry.",
+      "colliders": {
+        "axes": "GLB axes: x right, y up, z front; metres",
+        "note": "one box for the whole frame, 1.40 x 1.80 x 0.58 m. The hanging bundles are inside it; swap in two thin end-frame boxes and the tray if you want to walk under the poles.",
+        "shells": [
+          {
+            "type": "box",
+            "center_m": [
+              0.0,
+              0.9,
+              -0.0057
+            ],
+            "size_m": [
+              1.4,
+              1.8,
+              0.58
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "alchemy_tome_lectern",
+      "files": [
+        "glb/alchemy_tome_lectern.glb",
+        "fbx/alchemy_tome_lectern.fbx"
+      ],
+      "tris": 808,
+      "tris_glb": 808,
+      "material_slots": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "size_m_w_h_d": [
+        0.66,
+        1.186,
+        0.552
+      ],
+      "pivot": "bottom centre of the bounds (x and z centred, base at y = 0)",
+      "budget_tris": 2500,
+      "category": "Props",
+      "facing": "desk slopes down toward the front; open lower shelf toward the front",
+      "desc": "Timber reading lectern on a plinth: side panels, a sloped desk with a book ledge, a front rail and a lower shelf. An open leather-bound grimoire with curved page blocks and a ribbon lies on the desk; a leather scroll case, a tied scroll and two closed books sit on the lower shelf, and three more scrolls lie on the floor board.",
+      "colliders": {
+        "axes": "GLB axes: x right, y up, z front; metres",
+        "note": "one box for the plinth and one convex shell for the stand, desk and open book.",
+        "shells": [
+          {
+            "type": "box",
+            "center_m": [
+              0.0,
+              0.04,
+              -0.0062
+            ],
+            "size_m": [
+              0.66,
+              0.08,
+              0.54
+            ]
+          },
+          {
+            "type": "convex_mesh",
+            "bounds_center_m": [
+              0.0,
+              0.6325,
+              0.0165
+            ],
+            "bounds_size_m": [
+              0.66,
+              1.1061,
+              0.5193
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "alchemy_ingredient_cabinet",
+      "files": [
+        "glb/alchemy_ingredient_cabinet.glb",
+        "fbx/alchemy_ingredient_cabinet.fbx"
+      ],
+      "tris": 2216,
+      "tris_glb": 2216,
+      "material_slots": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "size_m_w_h_d": [
+        1.196,
+        1.595,
+        0.503
+      ],
+      "pivot": "bottom centre of the bounds (x and z centred, base at y = 0)",
+      "budget_tris": 2500,
+      "category": "Props",
+      "facing": "drawers and cubbies toward the front",
+      "desc": "Apothecary drawer chest: fourteen drawers in four staggered rows, each with a brass knob and a brass label plate, a counter board, three upper cubbies with six stoneware jars (lidded and banded), a top, a cornice with brass corner straps, and a plinth.",
+      "colliders": {
+        "axes": "GLB axes: x right, y up, z front; metres",
+        "note": "one box for the whole chest, 1.19 x 1.60 x 0.50 m (drawers and jars are inside it).",
+        "shells": [
+          {
+            "type": "box",
+            "center_m": [
+              0.0,
+              0.7975,
+              -0.0015
+            ],
+            "size_m": [
+              1.19,
+              1.595,
+              0.5
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "alchemy_reagent_stand",
+      "files": [
+        "glb/alchemy_reagent_stand.glb",
+        "fbx/alchemy_reagent_stand.fbx"
+      ],
+      "tris": 1144,
+      "tris_glb": 1144,
+      "material_slots": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "size_m_w_h_d": [
+        0.6,
+        1.482,
+        0.6
+      ],
+      "pivot": "bottom centre of the bounds (x and z centred, base at y = 0)",
+      "budget_tris": 2500,
+      "category": "Props",
+      "facing": "square base; no one-sided front",
+      "desc": "Carved stone display pedestal: stepped base, eight-sided column with two brass bands and a flared capital, and a brass tray. A five-crystal cluster stands in a raised brass cup with three claws; two smaller clusters on rock lumps are held by two-prong brass clamps.",
+      "colliders": {
+        "axes": "GLB axes: x right, y up, z front; metres",
+        "note": "one box for the stepped base, one 8-sided cylinder for the column and capital, and one convex shell for the tray and crystals.",
+        "shells": [
+          {
+            "type": "box",
+            "center_m": [
+              0.0,
+              0.07,
+              0.0
+            ],
+            "size_m": [
+              0.6,
+              0.14,
+              0.6
+            ]
+          },
+          {
+            "type": "convex_mesh",
+            "bounds_center_m": [
+              0.0,
+              0.545,
+              0.0
+            ],
+            "bounds_size_m": [
+              0.3326,
+              0.81,
+              0.3326
+            ]
+          },
+          {
+            "type": "convex_mesh",
+            "bounds_center_m": [
+              0.0,
+              1.216,
+              0.0
+            ],
+            "bounds_size_m": [
+              0.55,
+              0.532,
+              0.55
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "alchemy_lab_wall_4m",
+      "files": [
+        "glb/alchemy_lab_wall_4m.glb",
+        "fbx/alchemy_lab_wall_4m.fbx"
+      ],
+      "tris": 2296,
+      "tris_glb": 2296,
+      "material_slots": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "size_m_w_h_d": [
+        4.0,
+        3.2,
+        0.68
+      ],
+      "pivot": "x centred, base at y = 0, flat back face at z = 0 (the wall body runs from z = 0 toward +z)",
+      "budget_tris": 3500,
+      "category": "Architecture",
+      "facing": "dressed face, alcove and shelf toward the front; flat back face",
+      "desc": "Modular dressed-stone laboratory wall, 4.00 m wide and 3.20 m high: a dark-stone plinth course, staggered ashlar courses, a recessed round-arched alcove (1.20 m wide, 0.80 to 2.20 m) with seven voussoirs, a proud keystone, a stone sill and a small timber shelf, and a full-width timber header beam carrying a 3.70 m shelf on four brackets.",
+      "colliders": {
+        "axes": "GLB axes: x right, y up, z front; metres",
+        "note": "one box for the wall body, 4.00 x 3.20 x 0.48 m, from the back face to the plinth front (the alcove is filled), and one box for the header shelf and its brackets.",
+        "shells": [
+          {
+            "type": "box",
+            "center_m": [
+              0.0,
+              1.6,
+              0.24
+            ],
+            "size_m": [
+              4.0,
+              3.2,
+              0.48
+            ]
+          },
+          {
+            "type": "box",
+            "center_m": [
+              0.0,
+              2.53,
+              0.58
+            ],
+            "size_m": [
+              3.7,
+              0.24,
+              0.2
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pack_files": [
+    "CONTACT_SHEET.png",
+    "CREDITS.md",
+    "HONEST_LOOK.md",
+    "LICENSE",
+    "MANIFEST.json",
+    "README.md",
+    "SHA256SUMS",
+    "VALIDATION.json",
+    "fbx/alchemy_cauldron_tripod.fbx",
+    "fbx/alchemy_distill_bench.fbx",
+    "fbx/alchemy_herb_rack.fbx",
+    "fbx/alchemy_ingredient_cabinet.fbx",
+    "fbx/alchemy_lab_wall_4m.fbx",
+    "fbx/alchemy_mortar_table.fbx",
+    "fbx/alchemy_potion_shelf.fbx",
+    "fbx/alchemy_reagent_stand.fbx",
+    "fbx/alchemy_tome_lectern.fbx",
+    "glb/alchemy_cauldron_tripod.glb",
+    "glb/alchemy_distill_bench.glb",
+    "glb/alchemy_herb_rack.glb",
+    "glb/alchemy_ingredient_cabinet.glb",
+    "glb/alchemy_lab_wall_4m.glb",
+    "glb/alchemy_mortar_table.glb",
+    "glb/alchemy_potion_shelf.glb",
+    "glb/alchemy_reagent_stand.glb",
+    "glb/alchemy_tome_lectern.glb",
+    "tex/mat_brass_BaseColor.png",
+    "tex/mat_brew_BaseColor.png",
+    "tex/mat_crystal_BaseColor.png",
+    "tex/mat_dark_stone_BaseColor.png",
+    "tex/mat_emerald_glass_BaseColor.png",
+    "tex/mat_herb_BaseColor.png",
+    "tex/mat_iron_BaseColor.png",
+    "tex/mat_leather_BaseColor.png",
+    "tex/mat_oak_timber_BaseColor.png",
+    "tex/mat_parchment_BaseColor.png",
+    "tex/mat_sandstone_BaseColor.png",
+    "tex/mat_stoneware_BaseColor.png",
+    "tex/mat_twine_BaseColor.png"
+  ]
+}

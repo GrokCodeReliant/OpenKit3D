@@ -1,0 +1,2597 @@
+{
+  "pack": "openkit-sewer-cistern-b1",
+  "license": "CC0-1.0",
+  "units": "metres (1 BU = 1 m)",
+  "up": "Z (Blender) / Y (GLB, FBX)",
+  "grid_m": 4.0,
+  "materials_mode": "flat colour slots (GLB and FBX hold colours only), FBX path_mode STRIP",
+  "engine_status": "3D ENGINE HOLD",
+  "renames": [],
+  "collision_check": "The pack name openkit-sewer-cistern-b1 and the nine sewer_ asset names are unique across every staged Open Kit pack manifest and the earlier Open Kit 3D plans. The nearest items by subject are 2D sewer tiles: images in PNG and SVG with different names and formats.",
+  "judgment_calls": [
+    "Asset names use sewer_ snake_case stems, like the other 2026-12-02 3D sets.",
+    "The tunnel wall, the sluice wall and the walkway floor tile are 4 m modules on a 4 m grid. The walkway floor tile uses a floor_top pivot (walking surface at height 0, tile extends 0.20 m below). All other pieces are bottom-centre, and the pivot of every piece is the centre of its bounding box on the ground plane.",
+    "Facing in the raw exported frames: GLB front +Z, raw FBX front -Z (Y-up); the FBX copy is the GLB copy turned 180 deg about the vertical. The plank bridge, the iron pipe and the drain grate look alike from both sides. The engine import frame is still to be measured.",
+    "Masonry joints: every joint of the tunnel wall (three modules side by side), the sluice wall (three modules side by side) and the walkway floor tile (a 3 x 3 field of tiles, curb row, slab rows and channel slabs) meets as a T on the logical stone layout; end stones span two courses in offset pairs. The pillar half-drum cuts turn by a quarter every course, and the drain frame joints are staggered half a step between its two rings.",
+    "The sluice grate is a header bar with eleven vertical bars hanging beneath it, all ending in points and all parallel. The drain cover is eight parallel slotted bars in one direction. The handwheel has six spokes at 30, 90, 150, 210, 270 and 330 deg in the horizontal plane. The lantern cage has six vertical bars between a hex base plate and a hex cap.",
+    "The walkway floor tile has a recessed channel 0.80 m wide and 0.12 m deep along the front edge; its collider is one solid box, so the channel recess is a visual feature.",
+    "The Accent slot is lichen green on the walls, floor, pillar and drain grate, damp stone on the bridge bearing pads, rust orange on the pipe collars, bolts and rivets, warm brass on the valve wheel and warm lamp glow on the lantern. Slot colours are named per asset in the README.",
+    "Colliders: the walkway floor tile is a solid walkable box; the walls use boxes per structural part; the sluice grate is covered by boxes so the arch mouth is closed; the lantern arm uses one box over its bounding volume. Boxes or convex shells are used for every other piece so the collider union matches the visual size.",
+    "Occlusion fade: the tunnel wall, sluice wall and cistern pillar are tagged as single-renderer pieces for a camera fade; fade shader testing is pending.",
+    "Vertex positions are quantised to a 0.1 mm grid at export so raw FBX and GLB read-backs agree exactly after rounding. The build orients every closed part outward by its signed volume before export.",
+    "Slot albedos in tex/ are optional procedural noise kept beside the models; the GLB and FBX materials hold flat colours only."
+  ],
+  "assets": [
+    {
+      "name": "sewer_tunnel_wall_4m",
+      "files": [
+        "glb/sewer_tunnel_wall_4m.glb",
+        "fbx/sewer_tunnel_wall_4m.fbx"
+      ],
+      "tris": 1884,
+      "tri_cap": 3500,
+      "category": "Architecture",
+      "size_m_width_height_depth": [
+        4.0,
+        3.46,
+        0.76
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "GLB +Z, raw FBX -Z (Y-up)",
+      "occlusion_fade": true,
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "one solid box for the wall body (the blind alcove is covered) and one box over the projecting cornice ledge.",
+        "shells": [
+          {
+            "node": "sewer_tunnel_wall_4m_col_00",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              1.55,
+              -0.08
+            ],
+            "bounds_size": [
+              4.0,
+              3.1,
+              0.6
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              1.55,
+              -0.08
+            ],
+            "size": [
+              4.0,
+              3.1,
+              0.6
+            ]
+          },
+          {
+            "node": "sewer_tunnel_wall_4m_col_01",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              3.28,
+              0.0
+            ],
+            "bounds_size": [
+              4.0,
+              0.36,
+              0.76
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              3.28,
+              0.0
+            ],
+            "size": [
+              4.0,
+              0.36,
+              0.76
+            ]
+          }
+        ]
+      },
+      "desc": "Damp dressed-stone sewer wall: six courses of ashlar in staggered running bond with paired end stones at both ends, a dark core behind the 16 mm joints and a recessed blind alcove (1.00 m wide, 0.96 m tall) with a projecting stone sill. Two iron mounting rings hang from plates on the front face, lichen patches sit on the lower courses and under the cornice, and a seventh course of heavy cornice stones projects 0.16 m along the top of the front."
+    },
+    {
+      "name": "sewer_sluice_wall_4m",
+      "files": [
+        "glb/sewer_sluice_wall_4m.glb",
+        "fbx/sewer_sluice_wall_4m.fbx"
+      ],
+      "tris": 2528,
+      "tri_cap": 3500,
+      "category": "Architecture",
+      "size_m_width_height_depth": [
+        4.0,
+        3.1,
+        0.87
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "GLB +Z, raw FBX -Z (Y-up)",
+      "occlusion_fade": true,
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "boxes for the piers and the stepped haunches of the arch, one box over the crown, one over the lowered grate header and its vertical bars (the mouth is closed by the grate), and one over the invert slab with its apron.",
+        "shells": [
+          {
+            "node": "sewer_sluice_wall_4m_col_00",
+            "convex": true,
+            "bounds_center": [
+              -1.55,
+              1.55,
+              -0.085
+            ],
+            "bounds_size": [
+              0.9,
+              3.1,
+              0.7
+            ],
+            "type": "box",
+            "center": [
+              -1.55,
+              1.55,
+              -0.085
+            ],
+            "size": [
+              0.9,
+              3.1,
+              0.7
+            ]
+          },
+          {
+            "node": "sewer_sluice_wall_4m_col_01",
+            "convex": true,
+            "bounds_center": [
+              1.55,
+              1.55,
+              -0.085
+            ],
+            "bounds_size": [
+              0.9,
+              3.1,
+              0.7
+            ],
+            "type": "box",
+            "center": [
+              1.55,
+              1.55,
+              -0.085
+            ],
+            "size": [
+              0.9,
+              3.1,
+              0.7
+            ]
+          },
+          {
+            "node": "sewer_sluice_wall_4m_col_02",
+            "convex": true,
+            "bounds_center": [
+              -0.95,
+              0.9,
+              -0.085
+            ],
+            "bounds_size": [
+              0.3,
+              1.8,
+              0.7
+            ],
+            "type": "box",
+            "center": [
+              -0.95,
+              0.9,
+              -0.085
+            ],
+            "size": [
+              0.3,
+              1.8,
+              0.7
+            ]
+          },
+          {
+            "node": "sewer_sluice_wall_4m_col_03",
+            "convex": true,
+            "bounds_center": [
+              0.95,
+              0.9,
+              -0.085
+            ],
+            "bounds_size": [
+              0.3,
+              1.8,
+              0.7
+            ],
+            "type": "box",
+            "center": [
+              0.95,
+              0.9,
+              -0.085
+            ],
+            "size": [
+              0.3,
+              1.8,
+              0.7
+            ]
+          },
+          {
+            "node": "sewer_sluice_wall_4m_col_04",
+            "convex": true,
+            "bounds_center": [
+              -0.95,
+              1.875,
+              -0.085
+            ],
+            "bounds_size": [
+              0.3,
+              0.15,
+              0.7
+            ],
+            "type": "box",
+            "center": [
+              -0.95,
+              1.875,
+              -0.085
+            ],
+            "size": [
+              0.3,
+              0.15,
+              0.7
+            ]
+          },
+          {
+            "node": "sewer_sluice_wall_4m_col_05",
+            "convex": true,
+            "bounds_center": [
+              0.95,
+              1.875,
+              -0.085
+            ],
+            "bounds_size": [
+              0.3,
+              0.15,
+              0.7
+            ],
+            "type": "box",
+            "center": [
+              0.95,
+              1.875,
+              -0.085
+            ],
+            "size": [
+              0.3,
+              0.15,
+              0.7
+            ]
+          },
+          {
+            "node": "sewer_sluice_wall_4m_col_06",
+            "convex": true,
+            "bounds_center": [
+              -0.9429,
+              2.025,
+              -0.085
+            ],
+            "bounds_size": [
+              0.3142,
+              0.15,
+              0.7
+            ],
+            "type": "box",
+            "center": [
+              -0.9429,
+              2.025,
+              -0.085
+            ],
+            "size": [
+              0.3142,
+              0.15,
+              0.7
+            ]
+          },
+          {
+            "node": "sewer_sluice_wall_4m_col_07",
+            "convex": true,
+            "bounds_center": [
+              0.9429,
+              2.025,
+              -0.085
+            ],
+            "bounds_size": [
+              0.3142,
+              0.15,
+              0.7
+            ],
+            "type": "box",
+            "center": [
+              0.9429,
+              2.025,
+              -0.085
+            ],
+            "size": [
+              0.3142,
+              0.15,
+              0.7
+            ]
+          },
+          {
+            "node": "sewer_sluice_wall_4m_col_08",
+            "convex": true,
+            "bounds_center": [
+              -0.9208,
+              2.175,
+              -0.085
+            ],
+            "bounds_size": [
+              0.3584,
+              0.15,
+              0.7
+            ],
+            "type": "box",
+            "center": [
+              -0.9208,
+              2.175,
+              -0.085
+            ],
+            "size": [
+              0.3584,
+              0.15,
+              0.7
+            ]
+          },
+          {
+            "node": "sewer_sluice_wall_4m_col_09",
+            "convex": true,
+            "bounds_center": [
+              0.9208,
+              2.175,
+              -0.085
+            ],
+            "bounds_size": [
+              0.3584,
+              0.15,
+              0.7
+            ],
+            "type": "box",
+            "center": [
+              0.9208,
+              2.175,
+              -0.085
+            ],
+            "size": [
+              0.3584,
+              0.15,
+              0.7
+            ]
+          },
+          {
+            "node": "sewer_sluice_wall_4m_col_10",
+            "convex": true,
+            "bounds_center": [
+              -0.8807,
+              2.325,
+              -0.085
+            ],
+            "bounds_size": [
+              0.4386,
+              0.15,
+              0.7
+            ],
+            "type": "box",
+            "center": [
+              -0.8807,
+              2.325,
+              -0.085
+            ],
+            "size": [
+              0.4386,
+              0.15,
+              0.7
+            ]
+          },
+          {
+            "node": "sewer_sluice_wall_4m_col_11",
+            "convex": true,
+            "bounds_center": [
+              0.8807,
+              2.325,
+              -0.085
+            ],
+            "bounds_size": [
+              0.4386,
+              0.15,
+              0.7
+            ],
+            "type": "box",
+            "center": [
+              0.8807,
+              2.325,
+              -0.085
+            ],
+            "size": [
+              0.4386,
+              0.15,
+              0.7
+            ]
+          },
+          {
+            "node": "sewer_sluice_wall_4m_col_12",
+            "convex": true,
+            "bounds_center": [
+              -0.8146,
+              2.475,
+              -0.085
+            ],
+            "bounds_size": [
+              0.5708,
+              0.15,
+              0.7
+            ],
+            "type": "box",
+            "center": [
+              -0.8146,
+              2.475,
+              -0.085
+            ],
+            "size": [
+              0.5708,
+              0.15,
+              0.7
+            ]
+          },
+          {
+            "node": "sewer_sluice_wall_4m_col_13",
+            "convex": true,
+            "bounds_center": [
+              0.8146,
+              2.475,
+              -0.085
+            ],
+            "bounds_size": [
+              0.5708,
+              0.15,
+              0.7
+            ],
+            "type": "box",
+            "center": [
+              0.8146,
+              2.475,
+              -0.085
+            ],
+            "size": [
+              0.5708,
+              0.15,
+              0.7
+            ]
+          },
+          {
+            "node": "sewer_sluice_wall_4m_col_14",
+            "convex": true,
+            "bounds_center": [
+              -0.6892,
+              2.575,
+              -0.085
+            ],
+            "bounds_size": [
+              0.8216,
+              0.05,
+              0.7
+            ],
+            "type": "box",
+            "center": [
+              -0.6892,
+              2.575,
+              -0.085
+            ],
+            "size": [
+              0.8216,
+              0.05,
+              0.7
+            ]
+          },
+          {
+            "node": "sewer_sluice_wall_4m_col_15",
+            "convex": true,
+            "bounds_center": [
+              0.6892,
+              2.575,
+              -0.085
+            ],
+            "bounds_size": [
+              0.8216,
+              0.05,
+              0.7
+            ],
+            "type": "box",
+            "center": [
+              0.6892,
+              2.575,
+              -0.085
+            ],
+            "size": [
+              0.8216,
+              0.05,
+              0.7
+            ]
+          },
+          {
+            "node": "sewer_sluice_wall_4m_col_16",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              2.85,
+              -0.085
+            ],
+            "bounds_size": [
+              2.2,
+              0.5,
+              0.7
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              2.85,
+              -0.085
+            ],
+            "size": [
+              2.2,
+              0.5,
+              0.7
+            ]
+          },
+          {
+            "node": "sewer_sluice_wall_4m_col_17",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              1.79,
+              0.085
+            ],
+            "bounds_size": [
+              1.74,
+              0.12,
+              0.14
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              1.79,
+              0.085
+            ],
+            "size": [
+              1.74,
+              0.12,
+              0.14
+            ]
+          },
+          {
+            "node": "sewer_sluice_wall_4m_col_18",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              1.05,
+              0.085
+            ],
+            "bounds_size": [
+              1.44,
+              1.46,
+              0.06
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              1.05,
+              0.085
+            ],
+            "size": [
+              1.44,
+              1.46,
+              0.06
+            ]
+          },
+          {
+            "node": "sewer_sluice_wall_4m_col_19",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.045,
+              0.025
+            ],
+            "bounds_size": [
+              1.68,
+              0.09,
+              0.82
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              0.045,
+              0.025
+            ],
+            "size": [
+              1.68,
+              0.09,
+              0.82
+            ]
+          }
+        ]
+      },
+      "desc": "Arched drainage culvert wall: two piers of staggered ashlar frame a semicircular outfall arch 1.60 m wide. A front ring of nine wedge voussoirs with a wider keystone sits over a recessed, narrower stone ring (1.28 m wide) with stone liners down both jambs, an invert slab with a projecting apron and a dark core in the spandrels. A lowered iron grate hangs in the arch: one header bar with eleven vertical bars beneath it, pointed tips at 0.32 m."
+    },
+    {
+      "name": "sewer_walkway_floor_4m",
+      "files": [
+        "glb/sewer_walkway_floor_4m.glb",
+        "fbx/sewer_walkway_floor_4m.fbx"
+      ],
+      "tris": 728,
+      "tri_cap": 3500,
+      "category": "Architecture",
+      "size_m_width_height_depth": [
+        4.0,
+        0.2,
+        4.0
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "floor_top (walking surface at height 0, centred)",
+      "front": "GLB +Z, raw FBX -Z (Y-up)",
+      "occlusion_fade": false,
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "one solid box over the whole 4 x 4 m cell, top at the walking surface. The recessed channel and the joints are covered by the collider top.",
+        "shells": [
+          {
+            "node": "sewer_walkway_floor_4m_col_00",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              -0.1,
+              0.0
+            ],
+            "bounds_size": [
+              4.0,
+              0.2,
+              4.0
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              -0.1,
+              0.0
+            ],
+            "size": [
+              4.0,
+              0.2,
+              4.0
+            ]
+          }
+        ]
+      },
+      "desc": "Walkable 4 × 4 m sewer floor tile: 14 heavy 0.20 m thick stone slabs in five staggered rows (the curb row runs along the channel), set over a dark core that shows in the 16 mm joints, and a recessed drainage channel 0.80 m wide and 0.12 m deep along the front edge with 3 floor slabs and lichen mounds. All joints meet as T joints on the logical stone layout of a 3 × 3 field of tiles. The top surface is at height 0."
+    },
+    {
+      "name": "sewer_cistern_pillar",
+      "files": [
+        "glb/sewer_cistern_pillar.glb",
+        "fbx/sewer_cistern_pillar.fbx"
+      ],
+      "tris": 668,
+      "tri_cap": 3500,
+      "category": "Architecture",
+      "size_m_width_height_depth": [
+        1.6,
+        3.52,
+        1.6
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "GLB +Z, raw FBX -Z (Y-up)",
+      "occlusion_fade": true,
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "three convex hulls over the stepped plinth, the chamfered shaft with its lichen band, and the flared capital with its abacus.",
+        "shells": [
+          {
+            "node": "sewer_cistern_pillar_col_00",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.25,
+              0.0
+            ],
+            "bounds_size": [
+              1.4,
+              0.5,
+              1.4
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                -0.56,
+                0.0,
+                0.7
+              ],
+              [
+                -0.56,
+                0.5,
+                0.7
+              ],
+              [
+                0.56,
+                0.0,
+                0.7
+              ],
+              [
+                0.56,
+                0.5,
+                0.7
+              ],
+              [
+                0.7,
+                0.0,
+                0.56
+              ],
+              [
+                0.7,
+                0.5,
+                0.56
+              ],
+              [
+                0.7,
+                0.0,
+                -0.56
+              ],
+              [
+                0.7,
+                0.5,
+                -0.56
+              ],
+              [
+                0.56,
+                0.0,
+                -0.7
+              ],
+              [
+                0.56,
+                0.5,
+                -0.7
+              ],
+              [
+                -0.56,
+                0.0,
+                -0.7
+              ],
+              [
+                -0.56,
+                0.5,
+                -0.7
+              ],
+              [
+                -0.7,
+                0.0,
+                -0.56
+              ],
+              [
+                -0.7,
+                0.5,
+                -0.56
+              ],
+              [
+                -0.7,
+                0.0,
+                0.56
+              ],
+              [
+                -0.7,
+                0.5,
+                0.56
+              ]
+            ]
+          },
+          {
+            "node": "sewer_cistern_pillar_col_01",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              1.65,
+              0.0
+            ],
+            "bounds_size": [
+              0.92,
+              2.3,
+              0.92
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                -0.3,
+                0.5,
+                0.46
+              ],
+              [
+                -0.3,
+                2.8,
+                0.46
+              ],
+              [
+                0.3,
+                0.5,
+                0.46
+              ],
+              [
+                0.3,
+                2.8,
+                0.46
+              ],
+              [
+                0.46,
+                0.5,
+                0.3
+              ],
+              [
+                0.46,
+                2.8,
+                0.3
+              ],
+              [
+                0.46,
+                0.5,
+                -0.3
+              ],
+              [
+                0.46,
+                2.8,
+                -0.3
+              ],
+              [
+                0.3,
+                0.5,
+                -0.46
+              ],
+              [
+                0.3,
+                2.8,
+                -0.46
+              ],
+              [
+                -0.3,
+                0.5,
+                -0.46
+              ],
+              [
+                -0.3,
+                2.8,
+                -0.46
+              ],
+              [
+                -0.46,
+                0.5,
+                -0.3
+              ],
+              [
+                -0.46,
+                2.8,
+                -0.3
+              ],
+              [
+                -0.46,
+                0.5,
+                0.3
+              ],
+              [
+                -0.46,
+                2.8,
+                0.3
+              ]
+            ]
+          },
+          {
+            "node": "sewer_cistern_pillar_col_02",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              3.16,
+              0.0
+            ],
+            "bounds_size": [
+              1.6,
+              0.72,
+              1.6
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                -0.66,
+                2.8,
+                0.8
+              ],
+              [
+                -0.66,
+                3.52,
+                0.8
+              ],
+              [
+                0.66,
+                2.8,
+                0.8
+              ],
+              [
+                0.66,
+                3.52,
+                0.8
+              ],
+              [
+                0.8,
+                2.8,
+                0.66
+              ],
+              [
+                0.8,
+                3.52,
+                0.66
+              ],
+              [
+                0.8,
+                2.8,
+                -0.66
+              ],
+              [
+                0.8,
+                3.52,
+                -0.66
+              ],
+              [
+                0.66,
+                2.8,
+                -0.8
+              ],
+              [
+                0.66,
+                3.52,
+                -0.8
+              ],
+              [
+                -0.66,
+                2.8,
+                -0.8
+              ],
+              [
+                -0.66,
+                3.52,
+                -0.8
+              ],
+              [
+                -0.8,
+                2.8,
+                -0.66
+              ],
+              [
+                -0.8,
+                3.52,
+                -0.66
+              ],
+              [
+                -0.8,
+                2.8,
+                0.66
+              ],
+              [
+                -0.8,
+                3.52,
+                0.66
+              ]
+            ]
+          }
+        ]
+      },
+      "desc": "Heavy vault pier: a two-step chamfered plinth, a chamfered square shaft of four courses cut into half-drums (the cut turns by a quarter each course), a lichen band around the middle, a flared corbel capital in five lofted steps and a square abacus slab on top."
+    },
+    {
+      "name": "sewer_plank_bridge",
+      "files": [
+        "glb/sewer_plank_bridge.glb",
+        "fbx/sewer_plank_bridge.fbx"
+      ],
+      "tris": 1948,
+      "tri_cap": 2500,
+      "category": "Props",
+      "size_m_width_height_depth": [
+        3.44,
+        0.64,
+        1.24
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "both sides alike (symmetric)",
+      "occlusion_fade": false,
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "one box over each stringer and each stone bearing pad, one solid box over the deck planks and one box over each side curb rail.",
+        "shells": [
+          {
+            "node": "sewer_plank_bridge_col_00",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.24,
+              0.46
+            ],
+            "bounds_size": [
+              3.2,
+              0.3,
+              0.2
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              0.24,
+              0.46
+            ],
+            "size": [
+              3.2,
+              0.3,
+              0.2
+            ]
+          },
+          {
+            "node": "sewer_plank_bridge_col_01",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.24,
+              -0.46
+            ],
+            "bounds_size": [
+              3.2,
+              0.3,
+              0.2
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              0.24,
+              -0.46
+            ],
+            "size": [
+              3.2,
+              0.3,
+              0.2
+            ]
+          },
+          {
+            "node": "sewer_plank_bridge_col_02",
+            "convex": true,
+            "bounds_center": [
+              -1.485,
+              0.05,
+              0.46
+            ],
+            "bounds_size": [
+              0.47,
+              0.1,
+              0.32
+            ],
+            "type": "box",
+            "center": [
+              -1.485,
+              0.05,
+              0.46
+            ],
+            "size": [
+              0.47,
+              0.1,
+              0.32
+            ]
+          },
+          {
+            "node": "sewer_plank_bridge_col_03",
+            "convex": true,
+            "bounds_center": [
+              1.485,
+              0.05,
+              0.46
+            ],
+            "bounds_size": [
+              0.47,
+              0.1,
+              0.32
+            ],
+            "type": "box",
+            "center": [
+              1.485,
+              0.05,
+              0.46
+            ],
+            "size": [
+              0.47,
+              0.1,
+              0.32
+            ]
+          },
+          {
+            "node": "sewer_plank_bridge_col_04",
+            "convex": true,
+            "bounds_center": [
+              -1.485,
+              0.05,
+              -0.46
+            ],
+            "bounds_size": [
+              0.47,
+              0.1,
+              0.32
+            ],
+            "type": "box",
+            "center": [
+              -1.485,
+              0.05,
+              -0.46
+            ],
+            "size": [
+              0.47,
+              0.1,
+              0.32
+            ]
+          },
+          {
+            "node": "sewer_plank_bridge_col_05",
+            "convex": true,
+            "bounds_center": [
+              1.485,
+              0.05,
+              -0.46
+            ],
+            "bounds_size": [
+              0.47,
+              0.1,
+              0.32
+            ],
+            "type": "box",
+            "center": [
+              1.485,
+              0.05,
+              -0.46
+            ],
+            "size": [
+              0.47,
+              0.1,
+              0.32
+            ]
+          },
+          {
+            "node": "sewer_plank_bridge_col_06",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.4275,
+              0.0
+            ],
+            "bounds_size": [
+              3.16,
+              0.085,
+              1.24
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              0.4275,
+              0.0
+            ],
+            "size": [
+              3.16,
+              0.085,
+              1.24
+            ]
+          },
+          {
+            "node": "sewer_plank_bridge_col_07",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.5425,
+              0.545
+            ],
+            "bounds_size": [
+              3.1,
+              0.195,
+              0.1
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              0.5425,
+              0.545
+            ],
+            "size": [
+              3.1,
+              0.195,
+              0.1
+            ]
+          },
+          {
+            "node": "sewer_plank_bridge_col_08",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.5425,
+              -0.545
+            ],
+            "bounds_size": [
+              3.1,
+              0.195,
+              0.1
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              0.5425,
+              -0.545
+            ],
+            "size": [
+              3.1,
+              0.195,
+              0.1
+            ]
+          }
+        ]
+      },
+      "desc": "Timber footbridge for a sewer channel: two heavy oak stringer beams on stone bearing pads with iron end straps, a deck of uneven oak planks laid across them (13 planks of varied width, length and height, each bolted at both stringers) and a low curb rail on each side resting on four small blocks."
+    },
+    {
+      "name": "sewer_iron_pipe",
+      "files": [
+        "glb/sewer_iron_pipe.glb",
+        "fbx/sewer_iron_pipe.fbx"
+      ],
+      "tris": 1616,
+      "tri_cap": 2500,
+      "category": "Props",
+      "size_m_width_height_depth": [
+        2.1108,
+        1.452,
+        0.56
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "both sides alike (symmetric)",
+      "occlusion_fade": false,
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "one box per stone cradle, one convex shell over the straight run with its flanges, one over the elbow and one over the vertical stub with its top flange.",
+        "shells": [
+          {
+            "node": "sewer_iron_pipe_col_00",
+            "convex": true,
+            "bounds_center": [
+              -0.7084,
+              0.14,
+              0.0
+            ],
+            "bounds_size": [
+              0.36,
+              0.28,
+              0.56
+            ],
+            "type": "box",
+            "center": [
+              -0.7084,
+              0.14,
+              0.0
+            ],
+            "size": [
+              0.36,
+              0.28,
+              0.56
+            ]
+          },
+          {
+            "node": "sewer_iron_pipe_col_01",
+            "convex": true,
+            "bounds_center": [
+              -0.0884,
+              0.14,
+              0.0
+            ],
+            "bounds_size": [
+              0.36,
+              0.28,
+              0.56
+            ],
+            "type": "box",
+            "center": [
+              -0.0884,
+              0.14,
+              0.0
+            ],
+            "size": [
+              0.36,
+              0.28,
+              0.56
+            ]
+          },
+          {
+            "node": "sewer_iron_pipe_col_02",
+            "convex": true,
+            "bounds_center": [
+              -0.3519,
+              0.38,
+              0.0
+            ],
+            "bounds_size": [
+              1.407,
+              0.4874,
+              0.5
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                -1.0554,
+                0.38,
+                0.25
+              ],
+              [
+                -1.0554,
+                0.2715,
+                0.2252
+              ],
+              [
+                -1.0554,
+                0.1845,
+                0.1559
+              ],
+              [
+                -1.0554,
+                0.1363,
+                0.0556
+              ],
+              [
+                -1.0554,
+                0.1363,
+                -0.0556
+              ],
+              [
+                -1.0554,
+                0.1845,
+                -0.1559
+              ],
+              [
+                -1.0554,
+                0.2715,
+                -0.2252
+              ],
+              [
+                -1.0554,
+                0.38,
+                -0.25
+              ],
+              [
+                -1.0554,
+                0.4885,
+                -0.2252
+              ],
+              [
+                -1.0554,
+                0.5755,
+                -0.1559
+              ],
+              [
+                -1.0554,
+                0.6237,
+                -0.0556
+              ],
+              [
+                -1.0554,
+                0.6237,
+                0.0556
+              ],
+              [
+                -1.0554,
+                0.5755,
+                0.1559
+              ],
+              [
+                -1.0554,
+                0.4885,
+                0.2252
+              ],
+              [
+                0.3516,
+                0.38,
+                0.25
+              ],
+              [
+                0.3516,
+                0.2715,
+                0.2252
+              ],
+              [
+                0.3516,
+                0.1845,
+                0.1559
+              ],
+              [
+                0.3516,
+                0.1363,
+                0.0556
+              ],
+              [
+                0.3516,
+                0.1363,
+                -0.0556
+              ],
+              [
+                0.3516,
+                0.1845,
+                -0.1559
+              ],
+              [
+                0.3516,
+                0.2715,
+                -0.2252
+              ],
+              [
+                0.3516,
+                0.38,
+                -0.25
+              ],
+              [
+                0.3516,
+                0.4885,
+                -0.2252
+              ],
+              [
+                0.3516,
+                0.5755,
+                -0.1559
+              ],
+              [
+                0.3516,
+                0.6237,
+                -0.0556
+              ],
+              [
+                0.3516,
+                0.6237,
+                0.0556
+              ],
+              [
+                0.3516,
+                0.5755,
+                0.1559
+              ],
+              [
+                0.3516,
+                0.4885,
+                0.2252
+              ]
+            ]
+          },
+          {
+            "node": "sewer_iron_pipe_col_03",
+            "convex": true,
+            "bounds_center": [
+              0.4906,
+              0.701,
+              0.0
+            ],
+            "bounds_size": [
+              0.658,
+              0.658,
+              0.2854
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                0.4616,
+                0.38,
+                -0.0
+              ],
+              [
+                0.433,
+                0.38,
+                -0.0882
+              ],
+              [
+                0.358,
+                0.38,
+                -0.1427
+              ],
+              [
+                0.2653,
+                0.38,
+                -0.1427
+              ],
+              [
+                0.1903,
+                0.38,
+                -0.0882
+              ],
+              [
+                0.1616,
+                0.38,
+                -0.0
+              ],
+              [
+                0.1903,
+                0.38,
+                0.0882
+              ],
+              [
+                0.2653,
+                0.38,
+                0.1427
+              ],
+              [
+                0.358,
+                0.38,
+                0.1427
+              ],
+              [
+                0.433,
+                0.38,
+                0.0882
+              ],
+              [
+                0.6915,
+                0.522,
+                -0.0
+              ],
+              [
+                0.6667,
+                0.5077,
+                -0.0882
+              ],
+              [
+                0.6018,
+                0.4702,
+                -0.1427
+              ],
+              [
+                0.5215,
+                0.4238,
+                -0.1427
+              ],
+              [
+                0.4565,
+                0.3863,
+                -0.0882
+              ],
+              [
+                0.4317,
+                0.372,
+                -0.0
+              ],
+              [
+                0.4565,
+                0.3863,
+                0.0882
+              ],
+              [
+                0.5215,
+                0.4238,
+                0.1427
+              ],
+              [
+                0.6018,
+                0.4702,
+                0.1427
+              ],
+              [
+                0.6667,
+                0.5077,
+                0.0882
+              ],
+              [
+                0.8196,
+                0.7599,
+                -0.0
+              ],
+              [
+                0.8053,
+                0.7351,
+                -0.0882
+              ],
+              [
+                0.7678,
+                0.6701,
+                -0.1427
+              ],
+              [
+                0.7215,
+                0.5899,
+                -0.1427
+              ],
+              [
+                0.684,
+                0.5249,
+                -0.0882
+              ],
+              [
+                0.6696,
+                0.5001,
+                -0.0
+              ],
+              [
+                0.684,
+                0.5249,
+                0.0882
+              ],
+              [
+                0.7215,
+                0.5899,
+                0.1427
+              ],
+              [
+                0.7678,
+                0.6701,
+                0.1427
+              ],
+              [
+                0.8053,
+                0.7351,
+                0.0882
+              ],
+              [
+                0.8116,
+                1.03,
+                -0.0
+              ],
+              [
+                0.8116,
+                1.0014,
+                -0.0882
+              ],
+              [
+                0.8116,
+                0.9264,
+                -0.1427
+              ],
+              [
+                0.8116,
+                0.8336,
+                -0.1427
+              ],
+              [
+                0.8116,
+                0.7586,
+                -0.0882
+              ],
+              [
+                0.8116,
+                0.73,
+                -0.0
+              ],
+              [
+                0.8116,
+                0.7586,
+                0.0882
+              ],
+              [
+                0.8116,
+                0.8336,
+                0.1427
+              ],
+              [
+                0.8116,
+                0.9264,
+                0.1427
+              ],
+              [
+                0.8116,
+                1.0014,
+                0.0882
+              ]
+            ]
+          },
+          {
+            "node": "sewer_iron_pipe_col_04",
+            "convex": true,
+            "bounds_center": [
+              0.8116,
+              1.166,
+              0.0
+            ],
+            "bounds_size": [
+              0.4875,
+              0.572,
+              0.5
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                0.8116,
+                0.88,
+                -0.25
+              ],
+              [
+                0.7032,
+                0.88,
+                -0.2252
+              ],
+              [
+                0.6162,
+                0.88,
+                -0.1559
+              ],
+              [
+                0.5679,
+                0.88,
+                -0.0556
+              ],
+              [
+                0.5679,
+                0.88,
+                0.0556
+              ],
+              [
+                0.6162,
+                0.88,
+                0.1559
+              ],
+              [
+                0.7032,
+                0.88,
+                0.2252
+              ],
+              [
+                0.8116,
+                0.88,
+                0.25
+              ],
+              [
+                0.9201,
+                0.88,
+                0.2252
+              ],
+              [
+                1.0071,
+                0.88,
+                0.1559
+              ],
+              [
+                1.0554,
+                0.88,
+                0.0556
+              ],
+              [
+                1.0554,
+                0.88,
+                -0.0556
+              ],
+              [
+                1.0071,
+                0.88,
+                -0.1559
+              ],
+              [
+                0.9201,
+                0.88,
+                -0.2252
+              ],
+              [
+                0.8116,
+                1.452,
+                -0.25
+              ],
+              [
+                0.7032,
+                1.452,
+                -0.2252
+              ],
+              [
+                0.6162,
+                1.452,
+                -0.1559
+              ],
+              [
+                0.5679,
+                1.452,
+                -0.0556
+              ],
+              [
+                0.5679,
+                1.452,
+                0.0556
+              ],
+              [
+                0.6162,
+                1.452,
+                0.1559
+              ],
+              [
+                0.7032,
+                1.452,
+                0.2252
+              ],
+              [
+                0.8116,
+                1.452,
+                0.25
+              ],
+              [
+                0.9201,
+                1.452,
+                0.2252
+              ],
+              [
+                1.0071,
+                1.452,
+                0.1559
+              ],
+              [
+                1.0554,
+                1.452,
+                0.0556
+              ],
+              [
+                1.0554,
+                1.452,
+                -0.0556
+              ],
+              [
+                1.0071,
+                1.452,
+                -0.1559
+              ],
+              [
+                0.9201,
+                1.452,
+                -0.2252
+              ]
+            ]
+          }
+        ]
+      },
+      "desc": "Riveted cast-iron drainage pipe: a straight run on two stone cradles with notched saddles, a flanged joint collar with bolts, a faceted 90° elbow bend rising into a vertical stub, and a bolted flange collar on top. Two rings of twelve rivets circle the run and one ring circles the stub."
+    },
+    {
+      "name": "sewer_valve_wheel",
+      "files": [
+        "glb/sewer_valve_wheel.glb",
+        "fbx/sewer_valve_wheel.fbx"
+      ],
+      "tris": 1060,
+      "tri_cap": 2500,
+      "category": "Props",
+      "size_m_width_height_depth": [
+        0.6652,
+        1.92,
+        0.6652
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "GLB +Z, raw FBX -Z (Y-up)",
+      "occlusion_fade": false,
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "one convex shell over the stone pedestal, one box over the gearbox with its bonnet and nameplate, one thin box over the spindle and one flat convex shell over the handwheel.",
+        "shells": [
+          {
+            "node": "sewer_valve_wheel_col_00",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.46,
+              0.0
+            ],
+            "bounds_size": [
+              0.6652,
+              0.92,
+              0.6652
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                0.3326,
+                0.0,
+                -0.1378
+              ],
+              [
+                0.3326,
+                0.92,
+                -0.1378
+              ],
+              [
+                0.1378,
+                0.0,
+                -0.3326
+              ],
+              [
+                0.1378,
+                0.92,
+                -0.3326
+              ],
+              [
+                -0.1378,
+                0.0,
+                -0.3326
+              ],
+              [
+                -0.1378,
+                0.92,
+                -0.3326
+              ],
+              [
+                -0.3326,
+                0.0,
+                -0.1378
+              ],
+              [
+                -0.3326,
+                0.92,
+                -0.1378
+              ],
+              [
+                -0.3326,
+                0.0,
+                0.1378
+              ],
+              [
+                -0.3326,
+                0.92,
+                0.1378
+              ],
+              [
+                -0.1378,
+                0.0,
+                0.3326
+              ],
+              [
+                -0.1378,
+                0.92,
+                0.3326
+              ],
+              [
+                0.1378,
+                0.0,
+                0.3326
+              ],
+              [
+                0.1378,
+                0.92,
+                0.3326
+              ],
+              [
+                0.3326,
+                0.0,
+                0.1378
+              ],
+              [
+                0.3326,
+                0.92,
+                0.1378
+              ]
+            ]
+          },
+          {
+            "node": "sewer_valve_wheel_col_01",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              1.11,
+              0.009
+            ],
+            "bounds_size": [
+              0.42,
+              0.4,
+              0.358
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              1.11,
+              0.009
+            ],
+            "size": [
+              0.42,
+              0.4,
+              0.358
+            ]
+          },
+          {
+            "node": "sewer_valve_wheel_col_02",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              1.615,
+              0.0
+            ],
+            "bounds_size": [
+              0.072,
+              0.61,
+              0.072
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              1.615,
+              0.0
+            ],
+            "size": [
+              0.072,
+              0.61,
+              0.072
+            ]
+          },
+          {
+            "node": "sewer_valve_wheel_col_03",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              1.7,
+              0.0
+            ],
+            "bounds_size": [
+              0.62,
+              0.044,
+              0.62
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                0.31,
+                1.678,
+                -0.0
+              ],
+              [
+                0.31,
+                1.722,
+                -0.0
+              ],
+              [
+                0.2864,
+                1.678,
+                -0.1186
+              ],
+              [
+                0.2864,
+                1.722,
+                -0.1186
+              ],
+              [
+                0.2192,
+                1.678,
+                -0.2192
+              ],
+              [
+                0.2192,
+                1.722,
+                -0.2192
+              ],
+              [
+                0.1186,
+                1.678,
+                -0.2864
+              ],
+              [
+                0.1186,
+                1.722,
+                -0.2864
+              ],
+              [
+                0.0,
+                1.678,
+                -0.31
+              ],
+              [
+                0.0,
+                1.722,
+                -0.31
+              ],
+              [
+                -0.1186,
+                1.678,
+                -0.2864
+              ],
+              [
+                -0.1186,
+                1.722,
+                -0.2864
+              ],
+              [
+                -0.2192,
+                1.678,
+                -0.2192
+              ],
+              [
+                -0.2192,
+                1.722,
+                -0.2192
+              ],
+              [
+                -0.2864,
+                1.678,
+                -0.1186
+              ],
+              [
+                -0.2864,
+                1.722,
+                -0.1186
+              ],
+              [
+                -0.31,
+                1.678,
+                -0.0
+              ],
+              [
+                -0.31,
+                1.722,
+                -0.0
+              ],
+              [
+                -0.2864,
+                1.678,
+                0.1186
+              ],
+              [
+                -0.2864,
+                1.722,
+                0.1186
+              ],
+              [
+                -0.2192,
+                1.678,
+                0.2192
+              ],
+              [
+                -0.2192,
+                1.722,
+                0.2192
+              ],
+              [
+                -0.1186,
+                1.678,
+                0.2864
+              ],
+              [
+                -0.1186,
+                1.722,
+                0.2864
+              ],
+              [
+                -0.0,
+                1.678,
+                0.31
+              ],
+              [
+                -0.0,
+                1.722,
+                0.31
+              ],
+              [
+                0.1186,
+                1.678,
+                0.2864
+              ],
+              [
+                0.1186,
+                1.722,
+                0.2864
+              ],
+              [
+                0.2192,
+                1.678,
+                0.2192
+              ],
+              [
+                0.2192,
+                1.722,
+                0.2192
+              ],
+              [
+                0.2864,
+                1.678,
+                0.1186
+              ],
+              [
+                0.2864,
+                1.722,
+                0.1186
+              ]
+            ]
+          }
+        ]
+      },
+      "desc": "Iron sluice gate mechanism on a stone pedestal: an octagonal three-tier pedestal, a gearbox housing with a bonnet and a brass nameplate on the front, a vertical spindle with nine thread ridges, and a 6-spoke iron handwheel lying in the horizontal plane with spokes at 30, 90, 150, 210, 270 and 330 degrees around a brass hub, topped by a hex nut."
+    },
+    {
+      "name": "sewer_drain_grate",
+      "files": [
+        "glb/sewer_drain_grate.glb",
+        "fbx/sewer_drain_grate.fbx"
+      ],
+      "tris": 948,
+      "tri_cap": 2500,
+      "category": "Props",
+      "size_m_width_height_depth": [
+        1.2036,
+        0.135,
+        1.2036
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "both sides alike (symmetric)",
+      "occlusion_fade": false,
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "one convex shell over the whole octagonal rim frame and grate, top at the cover surface.",
+        "shells": [
+          {
+            "node": "sewer_drain_grate_col_00",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.0675,
+              0.0
+            ],
+            "bounds_size": [
+              1.2196,
+              0.135,
+              1.2196
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                0.6098,
+                0.0,
+                -0.2526
+              ],
+              [
+                0.6098,
+                0.135,
+                -0.2526
+              ],
+              [
+                0.2526,
+                0.0,
+                -0.6098
+              ],
+              [
+                0.2526,
+                0.135,
+                -0.6098
+              ],
+              [
+                -0.2526,
+                0.0,
+                -0.6098
+              ],
+              [
+                -0.2526,
+                0.135,
+                -0.6098
+              ],
+              [
+                -0.6098,
+                0.0,
+                -0.2526
+              ],
+              [
+                -0.6098,
+                0.135,
+                -0.2526
+              ],
+              [
+                -0.6098,
+                0.0,
+                0.2526
+              ],
+              [
+                -0.6098,
+                0.135,
+                0.2526
+              ],
+              [
+                -0.2526,
+                0.0,
+                0.6098
+              ],
+              [
+                -0.2526,
+                0.135,
+                0.6098
+              ],
+              [
+                0.2526,
+                0.0,
+                0.6098
+              ],
+              [
+                0.2526,
+                0.135,
+                0.6098
+              ],
+              [
+                0.6098,
+                0.0,
+                0.2526
+              ],
+              [
+                0.6098,
+                0.135,
+                0.2526
+              ]
+            ]
+          }
+        ]
+      },
+      "desc": "Octagonal floor drain: a stone rim frame of eight wedge stones with a stepped inner ring of eight bent stones (joints staggered half a step), an iron seat ring, a dark pit floor and a cast-iron cover of eight parallel slotted bars running in one direction. Lichen mounds sit on the frame."
+    },
+    {
+      "name": "sewer_lantern_post",
+      "files": [
+        "glb/sewer_lantern_post.glb",
+        "fbx/sewer_lantern_post.fbx"
+      ],
+      "tris": 860,
+      "tri_cap": 2500,
+      "category": "Props",
+      "size_m_width_height_depth": [
+        0.6652,
+        2.48,
+        1.2582
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "GLB +Z, raw FBX -Z (Y-up)",
+      "occlusion_fade": false,
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "one convex shell over the stone plinth, one box over the iron post with its collars, one box over the bounding volume of the gooseneck arm and one box over the caged lantern.",
+        "shells": [
+          {
+            "node": "sewer_lantern_post_col_00",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.28,
+              -0.2965
+            ],
+            "bounds_size": [
+              0.6652,
+              0.56,
+              0.6652
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                0.3326,
+                0.0,
+                -0.4343
+              ],
+              [
+                0.3326,
+                0.56,
+                -0.4343
+              ],
+              [
+                0.1378,
+                0.0,
+                -0.6291
+              ],
+              [
+                0.1378,
+                0.56,
+                -0.6291
+              ],
+              [
+                -0.1378,
+                0.0,
+                -0.6291
+              ],
+              [
+                -0.1378,
+                0.56,
+                -0.6291
+              ],
+              [
+                -0.3326,
+                0.0,
+                -0.4343
+              ],
+              [
+                -0.3326,
+                0.56,
+                -0.4343
+              ],
+              [
+                -0.3326,
+                0.0,
+                -0.1587
+              ],
+              [
+                -0.3326,
+                0.56,
+                -0.1587
+              ],
+              [
+                -0.1378,
+                0.0,
+                0.0361
+              ],
+              [
+                -0.1378,
+                0.56,
+                0.0361
+              ],
+              [
+                0.1378,
+                0.0,
+                0.0361
+              ],
+              [
+                0.1378,
+                0.56,
+                0.0361
+              ],
+              [
+                0.3326,
+                0.0,
+                -0.1587
+              ],
+              [
+                0.3326,
+                0.56,
+                -0.1587
+              ]
+            ]
+          },
+          {
+            "node": "sewer_lantern_post_col_01",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              1.325,
+              -0.2965
+            ],
+            "bounds_size": [
+              0.2,
+              1.55,
+              0.2
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              1.325,
+              -0.2965
+            ],
+            "size": [
+              0.2,
+              1.55,
+              0.2
+            ]
+          },
+          {
+            "node": "sewer_lantern_post_col_02",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              2.24,
+              0.1035
+            ],
+            "bounds_size": [
+              0.08,
+              0.48,
+              0.88
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              2.24,
+              0.1035
+            ],
+            "size": [
+              0.08,
+              0.48,
+              0.88
+            ]
+          },
+          {
+            "node": "sewer_lantern_post_col_03",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              1.705,
+              0.5035
+            ],
+            "bounds_size": [
+              0.29,
+              0.49,
+              0.26
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              1.705,
+              0.5035
+            ],
+            "size": [
+              0.29,
+              0.49,
+              0.26
+            ]
+          }
+        ]
+      },
+      "desc": "Forged iron lamp stanchion: a two-tier octagonal stone plinth, an iron collar and square post with two collars, a curved gooseneck arm that rises and arcs 0.80 m forward, and a hanging 6-sided caged oil lantern (hex base plate, six vertical cage bars, a hex cap and a warm lamp glass)."
+    }
+  ],
+  "pack_files": [
+    "CONTACT_SHEET.png",
+    "CREDITS.md",
+    "HONEST_LOOK.md",
+    "LICENSE",
+    "MANIFEST.json",
+    "README.md",
+    "VALIDATION.json",
+    "glb/sewer_cistern_pillar.glb",
+    "glb/sewer_drain_grate.glb",
+    "glb/sewer_iron_pipe.glb",
+    "glb/sewer_lantern_post.glb",
+    "glb/sewer_plank_bridge.glb",
+    "glb/sewer_sluice_wall_4m.glb",
+    "glb/sewer_tunnel_wall_4m.glb",
+    "glb/sewer_valve_wheel.glb",
+    "glb/sewer_walkway_floor_4m.glb",
+    "fbx/sewer_cistern_pillar.fbx",
+    "fbx/sewer_drain_grate.fbx",
+    "fbx/sewer_iron_pipe.fbx",
+    "fbx/sewer_lantern_post.fbx",
+    "fbx/sewer_plank_bridge.fbx",
+    "fbx/sewer_sluice_wall_4m.fbx",
+    "fbx/sewer_tunnel_wall_4m.fbx",
+    "fbx/sewer_valve_wheel.fbx",
+    "fbx/sewer_walkway_floor_4m.fbx",
+    "tex/mat_brass_warm_BaseColor.png",
+    "tex/mat_iron_dark_BaseColor.png",
+    "tex/mat_lamp_glow_BaseColor.png",
+    "tex/mat_lichen_green_BaseColor.png",
+    "tex/mat_oak_timber_BaseColor.png",
+    "tex/mat_rust_orange_BaseColor.png",
+    "tex/mat_stone_damp_BaseColor.png",
+    "tex/mat_stone_dark_BaseColor.png",
+    "SHA256SUMS"
+  ]
+}

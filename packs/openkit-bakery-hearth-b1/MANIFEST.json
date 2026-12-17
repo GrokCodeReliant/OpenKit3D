@@ -1,0 +1,5135 @@
+{
+  "pack": "openkit-bakery-hearth-b1",
+  "license": "CC0-1.0",
+  "units": "metres (1 BU = 1 m)",
+  "up": "Z (Blender) / Y (GLB, FBX)",
+  "grid_m": 4.0,
+  "materials_mode": "flat colour slots (GLB and FBX hold colours only), FBX path_mode STRIP",
+  "engine_status": "3D ENGINE HOLD",
+  "renames": [],
+  "collision_check": "Names checked against every staged Open Kit pack manifest and the earlier Open Kit 3D plan folders. The pack name openkit-bakery-hearth-b1 and the nine bake_ asset names are unique in all of them. The nearest item by subject is the earlier pack openkit-kitchen-props-b1, which holds four FBX props (prop-pot-hanging-kp1, prop-cutting-board, prop-jar-crock, prop-ladle-hook): it uses the prop- naming scheme, a different pack name and different geometry, and all nine bake_ meshes are built from fresh procedural geometry. The bakery pack adds a hearth wall, a floor tile and seven original props built from fresh procedural geometry.",
+  "judgment_calls": [
+    "Asset names use bake_ snake_case stems, like the other 2026-12-02 3D sets.",
+    "The oven wall and the floor tile are 4 m modules on a 4 m grid. The floor tile uses a floor_top pivot (walking surface at height 0, tile extends 0.20 m below). All other pieces are bottom-centre; props with a leaning item (the peel on the worktable, the scoop and sacks in the flour cluster, the board at the butcher block) are centred on their whole footprint.",
+    "Facing in the raw exported frames: GLB front +Z, raw FBX front -Z (Y-up); the FBX copy is the GLB copy turned 180 deg about the vertical. The floor tile and the kneading trough read the same from every side. Engine import frames are measured in the engine test.",
+    "Joints: the brick bands of the oven wall (three modules side by side) and the floor tile (a 3 x 3 field) are running-bond courses on a circle of 4 m, so a stone may cross a module seam and is cut there into two flush halves. All joints meet as T joints on the logical stone layout of the field. The wall bands sit in front of a plaster body and skip the stretch hidden behind the oven plinth.",
+    "The earlier kitchen pack openkit-kitchen-props-b1 stays untouched. Its pot, cutting board, crock and ladle hook are single FBX props; the bakery pot rack, butcher block, flour cluster and pantry cupboard are different objects with different geometry and names.",
+    "The wall module carries one oven, so three modules in a row show three ovens; the oven is centred on the 4 m module.",
+    "Accent colours by piece: glowing ember on the oven wall, a dark mortar bed under the floor joints, walnut on the worktable, dark crust on the bread rack, iron on the kneading trough band, earthenware on the flour cluster, copper on the pot rack, walnut on the butcher block and golden pie crust on the pantry cupboard. Slot colours are named per asset in the README.",
+    "Colliders: the floor tile is a solid walkable box; the oven wall, the cupboard and the frames use boxes per structural part; the niche under the oven and the trough are filled; round and leaning objects use convex hulls.",
+    "Occlusion fade: the oven wall and the pantry cupboard are tagged as single-renderer pieces for a camera fade; fade shader testing is pending.",
+    "Vertex positions are quantised to a 0.1 mm grid at export so raw FBX and GLB read-backs agree exactly after rounding. The build orients every closed part outward by its signed volume before export.",
+    "Slot albedos in tex/ are optional, procedural noise, and not referenced by the model materials."
+  ],
+  "assets": [
+    {
+      "name": "bake_hearth_wall_4m",
+      "files": [
+        "glb/bake_hearth_wall_4m.glb",
+        "fbx/bake_hearth_wall_4m.fbx"
+      ],
+      "tris": 2300,
+      "tri_cap": 3500,
+      "category": "Architecture",
+      "size_m_width_height_depth": [
+        4.0,
+        3.67,
+        1.81
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "GLB +Z, raw FBX -Z (Y-up)",
+      "occlusion_fade": true,
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "boxes for the wall body, the coping and the brick wainscot, the plinth (its firewood niche is covered), the hearth slab, a convex hull over the dome, a box over the oven-mouth surround and ember panel, one box per hood post, one convex hull over the hood, and boxes over the flue and its cap.",
+        "shells": [
+          {
+            "node": "bake_hearth_wall_4m_col_00",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              1.43,
+              -0.645
+            ],
+            "bounds_size": [
+              4.0,
+              2.86,
+              0.4
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              1.43,
+              -0.645
+            ],
+            "size": [
+              4.0,
+              2.86,
+              0.4
+            ]
+          },
+          {
+            "node": "bake_hearth_wall_4m_col_01",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              2.93,
+              -0.635
+            ],
+            "bounds_size": [
+              4.0,
+              0.14,
+              0.54
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              2.93,
+              -0.635
+            ],
+            "size": [
+              4.0,
+              0.14,
+              0.54
+            ]
+          },
+          {
+            "node": "bake_hearth_wall_4m_col_02",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.535,
+              -0.405
+            ],
+            "bounds_size": [
+              4.0,
+              1.07,
+              0.08
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              0.535,
+              -0.405
+            ],
+            "size": [
+              4.0,
+              1.07,
+              0.08
+            ]
+          },
+          {
+            "node": "bake_hearth_wall_4m_col_03",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.475,
+              0.18
+            ],
+            "bounds_size": [
+              2.5,
+              0.95,
+              1.25
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              0.475,
+              0.18
+            ],
+            "size": [
+              2.5,
+              0.95,
+              1.25
+            ]
+          },
+          {
+            "node": "bake_hearth_wall_4m_col_04",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              1.01,
+              0.23
+            ],
+            "bounds_size": [
+              2.8,
+              0.12,
+              1.35
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              1.01,
+              0.23
+            ],
+            "size": [
+              2.8,
+              0.12,
+              1.35
+            ]
+          },
+          {
+            "node": "bake_hearth_wall_4m_col_05",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              1.5455,
+              0.055
+            ],
+            "bounds_size": [
+              2.0,
+              0.9509,
+              1.02
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                1.0,
+                1.07,
+                -0.445
+              ],
+              [
+                0.0,
+                1.07,
+                0.555
+              ],
+              [
+                -1.0,
+                1.07,
+                -0.445
+              ],
+              [
+                0.9852,
+                1.2064,
+                -0.191
+              ],
+              [
+                0.0,
+                1.2064,
+                0.565
+              ],
+              [
+                -0.9852,
+                1.2064,
+                -0.191
+              ],
+              [
+                0.9901,
+                1.3401,
+                -0.455
+              ],
+              [
+                0.9564,
+                1.3401,
+                -0.1987
+              ],
+              [
+                -0.9564,
+                1.3401,
+                -0.1987
+              ],
+              [
+                -0.9901,
+                1.3401,
+                -0.455
+              ],
+              [
+                0.941,
+                1.4686,
+                -0.455
+              ],
+              [
+                0.9089,
+                1.4686,
+                -0.2115
+              ],
+              [
+                -0.9089,
+                1.4686,
+                -0.2115
+              ],
+              [
+                -0.941,
+                1.4686,
+                -0.455
+              ],
+              [
+                0.9606,
+                1.198,
+                -0.455
+              ],
+              [
+                -0.9606,
+                1.198,
+                -0.455
+              ],
+              [
+                0.8333,
+                1.646,
+                -0.455
+              ],
+              [
+                0.8049,
+                1.646,
+                -0.2393
+              ],
+              [
+                0.7216,
+                1.646,
+                -0.0384
+              ],
+              [
+                0.5892,
+                1.646,
+                0.1342
+              ],
+              [
+                -0.5892,
+                1.646,
+                0.1342
+              ],
+              [
+                -0.7216,
+                1.646,
+                -0.0384
+              ],
+              [
+                -0.8049,
+                1.646,
+                -0.2393
+              ],
+              [
+                -0.8333,
+                1.646,
+                -0.455
+              ],
+              [
+                0.7409,
+                1.7508,
+                -0.455
+              ],
+              [
+                0.7157,
+                1.7508,
+                -0.2632
+              ],
+              [
+                0.6417,
+                1.7508,
+                -0.0845
+              ],
+              [
+                0.5239,
+                1.7508,
+                0.0689
+              ],
+              [
+                -0.5239,
+                1.7508,
+                0.0689
+              ],
+              [
+                -0.6417,
+                1.7508,
+                -0.0845
+              ],
+              [
+                -0.7157,
+                1.7508,
+                -0.2632
+              ],
+              [
+                -0.7409,
+                1.7508,
+                -0.455
+              ],
+              [
+                0.6341,
+                1.8423,
+                -0.455
+              ],
+              [
+                0.6125,
+                1.8423,
+                -0.2909
+              ],
+              [
+                0.5492,
+                1.8423,
+                -0.1379
+              ],
+              [
+                0.4484,
+                1.8423,
+                -0.0066
+              ],
+              [
+                -0.4484,
+                1.8423,
+                -0.0066
+              ],
+              [
+                -0.5492,
+                1.8423,
+                -0.1379
+              ],
+              [
+                -0.6125,
+                1.8423,
+                -0.2909
+              ],
+              [
+                -0.6341,
+                1.8423,
+                -0.455
+              ],
+              [
+                0.4836,
+                1.9353,
+                -0.455
+              ],
+              [
+                0.4671,
+                1.9353,
+                -0.3298
+              ],
+              [
+                0.4188,
+                1.9353,
+                -0.2132
+              ],
+              [
+                0.3419,
+                1.9353,
+                -0.1131
+              ],
+              [
+                0.2418,
+                1.9353,
+                -0.0362
+              ],
+              [
+                0.1252,
+                1.9353,
+                0.0121
+              ],
+              [
+                -0.1252,
+                1.9353,
+                0.0121
+              ],
+              [
+                -0.2418,
+                1.9353,
+                -0.0362
+              ],
+              [
+                -0.3419,
+                1.9353,
+                -0.1131
+              ],
+              [
+                -0.4188,
+                1.9353,
+                -0.2132
+              ],
+              [
+                -0.4671,
+                1.9353,
+                -0.3298
+              ],
+              [
+                -0.4836,
+                1.9353,
+                -0.455
+              ],
+              [
+                0.3691,
+                1.9849,
+                -0.455
+              ],
+              [
+                0.3565,
+                1.9849,
+                -0.3595
+              ],
+              [
+                0.3197,
+                1.9849,
+                -0.2704
+              ],
+              [
+                0.261,
+                1.9849,
+                -0.194
+              ],
+              [
+                0.1846,
+                1.9849,
+                -0.1353
+              ],
+              [
+                0.0955,
+                1.9849,
+                -0.0985
+              ],
+              [
+                0.0,
+                1.9849,
+                -0.0859
+              ],
+              [
+                -0.0955,
+                1.9849,
+                -0.0985
+              ],
+              [
+                -0.1846,
+                1.9849,
+                -0.1353
+              ],
+              [
+                -0.261,
+                1.9849,
+                -0.194
+              ],
+              [
+                -0.3197,
+                1.9849,
+                -0.2704
+              ],
+              [
+                -0.3565,
+                1.9849,
+                -0.3595
+              ],
+              [
+                -0.3691,
+                1.9849,
+                -0.455
+              ],
+              [
+                0.2492,
+                2.0209,
+                -0.455
+              ],
+              [
+                0.2407,
+                2.0209,
+                -0.3905
+              ],
+              [
+                0.2158,
+                2.0209,
+                -0.3304
+              ],
+              [
+                0.1762,
+                2.0209,
+                -0.2788
+              ],
+              [
+                0.1246,
+                2.0209,
+                -0.2392
+              ],
+              [
+                0.0645,
+                2.0209,
+                -0.2143
+              ],
+              [
+                0.0,
+                2.0209,
+                -0.2058
+              ],
+              [
+                -0.0645,
+                2.0209,
+                -0.2143
+              ],
+              [
+                -0.1246,
+                2.0209,
+                -0.2392
+              ],
+              [
+                -0.1762,
+                2.0209,
+                -0.2788
+              ],
+              [
+                -0.2158,
+                2.0209,
+                -0.3304
+              ],
+              [
+                -0.2407,
+                2.0209,
+                -0.3905
+              ],
+              [
+                -0.2492,
+                2.0209,
+                -0.455
+              ],
+              [
+                0.42,
+                1.3,
+                0.563
+              ],
+              [
+                0.388,
+                1.4607,
+                0.563
+              ],
+              [
+                0.297,
+                1.597,
+                0.563
+              ],
+              [
+                0.1607,
+                1.688,
+                0.563
+              ],
+              [
+                0.0,
+                1.72,
+                0.563
+              ],
+              [
+                -0.1607,
+                1.688,
+                0.563
+              ],
+              [
+                -0.297,
+                1.597,
+                0.563
+              ],
+              [
+                -0.388,
+                1.4607,
+                0.563
+              ],
+              [
+                -0.42,
+                1.3,
+                0.563
+              ],
+              [
+                -0.92,
+                1.07,
+                0.455
+              ],
+              [
+                0.92,
+                1.07,
+                0.455
+              ]
+            ]
+          },
+          {
+            "node": "bake_hearth_wall_4m_col_06",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              1.535,
+              0.715
+            ],
+            "bounds_size": [
+              1.24,
+              0.93,
+              0.28
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              1.535,
+              0.715
+            ],
+            "size": [
+              1.24,
+              0.93,
+              0.28
+            ]
+          },
+          {
+            "node": "bake_hearth_wall_4m_col_07",
+            "convex": true,
+            "bounds_center": [
+              -1.02,
+              1.595,
+              0.555
+            ],
+            "bounds_size": [
+              0.2,
+              1.05,
+              0.2
+            ],
+            "type": "box",
+            "center": [
+              -1.02,
+              1.595,
+              0.555
+            ],
+            "size": [
+              0.2,
+              1.05,
+              0.2
+            ]
+          },
+          {
+            "node": "bake_hearth_wall_4m_col_08",
+            "convex": true,
+            "bounds_center": [
+              1.02,
+              1.595,
+              0.555
+            ],
+            "bounds_size": [
+              0.2,
+              1.05,
+              0.2
+            ],
+            "type": "box",
+            "center": [
+              1.02,
+              1.595,
+              0.555
+            ],
+            "size": [
+              0.2,
+              1.05,
+              0.2
+            ]
+          },
+          {
+            "node": "bake_hearth_wall_4m_col_09",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              2.46,
+              0.105
+            ],
+            "bounds_size": [
+              2.2,
+              0.68,
+              1.1
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                -1.1,
+                2.12,
+                0.655
+              ],
+              [
+                1.1,
+                2.12,
+                0.655
+              ],
+              [
+                1.1,
+                2.12,
+                -0.445
+              ],
+              [
+                -1.1,
+                2.12,
+                -0.445
+              ],
+              [
+                -0.42,
+                2.8,
+                -0.025
+              ],
+              [
+                0.42,
+                2.8,
+                -0.025
+              ],
+              [
+                0.42,
+                2.8,
+                -0.445
+              ],
+              [
+                -0.42,
+                2.8,
+                -0.445
+              ]
+            ]
+          },
+          {
+            "node": "bake_hearth_wall_4m_col_10",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              3.175,
+              -0.235
+            ],
+            "bounds_size": [
+              0.84,
+              0.75,
+              0.42
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              3.175,
+              -0.235
+            ],
+            "size": [
+              0.84,
+              0.75,
+              0.42
+            ]
+          },
+          {
+            "node": "bake_hearth_wall_4m_col_11",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              3.61,
+              -0.215
+            ],
+            "bounds_size": [
+              1.04,
+              0.12,
+              0.58
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              3.61,
+              -0.215
+            ],
+            "size": [
+              1.04,
+              0.12,
+              0.58
+            ]
+          }
+        ]
+      },
+      "desc": "Bakery oven wall, 4.00 m wide: a plaster wall body between a four-course brick wainscot and a two-course brick cornice (running bond, stones cut flush at the module seams), a stone rail and coping, and a domed baking hearth on a stone plinth. The oven is a brick half-dome with three stone belts, an arched brick mouth with a recessed glowing ember panel and ember lumps on the hearth, a recessed arched firewood niche below holding fifteen logs, and a tapered brick chimney hood on two stone posts that leads into a flue with a stone cap."
+    },
+    {
+      "name": "bake_tile_floor_4m",
+      "files": [
+        "glb/bake_tile_floor_4m.glb",
+        "fbx/bake_tile_floor_4m.fbx"
+      ],
+      "tris": 732,
+      "tri_cap": 3500,
+      "category": "Architecture",
+      "size_m_width_height_depth": [
+        4.0,
+        0.2,
+        4.0
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "floor_top (walking surface at height 0, centred)",
+      "front": "symmetric (reads the same from every side)",
+      "occlusion_fade": false,
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "one solid box over the whole 4 x 4 m cell, top at the walking surface. The recessed joints are covered by the collider top.",
+        "shells": [
+          {
+            "node": "bake_tile_floor_4m_col_00",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              -0.1,
+              0.0
+            ],
+            "bounds_size": [
+              4.0,
+              0.2,
+              4.0
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              -0.1,
+              0.0
+            ],
+            "size": [
+              4.0,
+              0.2,
+              4.0
+            ]
+          }
+        ]
+      },
+      "desc": "Walkable 4 × 4 m bakery floor tile, 0.20 m thick: 36 terracotta and flagstone pieces in six staggered courses over a dark mortar bed that shows in the 16 mm joints. Stones that cross a tile seam are cut into flush halves, so every joint meets as a T joint, inside the tile and across the seams. The top surface is at height 0."
+    },
+    {
+      "name": "bake_worktable",
+      "files": [
+        "glb/bake_worktable.glb",
+        "fbx/bake_worktable.fbx"
+      ],
+      "tris": 728,
+      "tri_cap": 2500,
+      "category": "Props",
+      "size_m_width_height_depth": [
+        2.153,
+        1.4932,
+        0.84
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "GLB +Z, raw FBX -Z (Y-up)",
+      "occlusion_fade": false,
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "one box for the top, one per leg, one box over the lower slatted shelf (the slats are covered) and one convex hull over the leaning peel. The dough, flour and rolling pin sit on the top and add no separate collider.",
+        "shells": [
+          {
+            "node": "bake_worktable_col_00",
+            "convex": true,
+            "bounds_center": [
+              -0.2765,
+              0.88,
+              0.0
+            ],
+            "bounds_size": [
+              1.6,
+              0.08,
+              0.84
+            ],
+            "type": "box",
+            "center": [
+              -0.2765,
+              0.88,
+              0.0
+            ],
+            "size": [
+              1.6,
+              0.08,
+              0.84
+            ]
+          },
+          {
+            "node": "bake_worktable_col_01",
+            "convex": true,
+            "bounds_center": [
+              -0.9765,
+              0.42,
+              0.33
+            ],
+            "bounds_size": [
+              0.09,
+              0.84,
+              0.09
+            ],
+            "type": "box",
+            "center": [
+              -0.9765,
+              0.42,
+              0.33
+            ],
+            "size": [
+              0.09,
+              0.84,
+              0.09
+            ]
+          },
+          {
+            "node": "bake_worktable_col_02",
+            "convex": true,
+            "bounds_center": [
+              0.4235,
+              0.42,
+              0.33
+            ],
+            "bounds_size": [
+              0.09,
+              0.84,
+              0.09
+            ],
+            "type": "box",
+            "center": [
+              0.4235,
+              0.42,
+              0.33
+            ],
+            "size": [
+              0.09,
+              0.84,
+              0.09
+            ]
+          },
+          {
+            "node": "bake_worktable_col_03",
+            "convex": true,
+            "bounds_center": [
+              -0.9765,
+              0.42,
+              -0.33
+            ],
+            "bounds_size": [
+              0.09,
+              0.84,
+              0.09
+            ],
+            "type": "box",
+            "center": [
+              -0.9765,
+              0.42,
+              -0.33
+            ],
+            "size": [
+              0.09,
+              0.84,
+              0.09
+            ]
+          },
+          {
+            "node": "bake_worktable_col_04",
+            "convex": true,
+            "bounds_center": [
+              0.4235,
+              0.42,
+              -0.33
+            ],
+            "bounds_size": [
+              0.09,
+              0.84,
+              0.09
+            ],
+            "type": "box",
+            "center": [
+              0.4235,
+              0.42,
+              -0.33
+            ],
+            "size": [
+              0.09,
+              0.84,
+              0.09
+            ]
+          },
+          {
+            "node": "bake_worktable_col_05",
+            "convex": true,
+            "bounds_center": [
+              -0.2765,
+              0.25,
+              0.0
+            ],
+            "bounds_size": [
+              1.37,
+              0.1,
+              0.64
+            ],
+            "type": "box",
+            "center": [
+              -0.2765,
+              0.25,
+              0.0
+            ],
+            "size": [
+              1.37,
+              0.1,
+              0.64
+            ]
+          },
+          {
+            "node": "bake_worktable_col_06",
+            "convex": true,
+            "bounds_center": [
+              0.7138,
+              0.7466,
+              0.14
+            ],
+            "bounds_size": [
+              0.7253,
+              1.4932,
+              0.028
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                0.3685,
+                0.27,
+                0.138
+              ],
+              [
+                0.3685,
+                0.27,
+                0.126
+              ],
+              [
+                0.8025,
+                0.0052,
+                0.152
+              ],
+              [
+                1.0713,
+                0.1193,
+                0.152
+              ],
+              [
+                0.9091,
+                0.5014,
+                0.152
+              ],
+              [
+                0.6403,
+                0.3873,
+                0.152
+              ],
+              [
+                0.8004,
+                0.0,
+                0.148
+              ],
+              [
+                1.0765,
+                0.1172,
+                0.148
+              ],
+              [
+                0.9124,
+                0.5038,
+                0.148
+              ],
+              [
+                0.8004,
+                0.0,
+                0.132
+              ],
+              [
+                1.0765,
+                0.1172,
+                0.132
+              ],
+              [
+                0.9124,
+                0.5038,
+                0.132
+              ],
+              [
+                0.8025,
+                0.0052,
+                0.128
+              ],
+              [
+                1.0713,
+                0.1193,
+                0.128
+              ],
+              [
+                0.9091,
+                0.5014,
+                0.128
+              ],
+              [
+                0.7325,
+                0.4926,
+                0.154
+              ],
+              [
+                0.7693,
+                0.5083,
+                0.154
+              ],
+              [
+                0.7693,
+                0.5083,
+                0.126
+              ],
+              [
+                0.3512,
+                1.4932,
+                0.154
+              ],
+              [
+                0.3512,
+                1.4932,
+                0.126
+              ]
+            ]
+          }
+        ]
+      },
+      "desc": "Heavy flour-dusted oak baker's prep table: a 1.60 × 0.84 m top on four legs with aprons, a lower shelf of six slats on two rails, flour drifts, a dough mound and a rolling pin with two handle ends on the top, and a wooden peel resting on the right edge with its blade on the floor."
+    },
+    {
+      "name": "bake_bread_rack",
+      "files": [
+        "glb/bake_bread_rack.glb",
+        "fbx/bake_bread_rack.fbx"
+      ],
+      "tris": 1464,
+      "tri_cap": 2500,
+      "category": "Props",
+      "size_m_width_height_depth": [
+        0.91,
+        1.86,
+        0.62
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "GLB +Z, raw FBX -Z (Y-up)",
+      "occlusion_fade": false,
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "a box over the two side feet, one box per post, one box per slatted tier (slats and the bread on them are covered) and one box over the top frame. The spaces between the tiers are open.",
+        "shells": [
+          {
+            "node": "bake_bread_rack_col_00",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.035,
+              0.0
+            ],
+            "bounds_size": [
+              0.91,
+              0.07,
+              0.62
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              0.035,
+              0.0
+            ],
+            "size": [
+              0.91,
+              0.07,
+              0.62
+            ]
+          },
+          {
+            "node": "bake_bread_rack_col_01",
+            "convex": true,
+            "bounds_center": [
+              -0.42,
+              0.965,
+              0.22
+            ],
+            "bounds_size": [
+              0.056,
+              1.79,
+              0.056
+            ],
+            "type": "box",
+            "center": [
+              -0.42,
+              0.965,
+              0.22
+            ],
+            "size": [
+              0.056,
+              1.79,
+              0.056
+            ]
+          },
+          {
+            "node": "bake_bread_rack_col_02",
+            "convex": true,
+            "bounds_center": [
+              -0.42,
+              0.965,
+              -0.22
+            ],
+            "bounds_size": [
+              0.056,
+              1.79,
+              0.056
+            ],
+            "type": "box",
+            "center": [
+              -0.42,
+              0.965,
+              -0.22
+            ],
+            "size": [
+              0.056,
+              1.79,
+              0.056
+            ]
+          },
+          {
+            "node": "bake_bread_rack_col_03",
+            "convex": true,
+            "bounds_center": [
+              0.42,
+              0.965,
+              0.22
+            ],
+            "bounds_size": [
+              0.056,
+              1.79,
+              0.056
+            ],
+            "type": "box",
+            "center": [
+              0.42,
+              0.965,
+              0.22
+            ],
+            "size": [
+              0.056,
+              1.79,
+              0.056
+            ]
+          },
+          {
+            "node": "bake_bread_rack_col_04",
+            "convex": true,
+            "bounds_center": [
+              0.42,
+              0.965,
+              -0.22
+            ],
+            "bounds_size": [
+              0.056,
+              1.79,
+              0.056
+            ],
+            "type": "box",
+            "center": [
+              0.42,
+              0.965,
+              -0.22
+            ],
+            "size": [
+              0.056,
+              1.79,
+              0.056
+            ]
+          },
+          {
+            "node": "bake_bread_rack_col_05",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.2575,
+              0.0
+            ],
+            "bounds_size": [
+              0.91,
+              0.085,
+              0.5
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              0.2575,
+              0.0
+            ],
+            "size": [
+              0.91,
+              0.085,
+              0.5
+            ]
+          },
+          {
+            "node": "bake_bread_rack_col_06",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.6575,
+              0.0
+            ],
+            "bounds_size": [
+              0.91,
+              0.085,
+              0.5
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              0.6575,
+              0.0
+            ],
+            "size": [
+              0.91,
+              0.085,
+              0.5
+            ]
+          },
+          {
+            "node": "bake_bread_rack_col_07",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              1.0575,
+              0.0
+            ],
+            "bounds_size": [
+              0.91,
+              0.085,
+              0.5
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              1.0575,
+              0.0
+            ],
+            "size": [
+              0.91,
+              0.085,
+              0.5
+            ]
+          },
+          {
+            "node": "bake_bread_rack_col_08",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              1.4575,
+              0.0
+            ],
+            "bounds_size": [
+              0.91,
+              0.085,
+              0.5
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              1.4575,
+              0.0
+            ],
+            "size": [
+              0.91,
+              0.085,
+              0.5
+            ]
+          },
+          {
+            "node": "bake_bread_rack_col_09",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              1.76,
+              0.0
+            ],
+            "bounds_size": [
+              0.91,
+              0.08,
+              0.5
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              1.76,
+              0.0
+            ],
+            "size": [
+              0.91,
+              0.08,
+              0.5
+            ]
+          }
+        ]
+      },
+      "desc": "Tall freestanding wooden cooling rack: four posts on two feet, a top frame and four slatted tiers (six slats each). Tier 1 holds three round boules, tier 2 eight hearth rolls, tier 3 two braided loaves, and tier 4 two boules and a smaller round loaf."
+    },
+    {
+      "name": "bake_kneading_trough",
+      "files": [
+        "glb/bake_kneading_trough.glb",
+        "fbx/bake_kneading_trough.fbx"
+      ],
+      "tris": 312,
+      "tri_cap": 2500,
+      "category": "Props",
+      "size_m_width_height_depth": [
+        1.441,
+        0.975,
+        0.6812
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "symmetric (reads the same from every side)",
+      "occlusion_fade": false,
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "one box over the bottom board, one convex hull over the four boards and the dough batch (the trough is filled), one box per cap plate and one box over each A-frame (the open space between the legs is covered).",
+        "shells": [
+          {
+            "node": "bake_kneading_trough_col_00",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.58,
+              0.0
+            ],
+            "bounds_size": [
+              1.16,
+              0.04,
+              0.34
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              0.58,
+              0.0
+            ],
+            "size": [
+              1.16,
+              0.04,
+              0.34
+            ]
+          },
+          {
+            "node": "bake_kneading_trough_col_01",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.775,
+              0.0
+            ],
+            "bounds_size": [
+              1.441,
+              0.4,
+              0.6812
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                -0.66,
+                0.583,
+                0.1816
+              ],
+              [
+                0.66,
+                0.583,
+                0.1816
+              ],
+              [
+                -0.66,
+                0.9009,
+                0.3406
+              ],
+              [
+                0.66,
+                0.9009,
+                0.3406
+              ],
+              [
+                -0.66,
+                0.583,
+                -0.1816
+              ],
+              [
+                0.66,
+                0.583,
+                -0.1816
+              ],
+              [
+                -0.66,
+                0.9009,
+                -0.3406
+              ],
+              [
+                0.66,
+                0.9009,
+                -0.3406
+              ],
+              [
+                -0.6875,
+                0.9163,
+                0.33
+              ],
+              [
+                -0.6875,
+                0.9163,
+                -0.33
+              ],
+              [
+                -0.5825,
+                0.5837,
+                0.33
+              ],
+              [
+                -0.5825,
+                0.5837,
+                -0.33
+              ],
+              [
+                -0.7205,
+                0.902,
+                0.33
+              ],
+              [
+                -0.7205,
+                0.902,
+                -0.33
+              ],
+              [
+                0.6875,
+                0.9163,
+                0.33
+              ],
+              [
+                0.6875,
+                0.9163,
+                -0.33
+              ],
+              [
+                0.5825,
+                0.5837,
+                0.33
+              ],
+              [
+                0.5825,
+                0.5837,
+                -0.33
+              ],
+              [
+                0.7205,
+                0.902,
+                0.33
+              ],
+              [
+                0.7205,
+                0.902,
+                -0.33
+              ],
+              [
+                0.0,
+                0.575,
+                -0.0
+              ],
+              [
+                0.0,
+                0.975,
+                -0.0
+              ],
+              [
+                -0.6587,
+                0.7191,
+                0.31
+              ],
+              [
+                -0.6587,
+                0.7191,
+                -0.31
+              ],
+              [
+                -0.6905,
+                0.7925,
+                0.31
+              ],
+              [
+                -0.6905,
+                0.7925,
+                -0.31
+              ],
+              [
+                0.6587,
+                0.7191,
+                0.31
+              ],
+              [
+                0.6587,
+                0.7191,
+                -0.31
+              ],
+              [
+                0.6905,
+                0.7925,
+                0.31
+              ],
+              [
+                0.6905,
+                0.7925,
+                -0.31
+              ]
+            ]
+          },
+          {
+            "node": "bake_kneading_trough_col_02",
+            "convex": true,
+            "bounds_center": [
+              -0.4,
+              0.52,
+              0.0
+            ],
+            "bounds_size": [
+              0.12,
+              0.1,
+              0.28
+            ],
+            "type": "box",
+            "center": [
+              -0.4,
+              0.52,
+              0.0
+            ],
+            "size": [
+              0.12,
+              0.1,
+              0.28
+            ]
+          },
+          {
+            "node": "bake_kneading_trough_col_03",
+            "convex": true,
+            "bounds_center": [
+              0.4,
+              0.52,
+              0.0
+            ],
+            "bounds_size": [
+              0.12,
+              0.1,
+              0.28
+            ],
+            "type": "box",
+            "center": [
+              0.4,
+              0.52,
+              0.0
+            ],
+            "size": [
+              0.12,
+              0.1,
+              0.28
+            ]
+          },
+          {
+            "node": "bake_kneading_trough_col_04",
+            "convex": true,
+            "bounds_center": [
+              -0.4,
+              0.235,
+              0.0
+            ],
+            "bounds_size": [
+              0.075,
+              0.47,
+              0.425
+            ],
+            "type": "box",
+            "center": [
+              -0.4,
+              0.235,
+              0.0
+            ],
+            "size": [
+              0.075,
+              0.47,
+              0.425
+            ]
+          },
+          {
+            "node": "bake_kneading_trough_col_05",
+            "convex": true,
+            "bounds_center": [
+              0.4,
+              0.235,
+              0.0
+            ],
+            "bounds_size": [
+              0.075,
+              0.47,
+              0.425
+            ],
+            "type": "box",
+            "center": [
+              0.4,
+              0.235,
+              0.0
+            ],
+            "size": [
+              0.075,
+              0.47,
+              0.425
+            ]
+          }
+        ]
+      },
+      "desc": "Deep trapezoid wooden dough trough: a bottom board and four inclined boards, an iron band around the middle, and a rising dough batch that domes above the rim. It stands on two A-frame trestles (two splayed legs, a low rung and a cap plate each) joined by a long stretcher."
+    },
+    {
+      "name": "bake_flour_cluster",
+      "files": [
+        "glb/bake_flour_cluster.glb",
+        "fbx/bake_flour_cluster.fbx"
+      ],
+      "tris": 1344,
+      "tri_cap": 2500,
+      "category": "Props",
+      "size_m_width_height_depth": [
+        2.0348,
+        0.8071,
+        0.811
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "GLB +Z, raw FBX -Z (Y-up)",
+      "occlusion_fade": false,
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "one convex hull per sack, one over the barrel (the barrel is filled with flour), one over the scoop handle and one over the covered jar.",
+        "shells": [
+          {
+            "node": "bake_flour_cluster_col_00",
+            "convex": true,
+            "bounds_center": [
+              -0.7894,
+              0.4066,
+              -0.0447
+            ],
+            "bounds_size": [
+              0.456,
+              0.8011,
+              0.4025
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                -0.6308,
+                0.006,
+                -0.0917
+              ],
+              [
+                -0.6577,
+                0.006,
+                -0.1636
+              ],
+              [
+                -0.7494,
+                0.006,
+                -0.2139
+              ],
+              [
+                -0.856,
+                0.006,
+                -0.2112
+              ],
+              [
+                -0.9342,
+                0.006,
+                -0.1642
+              ],
+              [
+                -0.9715,
+                0.006,
+                -0.0917
+              ],
+              [
+                -0.9426,
+                0.006,
+                -0.016
+              ],
+              [
+                -0.8519,
+                0.006,
+                0.0254
+              ],
+              [
+                -0.7484,
+                0.006,
+                0.027
+              ],
+              [
+                -0.6621,
+                0.006,
+                -0.0168
+              ],
+              [
+                -0.5762,
+                0.146,
+                -0.0917
+              ],
+              [
+                -0.6318,
+                0.146,
+                -0.1839
+              ],
+              [
+                -0.7335,
+                0.146,
+                -0.2395
+              ],
+              [
+                -0.8672,
+                0.146,
+                -0.2351
+              ],
+              [
+                -0.969,
+                0.146,
+                -0.1792
+              ],
+              [
+                -1.0137,
+                0.146,
+                -0.0917
+              ],
+              [
+                -0.9778,
+                0.146,
+                -0.0055
+              ],
+              [
+                -0.869,
+                0.146,
+                0.0521
+              ],
+              [
+                -0.6294,
+                0.146,
+                -0.0069
+              ],
+              [
+                -0.5738,
+                0.426,
+                -0.0917
+              ],
+              [
+                -0.6175,
+                0.426,
+                -0.186
+              ],
+              [
+                -0.7335,
+                0.426,
+                -0.2342
+              ],
+              [
+                -0.8731,
+                0.426,
+                -0.2459
+              ],
+              [
+                -0.9789,
+                0.426,
+                -0.1797
+              ],
+              [
+                -1.0174,
+                0.426,
+                -0.0917
+              ],
+              [
+                -0.9913,
+                0.426,
+                0.0015
+              ],
+              [
+                -0.6588,
+                0.606,
+                -0.1617
+              ],
+              [
+                -0.7498,
+                0.606,
+                -0.2137
+              ],
+              [
+                -0.8564,
+                0.606,
+                -0.2093
+              ],
+              [
+                -0.9404,
+                0.606,
+                -0.1634
+              ],
+              [
+                -0.9773,
+                0.606,
+                -0.0917
+              ],
+              [
+                -0.9462,
+                0.606,
+                -0.0166
+              ],
+              [
+                -0.7224,
+                0.806,
+                -0.1358
+              ],
+              [
+                -0.7712,
+                0.806,
+                -0.1622
+              ],
+              [
+                -0.8295,
+                0.806,
+                -0.1601
+              ],
+              [
+                -0.877,
+                0.806,
+                -0.1347
+              ],
+              [
+                -0.8942,
+                0.806,
+                -0.0917
+              ],
+              [
+                -0.876,
+                0.806,
+                -0.049
+              ],
+              [
+                -0.831,
+                0.806,
+                -0.0208
+              ],
+              [
+                -0.8292,
+                0.746,
+                -0.1772
+              ],
+              [
+                -0.5614,
+                0.3888,
+                -0.0605
+              ],
+              [
+                -0.6713,
+                0.3089,
+                0.1101
+              ],
+              [
+                -0.5658,
+                0.6081,
+                -0.0459
+              ],
+              [
+                -0.6608,
+                0.6503,
+                0.1513
+              ],
+              [
+                -0.6194,
+                0.6804,
+                0.1411
+              ],
+              [
+                -0.5863,
+                0.7044,
+                0.1083
+              ],
+              [
+                -0.6321,
+                0.8071,
+                0.0645
+              ],
+              [
+                -0.7676,
+                0.7087,
+                0.1306
+              ],
+              [
+                -0.7275,
+                0.7378,
+                0.1566
+              ],
+              [
+                -0.679,
+                0.7731,
+                0.148
+              ],
+              [
+                -0.6423,
+                0.7997,
+                0.1089
+              ],
+              [
+                -0.5807,
+                0.7208,
+                0.0658
+              ],
+              [
+                -0.5885,
+                0.7152,
+                0.1206
+              ],
+              [
+                -0.612,
+                0.7475,
+                0.1206
+              ]
+            ]
+          },
+          {
+            "node": "bake_flour_cluster_col_01",
+            "convex": true,
+            "bounds_center": [
+              -0.4209,
+              0.4066,
+              0.083
+            ],
+            "bounds_size": [
+              0.7164,
+              0.8011,
+              0.645
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                -0.6577,
+                0.006,
+                -0.1636
+              ],
+              [
+                -0.7494,
+                0.006,
+                -0.2139
+              ],
+              [
+                -0.7484,
+                0.006,
+                0.027
+              ],
+              [
+                -0.7335,
+                0.146,
+                -0.2395
+              ],
+              [
+                -0.7335,
+                0.426,
+                -0.2342
+              ],
+              [
+                -0.7498,
+                0.606,
+                -0.2137
+              ],
+              [
+                -0.7757,
+                0.696,
+                -0.1609
+              ],
+              [
+                -0.7224,
+                0.806,
+                -0.1358
+              ],
+              [
+                -0.7712,
+                0.806,
+                -0.1622
+              ],
+              [
+                -0.7724,
+                0.806,
+                -0.0191
+              ],
+              [
+                -0.7736,
+                0.706,
+                -0.1772
+              ],
+              [
+                -0.7736,
+                0.746,
+                -0.1772
+              ],
+              [
+                -0.3587,
+                0.0169,
+                0.0269
+              ],
+              [
+                -0.3737,
+                0.006,
+                0.1013
+              ],
+              [
+                -0.1859,
+                0.1424,
+                0.1946
+              ],
+              [
+                -0.1231,
+                0.1881,
+                0.1342
+              ],
+              [
+                -0.2553,
+                0.2651,
+                0.2137
+              ],
+              [
+                -0.4174,
+                0.4934,
+                0.2187
+              ],
+              [
+                -0.54,
+                0.6268,
+                0.1843
+              ],
+              [
+                -0.6321,
+                0.8071,
+                0.0645
+              ],
+              [
+                -0.7791,
+                0.7003,
+                0.0477
+              ],
+              [
+                -0.7676,
+                0.7087,
+                0.1306
+              ],
+              [
+                -0.7275,
+                0.7378,
+                0.1566
+              ],
+              [
+                -0.679,
+                0.7731,
+                0.148
+              ],
+              [
+                -0.6423,
+                0.7997,
+                0.1089
+              ],
+              [
+                -0.085,
+                0.386,
+                -0.1484
+              ],
+              [
+                -0.0627,
+                0.081,
+                -0.1424
+              ],
+              [
+                -0.0627,
+                0.081,
+                0.0191
+              ],
+              [
+                -0.0627,
+                0.131,
+                -0.1424
+              ],
+              [
+                -0.0627,
+                0.131,
+                0.0191
+              ],
+              [
+                -0.1052,
+                0.361,
+                -0.1538
+              ],
+              [
+                -0.1052,
+                0.411,
+                -0.1538
+              ],
+              [
+                -0.0656,
+                0.671,
+                -0.1432
+              ],
+              [
+                -0.0656,
+                0.671,
+                0.0199
+              ],
+              [
+                -0.6822,
+                0.0155,
+                0.2934
+              ],
+              [
+                -0.6436,
+                0.0155,
+                0.3982
+              ],
+              [
+                -0.567,
+                0.0155,
+                0.4055
+              ],
+              [
+                -0.4686,
+                0.0155,
+                0.3805
+              ]
+            ]
+          },
+          {
+            "node": "bake_flour_cluster_col_02",
+            "convex": true,
+            "bounds_center": [
+              0.2387,
+              0.366,
+              -0.0815
+            ],
+            "bounds_size": [
+              0.6877,
+              0.72,
+              0.6481
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                -0.1013,
+                0.2039,
+                0.054
+              ],
+              [
+                0.4994,
+                0.006,
+                -0.1315
+              ],
+              [
+                0.4296,
+                0.006,
+                -0.2526
+              ],
+              [
+                0.3085,
+                0.006,
+                -0.3225
+              ],
+              [
+                0.1688,
+                0.006,
+                -0.3225
+              ],
+              [
+                0.0477,
+                0.006,
+                -0.2526
+              ],
+              [
+                -0.0222,
+                0.006,
+                -0.1315
+              ],
+              [
+                -0.0222,
+                0.006,
+                0.0082
+              ],
+              [
+                0.0477,
+                0.006,
+                0.1293
+              ],
+              [
+                0.1688,
+                0.006,
+                0.1991
+              ],
+              [
+                0.3085,
+                0.006,
+                0.1991
+              ],
+              [
+                0.4296,
+                0.006,
+                0.1293
+              ],
+              [
+                0.4994,
+                0.006,
+                0.0082
+              ],
+              [
+                0.5091,
+                0.726,
+                -0.1341
+              ],
+              [
+                0.4366,
+                0.726,
+                -0.2596
+              ],
+              [
+                0.3111,
+                0.726,
+                -0.3321
+              ],
+              [
+                0.1662,
+                0.726,
+                -0.3321
+              ],
+              [
+                0.0406,
+                0.726,
+                -0.2596
+              ],
+              [
+                -0.0318,
+                0.726,
+                -0.1341
+              ],
+              [
+                -0.0318,
+                0.726,
+                0.0108
+              ],
+              [
+                0.0406,
+                0.726,
+                0.1363
+              ],
+              [
+                0.1662,
+                0.726,
+                0.2088
+              ],
+              [
+                0.3111,
+                0.726,
+                0.2088
+              ],
+              [
+                0.4366,
+                0.726,
+                0.1363
+              ],
+              [
+                0.5091,
+                0.726,
+                0.0108
+              ],
+              [
+                0.54,
+                0.081,
+                -0.1424
+              ],
+              [
+                0.4592,
+                0.081,
+                -0.2823
+              ],
+              [
+                0.3194,
+                0.081,
+                -0.363
+              ],
+              [
+                0.1579,
+                0.081,
+                -0.363
+              ],
+              [
+                0.018,
+                0.081,
+                -0.2823
+              ],
+              [
+                -0.0627,
+                0.081,
+                -0.1424
+              ],
+              [
+                -0.0627,
+                0.081,
+                0.0191
+              ],
+              [
+                0.018,
+                0.081,
+                0.159
+              ],
+              [
+                0.1579,
+                0.081,
+                0.2397
+              ],
+              [
+                0.3194,
+                0.081,
+                0.2397
+              ],
+              [
+                0.54,
+                0.081,
+                0.0191
+              ],
+              [
+                0.5825,
+                0.361,
+                -0.1538
+              ],
+              [
+                0.4904,
+                0.361,
+                -0.3134
+              ],
+              [
+                0.3308,
+                0.361,
+                -0.4055
+              ],
+              [
+                0.1465,
+                0.361,
+                -0.4055
+              ],
+              [
+                -0.0131,
+                0.361,
+                -0.3134
+              ],
+              [
+                -0.1052,
+                0.361,
+                -0.1538
+              ],
+              [
+                -0.1052,
+                0.361,
+                0.0305
+              ],
+              [
+                -0.0131,
+                0.361,
+                0.1901
+              ],
+              [
+                0.5825,
+                0.361,
+                0.0305
+              ],
+              [
+                0.5825,
+                0.411,
+                -0.1538
+              ],
+              [
+                0.4904,
+                0.411,
+                -0.3134
+              ],
+              [
+                0.3308,
+                0.411,
+                -0.4055
+              ],
+              [
+                0.1465,
+                0.411,
+                -0.4055
+              ],
+              [
+                -0.0131,
+                0.411,
+                -0.3134
+              ],
+              [
+                -0.1052,
+                0.411,
+                -0.1538
+              ],
+              [
+                -0.1052,
+                0.411,
+                0.0305
+              ],
+              [
+                -0.0131,
+                0.411,
+                0.1901
+              ],
+              [
+                0.5825,
+                0.411,
+                0.0305
+              ],
+              [
+                0.1571,
+                0.621,
+                0.2426
+              ],
+              [
+                0.3202,
+                0.621,
+                0.2426
+              ],
+              [
+                0.5429,
+                0.671,
+                -0.1432
+              ],
+              [
+                0.4614,
+                0.671,
+                -0.2844
+              ],
+              [
+                0.3202,
+                0.671,
+                -0.3659
+              ],
+              [
+                0.1571,
+                0.671,
+                -0.3659
+              ],
+              [
+                0.0159,
+                0.671,
+                -0.2844
+              ],
+              [
+                -0.0656,
+                0.671,
+                -0.1432
+              ],
+              [
+                -0.0656,
+                0.671,
+                0.0199
+              ],
+              [
+                0.0159,
+                0.671,
+                0.1611
+              ],
+              [
+                0.1571,
+                0.671,
+                0.2426
+              ],
+              [
+                0.3202,
+                0.671,
+                0.2426
+              ],
+              [
+                0.4614,
+                0.671,
+                0.1611
+              ],
+              [
+                0.5429,
+                0.671,
+                0.0199
+              ],
+              [
+                0.5799,
+                0.266,
+                0.0873
+              ],
+              [
+                0.5799,
+                0.266,
+                0.2294
+              ]
+            ]
+          },
+          {
+            "node": "bake_flour_cluster_col_03",
+            "convex": true,
+            "bounds_center": [
+              0.7893,
+              0.316,
+              0.1583
+            ],
+            "bounds_size": [
+              0.4561,
+              0.62,
+              0.46
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                0.5613,
+                0.361,
+                0.0248
+              ],
+              [
+                0.5613,
+                0.411,
+                0.0248
+              ],
+              [
+                0.9128,
+                0.006,
+                0.1213
+              ],
+              [
+                0.8692,
+                0.006,
+                0.0613
+              ],
+              [
+                0.7986,
+                0.006,
+                0.0383
+              ],
+              [
+                0.7281,
+                0.006,
+                0.0613
+              ],
+              [
+                0.6845,
+                0.006,
+                0.1213
+              ],
+              [
+                0.6845,
+                0.006,
+                0.1954
+              ],
+              [
+                0.7281,
+                0.006,
+                0.2554
+              ],
+              [
+                0.7986,
+                0.006,
+                0.2783
+              ],
+              [
+                0.8692,
+                0.006,
+                0.2554
+              ],
+              [
+                0.9128,
+                0.006,
+                0.1954
+              ],
+              [
+                0.9793,
+                0.106,
+                0.0996
+              ],
+              [
+                0.9103,
+                0.106,
+                0.0046
+              ],
+              [
+                0.7986,
+                0.106,
+                -0.0317
+              ],
+              [
+                0.687,
+                0.106,
+                0.0046
+              ],
+              [
+                0.6179,
+                0.106,
+                0.0996
+              ],
+              [
+                0.6179,
+                0.106,
+                0.2171
+              ],
+              [
+                0.687,
+                0.106,
+                0.3121
+              ],
+              [
+                0.7986,
+                0.106,
+                0.3483
+              ],
+              [
+                0.9103,
+                0.106,
+                0.3121
+              ],
+              [
+                0.9793,
+                0.106,
+                0.2171
+              ],
+              [
+                1.0174,
+                0.266,
+                0.0873
+              ],
+              [
+                0.9338,
+                0.266,
+                -0.0277
+              ],
+              [
+                0.7986,
+                0.266,
+                -0.0717
+              ],
+              [
+                0.6634,
+                0.266,
+                -0.0277
+              ],
+              [
+                0.5799,
+                0.266,
+                0.0873
+              ],
+              [
+                0.5799,
+                0.266,
+                0.2294
+              ],
+              [
+                0.6634,
+                0.266,
+                0.3444
+              ],
+              [
+                0.7986,
+                0.266,
+                0.3883
+              ],
+              [
+                0.9338,
+                0.266,
+                0.3444
+              ],
+              [
+                1.0174,
+                0.266,
+                0.2294
+              ],
+              [
+                0.9888,
+                0.406,
+                0.0965
+              ],
+              [
+                0.9162,
+                0.406,
+                -0.0035
+              ],
+              [
+                0.7986,
+                0.406,
+                -0.0417
+              ],
+              [
+                0.6084,
+                0.406,
+                0.2201
+              ],
+              [
+                0.6811,
+                0.406,
+                0.3201
+              ],
+              [
+                0.7986,
+                0.406,
+                0.3583
+              ],
+              [
+                0.9162,
+                0.406,
+                0.3201
+              ],
+              [
+                0.9888,
+                0.406,
+                0.2201
+              ],
+              [
+                0.9413,
+                0.496,
+                0.112
+              ],
+              [
+                0.8868,
+                0.496,
+                0.037
+              ],
+              [
+                0.7986,
+                0.496,
+                0.0083
+              ],
+              [
+                0.7105,
+                0.496,
+                0.037
+              ],
+              [
+                0.656,
+                0.496,
+                0.2047
+              ],
+              [
+                0.7105,
+                0.496,
+                0.2797
+              ],
+              [
+                0.7986,
+                0.496,
+                0.3083
+              ],
+              [
+                0.8868,
+                0.496,
+                0.2797
+              ],
+              [
+                0.9413,
+                0.496,
+                0.2047
+              ],
+              [
+                0.8272,
+                0.626,
+                0.1491
+              ],
+              [
+                0.8163,
+                0.626,
+                0.1341
+              ],
+              [
+                0.7986,
+                0.626,
+                0.1283
+              ],
+              [
+                0.781,
+                0.626,
+                0.1341
+              ],
+              [
+                0.7701,
+                0.626,
+                0.1491
+              ],
+              [
+                0.7701,
+                0.626,
+                0.1676
+              ],
+              [
+                0.781,
+                0.626,
+                0.1826
+              ],
+              [
+                0.7986,
+                0.626,
+                0.1883
+              ],
+              [
+                0.8163,
+                0.626,
+                0.1826
+              ],
+              [
+                0.8272,
+                0.626,
+                0.1676
+              ]
+            ]
+          },
+          {
+            "node": "bake_flour_cluster_col_04",
+            "convex": true,
+            "bounds_center": [
+              0.2399,
+              0.7627,
+              0.2932
+            ],
+            "bounds_size": [
+              0.1475,
+              0.0733,
+              0.2228
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                0.1662,
+                0.726,
+                0.2088
+              ],
+              [
+                0.3111,
+                0.726,
+                0.2088
+              ],
+              [
+                0.1734,
+                0.726,
+                0.1818
+              ],
+              [
+                0.3039,
+                0.726,
+                0.1818
+              ],
+              [
+                0.2836,
+                0.786,
+                0.4037
+              ],
+              [
+                0.2924,
+                0.7727,
+                0.4046
+              ],
+              [
+                0.3074,
+                0.7727,
+                0.3992
+              ],
+              [
+                0.3137,
+                0.786,
+                0.393
+              ],
+              [
+                0.3049,
+                0.7993,
+                0.3921
+              ],
+              [
+                0.2898,
+                0.7993,
+                0.3975
+              ]
+            ]
+          }
+        ]
+      },
+      "desc": "Grouped larder supplies: two tied burlap flour sacks (one upright, one leaning on it), an open wooden flour barrel with three hoops, a flour fill and a scoop resting over the rim, a covered earthenware jar, and a small spill of flour on the floor."
+    },
+    {
+      "name": "bake_pot_rack",
+      "files": [
+        "glb/bake_pot_rack.glb",
+        "fbx/bake_pot_rack.fbx"
+      ],
+      "tris": 1272,
+      "tri_cap": 2500,
+      "category": "Props",
+      "size_m_width_height_depth": [
+        1.53,
+        1.92,
+        0.68
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "GLB +Z, raw FBX -Z (Y-up)",
+      "occlusion_fade": false,
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "one box per foot and per top beam, one box per post, one box over the lower shelf and one convex hull over the stockpot with its lid and lugs. The hanging skillets and ladles are thin and leave the middle of the frame open.",
+        "shells": [
+          {
+            "node": "bake_pot_rack_col_00",
+            "convex": true,
+            "bounds_center": [
+              -0.72,
+              0.035,
+              0.0
+            ],
+            "bounds_size": [
+              0.08,
+              0.07,
+              0.68
+            ],
+            "type": "box",
+            "center": [
+              -0.72,
+              0.035,
+              0.0
+            ],
+            "size": [
+              0.08,
+              0.07,
+              0.68
+            ]
+          },
+          {
+            "node": "bake_pot_rack_col_01",
+            "convex": true,
+            "bounds_center": [
+              0.72,
+              0.035,
+              0.0
+            ],
+            "bounds_size": [
+              0.08,
+              0.07,
+              0.68
+            ],
+            "type": "box",
+            "center": [
+              0.72,
+              0.035,
+              0.0
+            ],
+            "size": [
+              0.08,
+              0.07,
+              0.68
+            ]
+          },
+          {
+            "node": "bake_pot_rack_col_02",
+            "convex": true,
+            "bounds_center": [
+              -0.72,
+              1.88,
+              0.0
+            ],
+            "bounds_size": [
+              0.09,
+              0.08,
+              0.68
+            ],
+            "type": "box",
+            "center": [
+              -0.72,
+              1.88,
+              0.0
+            ],
+            "size": [
+              0.09,
+              0.08,
+              0.68
+            ]
+          },
+          {
+            "node": "bake_pot_rack_col_03",
+            "convex": true,
+            "bounds_center": [
+              0.72,
+              1.88,
+              0.0
+            ],
+            "bounds_size": [
+              0.09,
+              0.08,
+              0.68
+            ],
+            "type": "box",
+            "center": [
+              0.72,
+              1.88,
+              0.0
+            ],
+            "size": [
+              0.09,
+              0.08,
+              0.68
+            ]
+          },
+          {
+            "node": "bake_pot_rack_col_04",
+            "convex": true,
+            "bounds_center": [
+              -0.72,
+              0.955,
+              0.24
+            ],
+            "bounds_size": [
+              0.07,
+              1.77,
+              0.07
+            ],
+            "type": "box",
+            "center": [
+              -0.72,
+              0.955,
+              0.24
+            ],
+            "size": [
+              0.07,
+              1.77,
+              0.07
+            ]
+          },
+          {
+            "node": "bake_pot_rack_col_05",
+            "convex": true,
+            "bounds_center": [
+              -0.72,
+              0.955,
+              -0.24
+            ],
+            "bounds_size": [
+              0.07,
+              1.77,
+              0.07
+            ],
+            "type": "box",
+            "center": [
+              -0.72,
+              0.955,
+              -0.24
+            ],
+            "size": [
+              0.07,
+              1.77,
+              0.07
+            ]
+          },
+          {
+            "node": "bake_pot_rack_col_06",
+            "convex": true,
+            "bounds_center": [
+              0.72,
+              0.955,
+              0.24
+            ],
+            "bounds_size": [
+              0.07,
+              1.77,
+              0.07
+            ],
+            "type": "box",
+            "center": [
+              0.72,
+              0.955,
+              0.24
+            ],
+            "size": [
+              0.07,
+              1.77,
+              0.07
+            ]
+          },
+          {
+            "node": "bake_pot_rack_col_07",
+            "convex": true,
+            "bounds_center": [
+              0.72,
+              0.955,
+              -0.24
+            ],
+            "bounds_size": [
+              0.07,
+              1.77,
+              0.07
+            ],
+            "type": "box",
+            "center": [
+              0.72,
+              0.955,
+              -0.24
+            ],
+            "size": [
+              0.07,
+              1.77,
+              0.07
+            ]
+          },
+          {
+            "node": "bake_pot_rack_col_08",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.52,
+              0.0
+            ],
+            "bounds_size": [
+              1.4,
+              0.06,
+              0.43
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              0.52,
+              0.0
+            ],
+            "size": [
+              1.4,
+              0.06,
+              0.43
+            ]
+          },
+          {
+            "node": "bake_pot_rack_col_09",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.72,
+              0.0
+            ],
+            "bounds_size": [
+              0.49,
+              0.34,
+              0.39
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                0.17,
+                0.55,
+                -0.0
+              ],
+              [
+                0.1472,
+                0.55,
+                -0.085
+              ],
+              [
+                0.085,
+                0.55,
+                -0.1472
+              ],
+              [
+                0.0,
+                0.55,
+                -0.17
+              ],
+              [
+                -0.085,
+                0.55,
+                -0.1472
+              ],
+              [
+                -0.1472,
+                0.55,
+                -0.085
+              ],
+              [
+                -0.17,
+                0.55,
+                -0.0
+              ],
+              [
+                -0.1472,
+                0.55,
+                0.085
+              ],
+              [
+                -0.085,
+                0.55,
+                0.1472
+              ],
+              [
+                -0.0,
+                0.55,
+                0.17
+              ],
+              [
+                0.085,
+                0.55,
+                0.1472
+              ],
+              [
+                0.1472,
+                0.55,
+                0.085
+              ],
+              [
+                0.185,
+                0.58,
+                -0.0
+              ],
+              [
+                0.1602,
+                0.58,
+                -0.0925
+              ],
+              [
+                0.0925,
+                0.58,
+                -0.1602
+              ],
+              [
+                0.0,
+                0.58,
+                -0.185
+              ],
+              [
+                -0.0925,
+                0.58,
+                -0.1602
+              ],
+              [
+                -0.1602,
+                0.58,
+                -0.0925
+              ],
+              [
+                -0.185,
+                0.58,
+                -0.0
+              ],
+              [
+                -0.1602,
+                0.58,
+                0.0925
+              ],
+              [
+                -0.0925,
+                0.58,
+                0.1602
+              ],
+              [
+                -0.0,
+                0.58,
+                0.185
+              ],
+              [
+                0.0925,
+                0.58,
+                0.1602
+              ],
+              [
+                0.1602,
+                0.58,
+                0.0925
+              ],
+              [
+                0.1689,
+                0.78,
+                -0.0975
+              ],
+              [
+                0.0975,
+                0.78,
+                -0.1689
+              ],
+              [
+                0.0,
+                0.78,
+                -0.195
+              ],
+              [
+                -0.0975,
+                0.78,
+                -0.1689
+              ],
+              [
+                -0.1689,
+                0.78,
+                -0.0975
+              ],
+              [
+                -0.1689,
+                0.78,
+                0.0975
+              ],
+              [
+                -0.0975,
+                0.78,
+                0.1689
+              ],
+              [
+                -0.0,
+                0.78,
+                0.195
+              ],
+              [
+                0.0975,
+                0.78,
+                0.1689
+              ],
+              [
+                0.1689,
+                0.78,
+                0.0975
+              ],
+              [
+                0.195,
+                0.805,
+                -0.0
+              ],
+              [
+                0.1689,
+                0.805,
+                -0.0975
+              ],
+              [
+                0.0975,
+                0.805,
+                -0.1689
+              ],
+              [
+                0.0,
+                0.805,
+                -0.195
+              ],
+              [
+                -0.0975,
+                0.805,
+                -0.1689
+              ],
+              [
+                -0.1689,
+                0.805,
+                -0.0975
+              ],
+              [
+                -0.195,
+                0.805,
+                -0.0
+              ],
+              [
+                -0.1689,
+                0.805,
+                0.0975
+              ],
+              [
+                -0.0975,
+                0.805,
+                0.1689
+              ],
+              [
+                -0.0,
+                0.805,
+                0.195
+              ],
+              [
+                0.0975,
+                0.805,
+                0.1689
+              ],
+              [
+                0.1689,
+                0.805,
+                0.0975
+              ],
+              [
+                0.03,
+                0.89,
+                -0.0
+              ],
+              [
+                0.026,
+                0.89,
+                -0.015
+              ],
+              [
+                0.015,
+                0.89,
+                -0.026
+              ],
+              [
+                0.0,
+                0.89,
+                -0.03
+              ],
+              [
+                -0.015,
+                0.89,
+                -0.026
+              ],
+              [
+                -0.026,
+                0.89,
+                -0.015
+              ],
+              [
+                -0.03,
+                0.89,
+                -0.0
+              ],
+              [
+                -0.026,
+                0.89,
+                0.015
+              ],
+              [
+                -0.015,
+                0.89,
+                0.026
+              ],
+              [
+                -0.0,
+                0.89,
+                0.03
+              ],
+              [
+                0.015,
+                0.89,
+                0.026
+              ],
+              [
+                0.026,
+                0.89,
+                0.015
+              ],
+              [
+                -0.245,
+                0.73,
+                -0.016
+              ],
+              [
+                -0.245,
+                0.7161,
+                -0.008
+              ],
+              [
+                -0.245,
+                0.7161,
+                0.008
+              ],
+              [
+                -0.245,
+                0.73,
+                0.016
+              ],
+              [
+                -0.245,
+                0.7439,
+                0.008
+              ],
+              [
+                -0.245,
+                0.7439,
+                -0.008
+              ],
+              [
+                0.245,
+                0.73,
+                0.016
+              ],
+              [
+                0.245,
+                0.7161,
+                0.008
+              ],
+              [
+                0.245,
+                0.7161,
+                -0.008
+              ],
+              [
+                0.245,
+                0.73,
+                -0.016
+              ],
+              [
+                0.245,
+                0.7439,
+                -0.008
+              ],
+              [
+                0.245,
+                0.7439,
+                0.008
+              ]
+            ]
+          }
+        ]
+      },
+      "desc": "Freestanding oak frame (four posts, two feet, two top beams) with an overhead iron rail carrying three copper skillets and three iron ladles on hooks, and a lower oak shelf with a copper stockpot, iron lid and two side lugs."
+    },
+    {
+      "name": "bake_butcher_block",
+      "files": [
+        "glb/bake_butcher_block.glb",
+        "fbx/bake_butcher_block.fbx"
+      ],
+      "tris": 376,
+      "tri_cap": 2500,
+      "category": "Props",
+      "size_m_width_height_depth": [
+        0.6876,
+        1.0953,
+        0.988
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "GLB +Z, raw FBX -Z (Y-up)",
+      "occlusion_fade": false,
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "one convex hull over the block, one per tapered leg, one over the cleaver with its handle and one over the leaning cutting board.",
+        "shells": [
+          {
+            "node": "bake_butcher_block_col_00",
+            "convex": true,
+            "bounds_center": [
+              -0.0204,
+              0.725,
+              -0.129
+            ],
+            "bounds_size": [
+              0.6143,
+              0.35,
+              0.6144
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                0.2501,
+                0.55,
+                -0.2015
+              ],
+              [
+                0.1777,
+                0.55,
+                -0.327
+              ],
+              [
+                0.0522,
+                0.55,
+                -0.3995
+              ],
+              [
+                -0.0928,
+                0.55,
+                -0.3995
+              ],
+              [
+                -0.2183,
+                0.55,
+                -0.327
+              ],
+              [
+                -0.2908,
+                0.55,
+                -0.2015
+              ],
+              [
+                -0.2908,
+                0.55,
+                -0.0565
+              ],
+              [
+                -0.2183,
+                0.55,
+                0.069
+              ],
+              [
+                -0.0928,
+                0.55,
+                0.1414
+              ],
+              [
+                0.0522,
+                0.55,
+                0.1414
+              ],
+              [
+                0.1777,
+                0.55,
+                0.069
+              ],
+              [
+                0.2501,
+                0.55,
+                -0.0565
+              ],
+              [
+                0.2695,
+                0.57,
+                -0.2067
+              ],
+              [
+                0.1918,
+                0.57,
+                -0.3411
+              ],
+              [
+                0.0573,
+                0.57,
+                -0.4188
+              ],
+              [
+                -0.098,
+                0.57,
+                -0.4188
+              ],
+              [
+                -0.2324,
+                0.57,
+                -0.3411
+              ],
+              [
+                -0.3101,
+                0.57,
+                -0.2067
+              ],
+              [
+                -0.3101,
+                0.57,
+                -0.0514
+              ],
+              [
+                -0.2324,
+                0.57,
+                0.0831
+              ],
+              [
+                -0.098,
+                0.57,
+                0.1608
+              ],
+              [
+                0.0573,
+                0.57,
+                0.1608
+              ],
+              [
+                0.1918,
+                0.57,
+                0.0831
+              ],
+              [
+                0.2695,
+                0.57,
+                -0.0514
+              ],
+              [
+                0.2695,
+                0.88,
+                -0.2067
+              ],
+              [
+                0.1918,
+                0.88,
+                -0.3411
+              ],
+              [
+                0.0573,
+                0.88,
+                -0.4188
+              ],
+              [
+                -0.098,
+                0.88,
+                -0.4188
+              ],
+              [
+                -0.2324,
+                0.88,
+                -0.3411
+              ],
+              [
+                -0.3101,
+                0.88,
+                -0.2067
+              ],
+              [
+                -0.3101,
+                0.88,
+                -0.0514
+              ],
+              [
+                -0.2324,
+                0.88,
+                0.0831
+              ],
+              [
+                -0.098,
+                0.88,
+                0.1608
+              ],
+              [
+                0.0573,
+                0.88,
+                0.1608
+              ],
+              [
+                0.1918,
+                0.88,
+                0.0831
+              ],
+              [
+                0.2695,
+                0.88,
+                -0.0514
+              ],
+              [
+                0.255,
+                0.9,
+                -0.2028
+              ],
+              [
+                0.1812,
+                0.9,
+                -0.3305
+              ],
+              [
+                0.0534,
+                0.9,
+                -0.4043
+              ],
+              [
+                -0.0941,
+                0.9,
+                -0.4043
+              ],
+              [
+                -0.2218,
+                0.9,
+                -0.3305
+              ],
+              [
+                -0.2956,
+                0.9,
+                -0.2028
+              ],
+              [
+                -0.2956,
+                0.9,
+                -0.0552
+              ],
+              [
+                -0.2218,
+                0.9,
+                0.0725
+              ],
+              [
+                -0.0941,
+                0.9,
+                0.1463
+              ],
+              [
+                0.0534,
+                0.9,
+                0.1463
+              ],
+              [
+                0.1812,
+                0.9,
+                0.0725
+              ],
+              [
+                0.255,
+                0.9,
+                -0.0552
+              ],
+              [
+                0.2868,
+                0.6,
+                -0.2113
+              ],
+              [
+                0.2045,
+                0.6,
+                -0.3539
+              ],
+              [
+                0.062,
+                0.6,
+                -0.4362
+              ],
+              [
+                -0.1026,
+                0.6,
+                -0.4362
+              ],
+              [
+                -0.2452,
+                0.6,
+                -0.3539
+              ],
+              [
+                -0.3275,
+                0.6,
+                -0.2113
+              ],
+              [
+                -0.3275,
+                0.6,
+                -0.0467
+              ],
+              [
+                -0.2452,
+                0.6,
+                0.0958
+              ],
+              [
+                -0.1026,
+                0.6,
+                0.1782
+              ],
+              [
+                0.062,
+                0.6,
+                0.1782
+              ],
+              [
+                0.2045,
+                0.6,
+                0.0958
+              ],
+              [
+                0.2868,
+                0.6,
+                -0.0467
+              ],
+              [
+                0.2868,
+                0.64,
+                -0.2113
+              ],
+              [
+                0.2045,
+                0.64,
+                -0.3539
+              ],
+              [
+                0.062,
+                0.64,
+                -0.4362
+              ],
+              [
+                -0.1026,
+                0.64,
+                -0.4362
+              ],
+              [
+                -0.2452,
+                0.64,
+                -0.3539
+              ],
+              [
+                -0.3275,
+                0.64,
+                -0.2113
+              ],
+              [
+                -0.3275,
+                0.64,
+                -0.0467
+              ],
+              [
+                -0.2452,
+                0.64,
+                0.0958
+              ],
+              [
+                -0.1026,
+                0.64,
+                0.1782
+              ],
+              [
+                0.062,
+                0.64,
+                0.1782
+              ],
+              [
+                0.2045,
+                0.64,
+                0.0958
+              ],
+              [
+                0.2868,
+                0.64,
+                -0.0467
+              ]
+            ]
+          },
+          {
+            "node": "bake_butcher_block_col_01",
+            "convex": true,
+            "bounds_center": [
+              -0.0203,
+              0.3,
+              -0.369
+            ],
+            "bounds_size": [
+              0.11,
+              0.6,
+              0.25
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                -0.0753,
+                0.6,
+                -0.244
+              ],
+              [
+                -0.0753,
+                0.6,
+                -0.354
+              ],
+              [
+                0.0347,
+                0.6,
+                -0.244
+              ],
+              [
+                0.0347,
+                0.6,
+                -0.354
+              ],
+              [
+                -0.0753,
+                0.0,
+                -0.384
+              ],
+              [
+                -0.0753,
+                0.0,
+                -0.494
+              ],
+              [
+                0.0347,
+                0.0,
+                -0.384
+              ],
+              [
+                0.0347,
+                0.0,
+                -0.494
+              ]
+            ]
+          },
+          {
+            "node": "bake_butcher_block_col_02",
+            "convex": true,
+            "bounds_center": [
+              -0.2281,
+              0.3,
+              -0.009
+            ],
+            "bounds_size": [
+              0.2313,
+              0.6,
+              0.18
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                -0.2225,
+                0.6,
+                0.011
+              ],
+              [
+                -0.2225,
+                0.6,
+                -0.099
+              ],
+              [
+                -0.1125,
+                0.6,
+                0.011
+              ],
+              [
+                -0.1125,
+                0.6,
+                -0.099
+              ],
+              [
+                -0.3438,
+                0.0,
+                0.081
+              ],
+              [
+                -0.3438,
+                0.0,
+                -0.029
+              ],
+              [
+                -0.2338,
+                0.0,
+                0.081
+              ],
+              [
+                -0.2338,
+                0.0,
+                -0.029
+              ]
+            ]
+          },
+          {
+            "node": "bake_butcher_block_col_03",
+            "convex": true,
+            "bounds_center": [
+              0.1876,
+              0.3,
+              -0.009
+            ],
+            "bounds_size": [
+              0.2313,
+              0.6,
+              0.18
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                0.0719,
+                0.6,
+                0.011
+              ],
+              [
+                0.0719,
+                0.6,
+                -0.099
+              ],
+              [
+                0.1819,
+                0.6,
+                0.011
+              ],
+              [
+                0.1819,
+                0.6,
+                -0.099
+              ],
+              [
+                0.1932,
+                0.0,
+                0.081
+              ],
+              [
+                0.1932,
+                0.0,
+                -0.029
+              ],
+              [
+                0.3032,
+                0.0,
+                0.081
+              ],
+              [
+                0.3032,
+                0.0,
+                -0.029
+              ]
+            ]
+          },
+          {
+            "node": "bake_butcher_block_col_04",
+            "convex": true,
+            "bounds_center": [
+              0.0755,
+              0.9956,
+              0.0087
+            ],
+            "bounds_size": [
+              0.5365,
+              0.1993,
+              0.2753
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                -0.0941,
+                0.9,
+                0.1463
+              ],
+              [
+                0.0534,
+                0.9,
+                0.1463
+              ],
+              [
+                0.1812,
+                0.9,
+                0.0725
+              ],
+              [
+                0.255,
+                0.9,
+                -0.0552
+              ],
+              [
+                -0.0203,
+                0.9,
+                -0.129
+              ],
+              [
+                0.0842,
+                1.025,
+                -0.0823
+              ],
+              [
+                0.0823,
+                1.025,
+                -0.0961
+              ],
+              [
+                0.0785,
+                1.0223,
+                -0.0986
+              ],
+              [
+                0.0674,
+                1.0153,
+                -0.0525
+              ],
+              [
+                0.3393,
+                1.0647,
+                -0.1231
+              ],
+              [
+                0.3438,
+                1.0647,
+                -0.0914
+              ],
+              [
+                0.3303,
+                1.0953,
+                -0.1218
+              ],
+              [
+                0.3348,
+                1.0953,
+                -0.0901
+              ],
+              [
+                -0.1768,
+                0.896,
+                0.018
+              ],
+              [
+                -0.1869,
+                0.896,
+                0.0379
+              ],
+              [
+                -0.1719,
+                0.896,
+                0.0597
+              ],
+              [
+                -0.1805,
+                0.903,
+                0.0129
+              ],
+              [
+                -0.1927,
+                0.903,
+                0.0372
+              ],
+              [
+                -0.1745,
+                0.903,
+                0.0638
+              ],
+              [
+                -0.1812,
+                0.908,
+                0.0344
+              ],
+              [
+                -0.1702,
+                0.908,
+                0.0503
+              ],
+              [
+                0.0834,
+                0.896,
+                0.0901
+              ],
+              [
+                0.1092,
+                0.896,
+                0.0917
+              ],
+              [
+                0.2077,
+                0.896,
+                -0.0439
+              ],
+              [
+                0.1969,
+                0.896,
+                -0.0693
+              ],
+              [
+                0.1714,
+                0.896,
+                -0.0752
+              ],
+              [
+                0.2007,
+                0.903,
+                -0.0737
+              ]
+            ]
+          },
+          {
+            "node": "bake_butcher_block_col_05",
+            "convex": true,
+            "bounds_center": [
+              -0.0203,
+              0.2832,
+              0.371
+            ],
+            "bounds_size": [
+              0.38,
+              0.5664,
+              0.246
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                -0.2103,
+                0.0,
+                0.4708
+              ],
+              [
+                0.1697,
+                0.0,
+                0.4708
+              ],
+              [
+                -0.2103,
+                0.5571,
+                0.248
+              ],
+              [
+                0.1697,
+                0.5571,
+                0.248
+              ],
+              [
+                -0.2103,
+                0.0093,
+                0.494
+              ],
+              [
+                0.1697,
+                0.0093,
+                0.494
+              ],
+              [
+                -0.2103,
+                0.5664,
+                0.2712
+              ],
+              [
+                0.1697,
+                0.5664,
+                0.2712
+              ]
+            ]
+          }
+        ]
+      },
+      "desc": "Thick end-grain 12-sided timber chopping block with an iron hoop, on three tapered legs set 120° apart. A broad steel cleaver with a walnut handle is lodged in the top, three wood flecks lie on the top, and a walnut cutting board leans against the front of the block."
+    },
+    {
+      "name": "bake_pantry_cupboard",
+      "files": [
+        "glb/bake_pantry_cupboard.glb",
+        "fbx/bake_pantry_cupboard.fbx"
+      ],
+      "tris": 2084,
+      "tri_cap": 2500,
+      "category": "Props",
+      "size_m_width_height_depth": [
+        1.24,
+        2.14,
+        0.492
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "GLB +Z, raw FBX -Z (Y-up)",
+      "occlusion_fade": true,
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "boxes over the lower body (the recessed doors are covered), the counter, the two side panels, the cornice and the back panel; the shelf compartments are open, with one box over each shelf board and the pieces on it; hulls over the pies and pitchers on the counter.",
+        "shells": [
+          {
+            "node": "bake_pantry_cupboard_col_00",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.49,
+              -0.009
+            ],
+            "bounds_size": [
+              1.23,
+              0.98,
+              0.45
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              0.49,
+              -0.009
+            ],
+            "size": [
+              1.23,
+              0.98,
+              0.45
+            ]
+          },
+          {
+            "node": "bake_pantry_cupboard_col_01",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              1.015,
+              0.0
+            ],
+            "bounds_size": [
+              1.24,
+              0.07,
+              0.492
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              1.015,
+              0.0
+            ],
+            "size": [
+              1.24,
+              0.07,
+              0.492
+            ]
+          },
+          {
+            "node": "bake_pantry_cupboard_col_02",
+            "convex": true,
+            "bounds_center": [
+              -0.585,
+              1.575,
+              -0.009
+            ],
+            "bounds_size": [
+              0.06,
+              1.05,
+              0.45
+            ],
+            "type": "box",
+            "center": [
+              -0.585,
+              1.575,
+              -0.009
+            ],
+            "size": [
+              0.06,
+              1.05,
+              0.45
+            ]
+          },
+          {
+            "node": "bake_pantry_cupboard_col_03",
+            "convex": true,
+            "bounds_center": [
+              0.585,
+              1.575,
+              -0.009
+            ],
+            "bounds_size": [
+              0.06,
+              1.05,
+              0.45
+            ],
+            "type": "box",
+            "center": [
+              0.585,
+              1.575,
+              -0.009
+            ],
+            "size": [
+              0.06,
+              1.05,
+              0.45
+            ]
+          },
+          {
+            "node": "bake_pantry_cupboard_col_04",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              2.1,
+              -0.0025
+            ],
+            "bounds_size": [
+              1.24,
+              0.08,
+              0.487
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              2.1,
+              -0.0025
+            ],
+            "size": [
+              1.24,
+              0.08,
+              0.487
+            ]
+          },
+          {
+            "node": "bake_pantry_cupboard_col_05",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              1.555,
+              -0.214
+            ],
+            "bounds_size": [
+              1.11,
+              1.01,
+              0.04
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              1.555,
+              -0.214
+            ],
+            "size": [
+              1.11,
+              1.01,
+              0.04
+            ]
+          },
+          {
+            "node": "bake_pantry_cupboard_col_06",
+            "convex": true,
+            "bounds_center": [
+              -0.2772,
+              1.161,
+              0.011
+            ],
+            "bounds_size": [
+              0.3441,
+              0.206,
+              0.2378
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                -0.1052,
+                1.058,
+                0.011
+              ],
+              [
+                -0.1376,
+                1.058,
+                -0.0889
+              ],
+              [
+                -0.4127,
+                1.058,
+                -0.0889
+              ],
+              [
+                -0.4452,
+                1.058,
+                0.011
+              ],
+              [
+                -0.4127,
+                1.058,
+                0.1109
+              ],
+              [
+                -0.1376,
+                1.058,
+                0.1109
+              ],
+              [
+                -0.2414,
+                1.061,
+                -0.1079
+              ],
+              [
+                -0.3186,
+                1.061,
+                -0.1079
+              ],
+              [
+                -0.3186,
+                1.061,
+                0.1299
+              ],
+              [
+                -0.2414,
+                1.061,
+                0.1299
+              ],
+              [
+                -0.1057,
+                1.133,
+                0.011
+              ],
+              [
+                -0.1381,
+                1.133,
+                -0.0889
+              ],
+              [
+                -0.1381,
+                1.133,
+                0.1109
+              ],
+              [
+                -0.4493,
+                1.196,
+                0.011
+              ],
+              [
+                -0.1193,
+                1.208,
+                0.011
+              ],
+              [
+                -0.1517,
+                1.208,
+                -0.0889
+              ],
+              [
+                -0.4268,
+                1.208,
+                -0.0889
+              ],
+              [
+                -0.4268,
+                1.208,
+                0.1109
+              ],
+              [
+                -0.1517,
+                1.208,
+                0.1109
+              ],
+              [
+                -0.2414,
+                1.211,
+                -0.1079
+              ],
+              [
+                -0.3186,
+                1.211,
+                -0.1079
+              ],
+              [
+                -0.3186,
+                1.211,
+                0.1299
+              ],
+              [
+                -0.2414,
+                1.211,
+                0.1299
+              ],
+              [
+                -0.14,
+                1.236,
+                0.011
+              ],
+              [
+                -0.1667,
+                1.236,
+                -0.0713
+              ],
+              [
+                -0.42,
+                1.236,
+                0.011
+              ],
+              [
+                -0.1667,
+                1.236,
+                0.0933
+              ],
+              [
+                -0.16,
+                1.258,
+                0.011
+              ],
+              [
+                -0.1829,
+                1.258,
+                -0.0595
+              ],
+              [
+                -0.2429,
+                1.258,
+                -0.1031
+              ],
+              [
+                -0.3171,
+                1.258,
+                -0.1031
+              ],
+              [
+                -0.3771,
+                1.258,
+                -0.0595
+              ],
+              [
+                -0.4,
+                1.258,
+                0.011
+              ],
+              [
+                -0.3771,
+                1.258,
+                0.0815
+              ],
+              [
+                -0.3171,
+                1.258,
+                0.1251
+              ],
+              [
+                -0.2429,
+                1.258,
+                0.1251
+              ],
+              [
+                -0.1829,
+                1.258,
+                0.0815
+              ],
+              [
+                -0.28,
+                1.264,
+                0.011
+              ]
+            ]
+          },
+          {
+            "node": "bake_pantry_cupboard_col_07",
+            "convex": true,
+            "bounds_center": [
+              0.2675,
+              1.206,
+              -0.0062
+            ],
+            "bounds_size": [
+              0.3236,
+              0.22,
+              0.2245
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                0.395,
+                1.1135,
+                0.011
+              ],
+              [
+                0.3672,
+                1.1135,
+                -0.0562
+              ],
+              [
+                0.3,
+                1.1135,
+                -0.084
+              ],
+              [
+                0.2328,
+                1.1135,
+                0.0782
+              ],
+              [
+                0.3,
+                1.1135,
+                0.106
+              ],
+              [
+                0.3672,
+                1.1135,
+                0.0782
+              ],
+              [
+                0.3618,
+                1.208,
+                -0.0508
+              ],
+              [
+                0.3,
+                1.208,
+                -0.0764
+              ],
+              [
+                0.2382,
+                1.208,
+                0.0728
+              ],
+              [
+                0.3,
+                1.208,
+                0.0984
+              ],
+              [
+                0.3618,
+                1.208,
+                0.0728
+              ],
+              [
+                0.3741,
+                1.316,
+                0.011
+              ],
+              [
+                0.3524,
+                1.316,
+                -0.0414
+              ],
+              [
+                0.3,
+                1.316,
+                -0.0631
+              ],
+              [
+                0.2476,
+                1.316,
+                -0.0414
+              ],
+              [
+                0.2259,
+                1.316,
+                0.011
+              ],
+              [
+                0.2476,
+                1.316,
+                0.0634
+              ],
+              [
+                0.3,
+                1.316,
+                0.0851
+              ],
+              [
+                0.3524,
+                1.316,
+                0.0634
+              ],
+              [
+                0.4274,
+                1.2202,
+                0.011
+              ],
+              [
+                0.4188,
+                1.2174,
+                0.022
+              ],
+              [
+                0.4188,
+                1.2174,
+                0.0
+              ],
+              [
+                0.4293,
+                1.2144,
+                0.011
+              ],
+              [
+                0.4056,
+                1.1294,
+                0.011
+              ],
+              [
+                0.15,
+                1.096,
+                -0.069
+              ],
+              [
+                0.1295,
+                1.096,
+                -0.1185
+              ],
+              [
+                0.1295,
+                1.096,
+                -0.0195
+              ],
+              [
+                0.1255,
+                1.166,
+                -0.1145
+              ],
+              [
+                0.1255,
+                1.166,
+                -0.0235
+              ],
+              [
+                0.1127,
+                1.222,
+                -0.1017
+              ],
+              [
+                0.1127,
+                1.222,
+                -0.0363
+              ],
+              [
+                0.1186,
+                1.246,
+                -0.1076
+              ],
+              [
+                0.1186,
+                1.246,
+                -0.0304
+              ],
+              [
+                0.1097,
+                1.246,
+                -0.0987
+              ],
+              [
+                0.1097,
+                1.246,
+                -0.0393
+              ],
+              [
+                0.1057,
+                1.222,
+                -0.0947
+              ],
+              [
+                0.1057,
+                1.222,
+                -0.0433
+              ]
+            ]
+          },
+          {
+            "node": "bake_pantry_cupboard_col_08",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              1.505,
+              -0.0015
+            ],
+            "bounds_size": [
+              1.12,
+              0.15,
+              0.385
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              1.505,
+              -0.0015
+            ],
+            "size": [
+              1.12,
+              0.15,
+              0.385
+            ]
+          },
+          {
+            "node": "bake_pantry_cupboard_col_09",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              1.94,
+              -0.0015
+            ],
+            "bounds_size": [
+              1.12,
+              0.32,
+              0.385
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              1.94,
+              -0.0015
+            ],
+            "size": [
+              1.12,
+              0.32,
+              0.385
+            ]
+          }
+        ]
+      },
+      "desc": "Tall rustic larder cupboard: a lower body with two recessed, framed doors and ceramic knobs, a counter, a cornice and two open upper shelves. The counter carries three stacked pies and two pitchers, the middle shelf seven spice jars, and the top shelf three pitchers and two stacked plates."
+    }
+  ],
+  "pack_files": [
+    "CONTACT_SHEET.png",
+    "CREDITS.md",
+    "HONEST_LOOK.md",
+    "LICENSE",
+    "MANIFEST.json",
+    "README.md",
+    "VALIDATION.json",
+    "glb/bake_bread_rack.glb",
+    "glb/bake_butcher_block.glb",
+    "glb/bake_flour_cluster.glb",
+    "glb/bake_hearth_wall_4m.glb",
+    "glb/bake_kneading_trough.glb",
+    "glb/bake_pantry_cupboard.glb",
+    "glb/bake_pot_rack.glb",
+    "glb/bake_tile_floor_4m.glb",
+    "glb/bake_worktable.glb",
+    "fbx/bake_bread_rack.fbx",
+    "fbx/bake_butcher_block.fbx",
+    "fbx/bake_flour_cluster.fbx",
+    "fbx/bake_hearth_wall_4m.fbx",
+    "fbx/bake_kneading_trough.fbx",
+    "fbx/bake_pantry_cupboard.fbx",
+    "fbx/bake_pot_rack.fbx",
+    "fbx/bake_tile_floor_4m.fbx",
+    "fbx/bake_worktable.fbx",
+    "tex/mat_brick_red_BaseColor.png",
+    "tex/mat_burlap_tan_BaseColor.png",
+    "tex/mat_copper_warm_BaseColor.png",
+    "tex/mat_crust_golden_BaseColor.png",
+    "tex/mat_ember_glow_BaseColor.png",
+    "tex/mat_flagstone_grey_BaseColor.png",
+    "tex/mat_iron_dark_BaseColor.png",
+    "tex/mat_oak_warm_BaseColor.png",
+    "tex/mat_plaster_cream_BaseColor.png",
+    "tex/mat_terracotta_warm_BaseColor.png",
+    "SHA256SUMS"
+  ]
+}

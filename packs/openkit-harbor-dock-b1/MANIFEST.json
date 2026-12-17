@@ -1,0 +1,612 @@
+{
+  "pack": "openkit-harbor-dock-b1",
+  "license": "CC0-1.0",
+  "units": "metres (1 unit = 1 m)",
+  "up": "Y (GLB and FBX)",
+  "grid": "4 m snap; deck 4.00 × 4.00 m, seawall 4.00 m wide, stair 2.00 × 4.00 m; deck top, stair landing and seawall top at 2.00 m",
+  "facing": "GLB front +Z; raw FBX front −Z (FBX mesh = GLB mesh turned 180° about Y)",
+  "materials_mode": "slot colours only (no embedded or linked images), FBX path_mode STRIP; optional tiling albedos in tex/",
+  "engine_status": "3D ENGINE HOLD (pre-engine test; local geometry, GLB, FBX, UV, pivot and privacy checks passed)",
+  "renames": [],
+  "collision_check": "Names checked against the live Open Kit 3D and 2D pack lists and earlier Open Kit families. The nearest existing items are an earlier dock-harbor 3D pack (gangplank, lobster pot, mooring bollard, dock rope coil) and a 2D harbor sprite pack (mooring bollard sprite). Every file here uses the harbor_ prefix, so no file name collides; the bollard here is a different model.",
+  "judgment_calls": [
+    "Pack and file names follow the requested harbor_ underscore names rather than the earlier kit's prop-/wall-/tile- hyphen style.",
+    "The skiff oars are shipped along the sides and rest across the thwart ends.",
+    "The davit jib is one-sided; the winch, block, hook and slung crate carry the cargo-gear read.",
+    "The bollard, davit and lantern post use an axis-base pivot (post or mast axis at the origin) instead of the bounds centre.",
+    "Deck planks sit 1.5 to 5.5 mm under the 2.00 m collider top."
+  ],
+  "assets": [
+    {
+      "name": "harbor_dock_deck_4m",
+      "files": [
+        "glb/harbor_dock_deck_4m.glb",
+        "fbx/harbor_dock_deck_4m.fbx"
+      ],
+      "tris": 2792,
+      "tris_glb": 2792,
+      "material_slots": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "size_m_w_h_d": [
+        4.0,
+        1.999,
+        4.0
+      ],
+      "pivot": "bottom centre of the bounds (x and z centred, base at y = 0)",
+      "budget_tris": 3500,
+      "category": "Dock pieces",
+      "facing": "no one-sided front (all four sides are framed alike)",
+      "desc": "Modular 4 × 4 m timber pier tile: sixteen planks with iron spike heads on four joists, two headers, and four iron-banded round pilings with one diagonal brace on each side. Walking top at 2.00 m.",
+      "colliders": {
+        "axes": "GLB axes: x right, y up, z front; metres",
+        "note": "one solid box for the whole 4 x 4 m deck from the header bottoms to the walking top (2.0 m), and four boxes for the pilings. Plank gaps are filled by the deck box.",
+        "shells": [
+          {
+            "type": "box",
+            "center_m": [
+              0.0,
+              1.78,
+              0.0
+            ],
+            "size_m": [
+              4.0,
+              0.44,
+              4.0
+            ]
+          },
+          {
+            "type": "box",
+            "center_m": [
+              -1.75,
+              0.78,
+              1.75
+            ],
+            "size_m": [
+              0.31,
+              1.56,
+              0.31
+            ]
+          },
+          {
+            "type": "box",
+            "center_m": [
+              -1.75,
+              0.78,
+              -1.75
+            ],
+            "size_m": [
+              0.31,
+              1.56,
+              0.31
+            ]
+          },
+          {
+            "type": "box",
+            "center_m": [
+              1.75,
+              0.78,
+              1.75
+            ],
+            "size_m": [
+              0.31,
+              1.56,
+              0.31
+            ]
+          },
+          {
+            "type": "box",
+            "center_m": [
+              1.75,
+              0.78,
+              -1.75
+            ],
+            "size_m": [
+              0.31,
+              1.56,
+              0.31
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "harbor_dock_stairs",
+      "files": [
+        "glb/harbor_dock_stairs.glb",
+        "fbx/harbor_dock_stairs.fbx"
+      ],
+      "tris": 1396,
+      "tris_glb": 1396,
+      "material_slots": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "size_m_w_h_d": [
+        2.0,
+        3.03,
+        4.0
+      ],
+      "pivot": "bottom centre of the bounds (x and z centred, base at y = 0)",
+      "budget_tris": 3500,
+      "category": "Dock pieces",
+      "facing": "bottom step toward the front, top landing at the back",
+      "desc": "Ten-step timber dock stair, 2 m wide and 4 m long: sawtooth side stringers, two boards per tread, a top landing at 2.00 m, corner posts and a sloped handrail on each side, iron caps and bolt plates. Rise 0.20 m, going 0.40 m.",
+      "colliders": {
+        "axes": "GLB axes: x right, y up, z front; metres",
+        "note": "one convex ramp under the ten steps (first tread at 0.2 m, top landing at 2.0 m), and one convex shell for each side (stringer, posts and handrail).",
+        "shells": [
+          {
+            "type": "convex_mesh",
+            "bounds_center_m": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "bounds_size_m": [
+              1.6,
+              2.0,
+              4.0
+            ]
+          },
+          {
+            "type": "convex_mesh",
+            "bounds_center_m": [
+              0.9,
+              1.515,
+              0.0
+            ],
+            "bounds_size_m": [
+              0.2,
+              3.03,
+              4.0
+            ]
+          },
+          {
+            "type": "convex_mesh",
+            "bounds_center_m": [
+              -0.9,
+              1.515,
+              0.0
+            ],
+            "bounds_size_m": [
+              0.2,
+              3.03,
+              4.0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "harbor_seawall_4m",
+      "files": [
+        "glb/harbor_seawall_4m.glb",
+        "fbx/harbor_seawall_4m.fbx"
+      ],
+      "tris": 1736,
+      "tris_glb": 1736,
+      "material_slots": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "size_m_w_h_d": [
+        4.0,
+        2.0,
+        0.8
+      ],
+      "pivot": "bottom centre of the bounds (x and z centred, base at y = 0)",
+      "budget_tris": 3500,
+      "category": "Dock pieces",
+      "facing": "dressed face and mooring ring toward the front; flat face at the back",
+      "desc": "Modular 4 m dressed-stone seawall segment, 2.00 m high and 0.80 m thick: five battered courses in running bond (the lower two in darker wet stone), four coping stones, and an iron mooring ring on a staple plate.",
+      "colliders": {
+        "axes": "GLB axes: x right, y up, z front; metres",
+        "note": "one solid box for the whole segment, 4.0 x 2.0 x 0.8 m.",
+        "shells": [
+          {
+            "type": "box",
+            "center_m": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "size_m": [
+              4.0,
+              2.0,
+              0.8
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "harbor_mooring_bollard",
+      "files": [
+        "glb/harbor_mooring_bollard.glb",
+        "fbx/harbor_mooring_bollard.fbx"
+      ],
+      "tris": 1876,
+      "tris_glb": 1876,
+      "material_slots": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "size_m_w_h_d": [
+        0.956,
+        1.06,
+        0.956
+      ],
+      "pivot": "post / mast axis at x = z = 0, base at y = 0",
+      "budget_tris": 2500,
+      "category": "Props",
+      "facing": "round; the rope tail runs toward the front",
+      "desc": "Thick timber piling bollard with a domed iron cap, an iron band, a hemp rope loop round the neck, and a two-layer rope coil on the ground with the tail running up to the loop.",
+      "colliders": {
+        "axes": "GLB axes: x right, y up, z front; metres",
+        "note": "one 12-sided cylinder for the piling and cap, and one low box for the rope coil.",
+        "shells": [
+          {
+            "type": "convex_mesh",
+            "bounds_center_m": [
+              0.0,
+              0.53,
+              0.0
+            ],
+            "bounds_size_m": [
+              0.47,
+              1.06,
+              0.47
+            ]
+          },
+          {
+            "type": "box",
+            "center_m": [
+              0.0,
+              0.06,
+              0.0
+            ],
+            "size_m": [
+              0.96,
+              0.12,
+              0.96
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "harbor_cargo_davit",
+      "files": [
+        "glb/harbor_cargo_davit.glb",
+        "fbx/harbor_cargo_davit.fbx"
+      ],
+      "tris": 1480,
+      "tris_glb": 1480,
+      "material_slots": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "size_m_w_h_d": [
+        1.146,
+        3.506,
+        2.828
+      ],
+      "pivot": "post / mast axis at x = z = 0, base at y = 0",
+      "budget_tris": 2500,
+      "category": "Props",
+      "facing": "jib, block and hook reach toward the front",
+      "desc": "Timber swing davit: octagonal pad, square mast with three raking struts, a one-sided jib with a knee brace and iron bands, a hand winch with rope turns and crank, a pulley block, a rope fall to an iron ring and hook, and a small slatted crate slung from the hook.",
+      "colliders": {
+        "axes": "GLB axes: x right, y up, z front; metres",
+        "note": "one 8-sided slab for the pad, one box for the mast and one box for the jib. The struts, brace, block, rope and hook have no collider.",
+        "shells": [
+          {
+            "type": "convex_mesh",
+            "bounds_center_m": [
+              0.0,
+              0.08,
+              0.0
+            ],
+            "bounds_size_m": [
+              1.1456,
+              0.16,
+              1.1456
+            ]
+          },
+          {
+            "type": "box",
+            "center_m": [
+              0.0,
+              1.72,
+              0.0
+            ],
+            "size_m": [
+              0.26,
+              3.12,
+              0.26
+            ]
+          },
+          {
+            "type": "box",
+            "center_m": [
+              0.0,
+              3.39,
+              1.045
+            ],
+            "size_m": [
+              0.2,
+              0.22,
+              2.41
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "harbor_rowboat_skiff",
+      "files": [
+        "glb/harbor_rowboat_skiff.glb",
+        "fbx/harbor_rowboat_skiff.fbx"
+      ],
+      "tris": 2380,
+      "tris_glb": 2380,
+      "material_slots": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "size_m_w_h_d": [
+        1.353,
+        0.88,
+        3.752
+      ],
+      "pivot": "bottom centre of the bounds (x and z centred, base at y = 0)",
+      "budget_tris": 2500,
+      "category": "Props",
+      "facing": "bow toward the front, transom at the back",
+      "desc": "Clinker-planked timber skiff, 3.75 m long: five lapped strakes a side, keel and stem, a square transom, gunwale rails, three thwarts, iron oarlocks and bow eye, and a pair of oars shipped along the sides.",
+      "colliders": {
+        "axes": "GLB axes: x right, y up, z front; metres",
+        "note": "one convex shell around the whole hull. The open boat interior is filled by this shell.",
+        "shells": [
+          {
+            "type": "convex_mesh",
+            "bounds_center_m": [
+              0.0,
+              0.44,
+              0.0
+            ],
+            "bounds_size_m": [
+              1.353,
+              0.88,
+              3.7518
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "harbor_cargo_crates",
+      "files": [
+        "glb/harbor_cargo_crates.glb",
+        "fbx/harbor_cargo_crates.fbx"
+      ],
+      "tris": 1048,
+      "tris_glb": 1048,
+      "material_slots": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "size_m_w_h_d": [
+        1.16,
+        1.438,
+        0.91
+      ],
+      "pivot": "bottom centre of the bounds (x and z centred, base at y = 0)",
+      "budget_tris": 2500,
+      "category": "Props",
+      "facing": "no one-sided front",
+      "desc": "Two staggered slatted shipping crates (1.00 m and 0.74 m), the smaller resting on the larger: horizontal slats, corner battens, rim battens, lid boards and iron corner caps.",
+      "colliders": {
+        "axes": "GLB axes: x right, y up, z front; metres",
+        "note": "one box per crate.",
+        "shells": [
+          {
+            "type": "box",
+            "center_m": [
+              -0.075,
+              0.427,
+              0.0
+            ],
+            "size_m": [
+              1.01,
+              0.854,
+              0.91
+            ]
+          },
+          {
+            "type": "box",
+            "center_m": [
+              0.205,
+              1.146,
+              -0.06
+            ],
+            "size_m": [
+              0.75,
+              0.584,
+              0.67
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "harbor_barrel_rack",
+      "files": [
+        "glb/harbor_barrel_rack.glb",
+        "fbx/harbor_barrel_rack.fbx"
+      ],
+      "tris": 1888,
+      "tris_glb": 1888,
+      "material_slots": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "size_m_w_h_d": [
+        1.407,
+        0.805,
+        0.96
+      ],
+      "pivot": "bottom centre of the bounds (x and z centred, base at y = 0)",
+      "budget_tris": 2500,
+      "category": "Props",
+      "facing": "barrel axes run front to back",
+      "desc": "Two iron-hooped oak barrels lying side by side in two cradled chocks on a pair of ground sills.",
+      "colliders": {
+        "axes": "GLB axes: x right, y up, z front; metres",
+        "note": "one box for the rack and one lying 12-sided cylinder for each barrel.",
+        "shells": [
+          {
+            "type": "box",
+            "center_m": [
+              0.0,
+              0.18,
+              0.0
+            ],
+            "size_m": [
+              1.38,
+              0.36,
+              0.96
+            ]
+          },
+          {
+            "type": "convex_mesh",
+            "bounds_center_m": [
+              -0.37,
+              0.48,
+              0.0
+            ],
+            "bounds_size_m": [
+              0.66,
+              0.66,
+              0.9
+            ]
+          },
+          {
+            "type": "convex_mesh",
+            "bounds_center_m": [
+              0.37,
+              0.48,
+              0.0
+            ],
+            "bounds_size_m": [
+              0.66,
+              0.66,
+              0.9
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "harbor_lantern_post",
+      "files": [
+        "glb/harbor_lantern_post.glb",
+        "fbx/harbor_lantern_post.fbx"
+      ],
+      "tris": 692,
+      "tris_glb": 692,
+      "material_slots": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "size_m_w_h_d": [
+        0.34,
+        3.0,
+        0.96
+      ],
+      "pivot": "post / mast axis at x = z = 0, base at y = 0",
+      "budget_tris": 2500,
+      "category": "Props",
+      "facing": "arm and lantern toward the front",
+      "desc": "Dockside timber post on a foot block with an iron foot strap and cap, a straight iron arm with a curved brace, and a hanging hexagonal iron-caged lantern with amber glass.",
+      "colliders": {
+        "axes": "GLB axes: x right, y up, z front; metres",
+        "note": "one box for the post and one box around the lantern and arm tip.",
+        "shells": [
+          {
+            "type": "box",
+            "center_m": [
+              0.0,
+              1.5,
+              0.0
+            ],
+            "size_m": [
+              0.34,
+              3.0,
+              0.34
+            ]
+          },
+          {
+            "type": "box",
+            "center_m": [
+              0.0,
+              2.385,
+              0.62
+            ],
+            "size_m": [
+              0.34,
+              0.73,
+              0.34
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pack_files": [
+    "CONTACT_SHEET.png",
+    "CREDITS.md",
+    "HONEST_LOOK.md",
+    "LICENSE",
+    "MANIFEST.json",
+    "README.md",
+    "SHA256SUMS",
+    "fbx/harbor_barrel_rack.fbx",
+    "fbx/harbor_cargo_crates.fbx",
+    "fbx/harbor_cargo_davit.fbx",
+    "fbx/harbor_dock_deck_4m.fbx",
+    "fbx/harbor_dock_stairs.fbx",
+    "fbx/harbor_lantern_post.fbx",
+    "fbx/harbor_mooring_bollard.fbx",
+    "fbx/harbor_rowboat_skiff.fbx",
+    "fbx/harbor_seawall_4m.fbx",
+    "glb/harbor_barrel_rack.glb",
+    "glb/harbor_cargo_crates.glb",
+    "glb/harbor_cargo_davit.glb",
+    "glb/harbor_dock_deck_4m.glb",
+    "glb/harbor_dock_stairs.glb",
+    "glb/harbor_lantern_post.glb",
+    "glb/harbor_mooring_bollard.glb",
+    "glb/harbor_rowboat_skiff.glb",
+    "glb/harbor_seawall_4m.glb",
+    "tex/mat_dock_timber_BaseColor.png",
+    "tex/mat_iron_BaseColor.png",
+    "tex/mat_lantern_glass_BaseColor.png",
+    "tex/mat_oak_BaseColor.png",
+    "tex/mat_rope_BaseColor.png",
+    "tex/mat_stone_BaseColor.png",
+    "tex/mat_wet_stone_BaseColor.png",
+    "tex/mat_wet_timber_BaseColor.png"
+  ]
+}

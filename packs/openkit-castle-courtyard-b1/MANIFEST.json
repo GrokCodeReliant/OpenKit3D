@@ -1,0 +1,3534 @@
+{
+  "pack": "openkit-castle-courtyard-b1",
+  "license": "CC0-1.0",
+  "units": "metres (1 BU = 1 m)",
+  "up": "Z (Blender) / Y (GLB, FBX)",
+  "grid_m": 4.0,
+  "materials_mode": "flat colour slots (GLB and FBX hold colours only), FBX path_mode STRIP",
+  "engine_status": "3D ENGINE HOLD",
+  "renames": [],
+  "collision_check": "Names checked against the live OpenKit3D pack-folder list, the earlier Open Kit 3D plan folders and every staged Open Kit pack manifest. The pack name openkit-castle-courtyard-b1 and the nine castle_ asset names are unique in all three lists. The nearest items by subject are 2D castle tiles and a 2D castle armory sprite pack: 2D images with different names and formats.",
+  "judgment_calls": [
+    "Asset names use castle_ snake_case stems, like the other 2026-12-02 3D sets.",
+    "The battlement, gatehouse, rampart deck tile and corner turret are 4 m modules on a 4 m grid. The rampart deck tile uses a floor_top pivot (walking surface at height 0, tile extends 0.20 m below). All other pieces are bottom-centre.",
+    "Facing in the raw exported frames: GLB front +Z, raw FBX front -Z (Y-up); the FBX copy is the GLB copy turned 180 deg about the vertical. The rampart deck tile, the boulder rack and the brazier have no one-sided front. No engine import frame has been measured yet.",
+    "Masonry joints: all joints on the battlement and gatehouse meet as T joints inside each module and along side-by-side module seams, with end stones spanning two courses in offset pairs. On the rampart deck tile, joints meet as T joints inside the tile and along its edges, while at the shared corner of a 2 x 2 field the four chamfered corner blocks frame a small diamond pocket. The turret ring courses are staggered in plan with adjacent courses' joints at least 0.20 m apart.",
+    "The portcullis is a header bar with seven vertical bars ending in points, raised under the arch (tips at 2.05 m); the bars hang free below the header and end in points. The shield rack's halberds are parallel, upright and one-sided; the heater shields are plain plates.",
+    "The Accent slot is crimson cloth on the battlement, turret, shield rack and banner stand, warm bronze on the gatehouse and the mantlet, dark iron on the boulder rack and ember on the brazier; the rampart deck tile uses only Primary and Secondary. Slot colours are named per asset in the README.",
+    "Colliders: the rampart deck tile is a solid walkable box; the wall pieces use boxes or hulls per structural part and per merlon so the embrasures stay open; the gate passage is left open (1.60 m wide, 2.20 m to the springing line); the brazier bowl is filled; thin boxes cover the banner and torch bracket on the battlement so the collider union matches the visual size.",
+    "Occlusion fade: the battlement, gatehouse and corner turret are tagged as single-renderer modules for a camera fade; fade shader testing is pending.",
+    "Vertex positions are quantised to a 0.1 mm grid at export so raw FBX and GLB read-backs agree exactly after rounding. The build orients every closed part outward by its signed volume before export.",
+    "Slot albedos in tex/ are optional, procedural noise, and not referenced by the model materials."
+  ],
+  "assets": [
+    {
+      "name": "castle_battlement_4m",
+      "files": [
+        "glb/castle_battlement_4m.glb",
+        "fbx/castle_battlement_4m.fbx"
+      ],
+      "tris": 1060,
+      "tri_cap": 3500,
+      "category": "Architecture",
+      "size_m_width_height_depth": [
+        4.0,
+        3.6,
+        1.02
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "GLB +Z, raw FBX -Z (Y-up)",
+      "occlusion_fade": true,
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "one solid box for the wall body (the arrow slit is covered), one box per merlon, one thin box over the hanging banner and one over the iron torch bracket. The gaps between the merlons are open.",
+        "shells": [
+          {
+            "node": "castle_battlement_4m_col_00",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              1.45,
+              0.0
+            ],
+            "bounds_size": [
+              4.0,
+              2.9,
+              0.8
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              1.45,
+              0.0
+            ],
+            "size": [
+              4.0,
+              2.9,
+              0.8
+            ]
+          },
+          {
+            "node": "castle_battlement_4m_col_01",
+            "convex": true,
+            "bounds_center": [
+              -1.0,
+              3.25,
+              0.24
+            ],
+            "bounds_size": [
+              1.2,
+              0.7,
+              0.32
+            ],
+            "type": "box",
+            "center": [
+              -1.0,
+              3.25,
+              0.24
+            ],
+            "size": [
+              1.2,
+              0.7,
+              0.32
+            ]
+          },
+          {
+            "node": "castle_battlement_4m_col_02",
+            "convex": true,
+            "bounds_center": [
+              1.0,
+              3.25,
+              0.24
+            ],
+            "bounds_size": [
+              1.2,
+              0.7,
+              0.32
+            ],
+            "type": "box",
+            "center": [
+              1.0,
+              3.25,
+              0.24
+            ],
+            "size": [
+              1.2,
+              0.7,
+              0.32
+            ]
+          },
+          {
+            "node": "castle_battlement_4m_col_03",
+            "convex": true,
+            "bounds_center": [
+              -1.0,
+              2.01,
+              0.455
+            ],
+            "bounds_size": [
+              0.84,
+              1.16,
+              0.11
+            ],
+            "type": "box",
+            "center": [
+              -1.0,
+              2.01,
+              0.455
+            ],
+            "size": [
+              0.84,
+              1.16,
+              0.11
+            ]
+          },
+          {
+            "node": "castle_battlement_4m_col_04",
+            "convex": true,
+            "bounds_center": [
+              1.0,
+              1.72,
+              -0.455
+            ],
+            "bounds_size": [
+              0.2,
+              0.34,
+              0.11
+            ],
+            "type": "box",
+            "center": [
+              1.0,
+              1.72,
+              -0.455
+            ],
+            "size": [
+              0.2,
+              0.34,
+              0.11
+            ]
+          }
+        ]
+      },
+      "desc": "Crenelated fortress wall: six courses of cut grey ashlar in running bond, paired quoin stones at both ends, a dark core behind the 16 mm joints and a through arrow slit at mid-height. The wall-walk top carries two coped merlons on the front half with a wide embrasure between them (half-width embrasures at each end complete the pattern in the next module). A crimson banner hangs from an iron rod on the front face and an iron torch bracket sits on the back face."
+    },
+    {
+      "name": "castle_gatehouse_4m",
+      "files": [
+        "glb/castle_gatehouse_4m.glb",
+        "fbx/castle_gatehouse_4m.fbx"
+      ],
+      "tris": 1664,
+      "tri_cap": 3500,
+      "category": "Architecture",
+      "size_m_width_height_depth": [
+        4.0,
+        3.8,
+        1.212
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "GLB +Z, raw FBX -Z (Y-up)",
+      "occlusion_fade": true,
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "one box per pier, a stepped set of boxes around the arch haunches and one over the crown. The passage is left open: 1.60 m wide between the jambs and 2.20 m high to the springing line, with the portcullis bar tips hanging above 2.05 m. One box per merlon.",
+        "shells": [
+          {
+            "node": "castle_gatehouse_4m_col_00",
+            "convex": true,
+            "bounds_center": [
+              -1.55,
+              1.6,
+              -0.006
+            ],
+            "bounds_size": [
+              0.9,
+              3.2,
+              1.2
+            ],
+            "type": "box",
+            "center": [
+              -1.55,
+              1.6,
+              -0.006
+            ],
+            "size": [
+              0.9,
+              3.2,
+              1.2
+            ]
+          },
+          {
+            "node": "castle_gatehouse_4m_col_01",
+            "convex": true,
+            "bounds_center": [
+              1.55,
+              1.6,
+              -0.006
+            ],
+            "bounds_size": [
+              0.9,
+              3.2,
+              1.2
+            ],
+            "type": "box",
+            "center": [
+              1.55,
+              1.6,
+              -0.006
+            ],
+            "size": [
+              0.9,
+              3.2,
+              1.2
+            ]
+          },
+          {
+            "node": "castle_gatehouse_4m_col_02",
+            "convex": true,
+            "bounds_center": [
+              -0.95,
+              1.1,
+              -0.006
+            ],
+            "bounds_size": [
+              0.3,
+              2.2,
+              1.2
+            ],
+            "type": "box",
+            "center": [
+              -0.95,
+              1.1,
+              -0.006
+            ],
+            "size": [
+              0.3,
+              2.2,
+              1.2
+            ]
+          },
+          {
+            "node": "castle_gatehouse_4m_col_03",
+            "convex": true,
+            "bounds_center": [
+              0.95,
+              1.1,
+              -0.006
+            ],
+            "bounds_size": [
+              0.3,
+              2.2,
+              1.2
+            ],
+            "type": "box",
+            "center": [
+              0.95,
+              1.1,
+              -0.006
+            ],
+            "size": [
+              0.3,
+              2.2,
+              1.2
+            ]
+          },
+          {
+            "node": "castle_gatehouse_4m_col_04",
+            "convex": true,
+            "bounds_center": [
+              -0.95,
+              2.3,
+              -0.006
+            ],
+            "bounds_size": [
+              0.3,
+              0.2,
+              1.2
+            ],
+            "type": "box",
+            "center": [
+              -0.95,
+              2.3,
+              -0.006
+            ],
+            "size": [
+              0.3,
+              0.2,
+              1.2
+            ]
+          },
+          {
+            "node": "castle_gatehouse_4m_col_05",
+            "convex": true,
+            "bounds_center": [
+              0.95,
+              2.3,
+              -0.006
+            ],
+            "bounds_size": [
+              0.3,
+              0.2,
+              1.2
+            ],
+            "type": "box",
+            "center": [
+              0.95,
+              2.3,
+              -0.006
+            ],
+            "size": [
+              0.3,
+              0.2,
+              1.2
+            ]
+          },
+          {
+            "node": "castle_gatehouse_4m_col_06",
+            "convex": true,
+            "bounds_center": [
+              -0.895,
+              2.5,
+              -0.006
+            ],
+            "bounds_size": [
+              0.41,
+              0.2,
+              1.2
+            ],
+            "type": "box",
+            "center": [
+              -0.895,
+              2.5,
+              -0.006
+            ],
+            "size": [
+              0.41,
+              0.2,
+              1.2
+            ]
+          },
+          {
+            "node": "castle_gatehouse_4m_col_07",
+            "convex": true,
+            "bounds_center": [
+              0.895,
+              2.5,
+              -0.006
+            ],
+            "bounds_size": [
+              0.41,
+              0.2,
+              1.2
+            ],
+            "type": "box",
+            "center": [
+              0.895,
+              2.5,
+              -0.006
+            ],
+            "size": [
+              0.41,
+              0.2,
+              1.2
+            ]
+          },
+          {
+            "node": "castle_gatehouse_4m_col_08",
+            "convex": true,
+            "bounds_center": [
+              -0.825,
+              2.7,
+              -0.006
+            ],
+            "bounds_size": [
+              0.55,
+              0.2,
+              1.2
+            ],
+            "type": "box",
+            "center": [
+              -0.825,
+              2.7,
+              -0.006
+            ],
+            "size": [
+              0.55,
+              0.2,
+              1.2
+            ]
+          },
+          {
+            "node": "castle_gatehouse_4m_col_09",
+            "convex": true,
+            "bounds_center": [
+              0.825,
+              2.7,
+              -0.006
+            ],
+            "bounds_size": [
+              0.55,
+              0.2,
+              1.2
+            ],
+            "type": "box",
+            "center": [
+              0.825,
+              2.7,
+              -0.006
+            ],
+            "size": [
+              0.55,
+              0.2,
+              1.2
+            ]
+          },
+          {
+            "node": "castle_gatehouse_4m_col_10",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              3.09,
+              -0.006
+            ],
+            "bounds_size": [
+              2.2,
+              0.22,
+              1.2
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              3.09,
+              -0.006
+            ],
+            "size": [
+              2.2,
+              0.22,
+              1.2
+            ]
+          },
+          {
+            "node": "castle_gatehouse_4m_col_11",
+            "convex": true,
+            "bounds_center": [
+              -1.0,
+              3.5,
+              0.434
+            ],
+            "bounds_size": [
+              1.2,
+              0.6,
+              0.32
+            ],
+            "type": "box",
+            "center": [
+              -1.0,
+              3.5,
+              0.434
+            ],
+            "size": [
+              1.2,
+              0.6,
+              0.32
+            ]
+          },
+          {
+            "node": "castle_gatehouse_4m_col_12",
+            "convex": true,
+            "bounds_center": [
+              1.0,
+              3.5,
+              0.434
+            ],
+            "bounds_size": [
+              1.2,
+              0.6,
+              0.32
+            ],
+            "type": "box",
+            "center": [
+              1.0,
+              3.5,
+              0.434
+            ],
+            "size": [
+              1.2,
+              0.6,
+              0.32
+            ]
+          },
+          {
+            "node": "castle_gatehouse_4m_col_13",
+            "convex": true,
+            "bounds_center": [
+              -1.0,
+              3.5,
+              -0.446
+            ],
+            "bounds_size": [
+              1.2,
+              0.6,
+              0.32
+            ],
+            "type": "box",
+            "center": [
+              -1.0,
+              3.5,
+              -0.446
+            ],
+            "size": [
+              1.2,
+              0.6,
+              0.32
+            ]
+          },
+          {
+            "node": "castle_gatehouse_4m_col_14",
+            "convex": true,
+            "bounds_center": [
+              1.0,
+              3.5,
+              -0.446
+            ],
+            "bounds_size": [
+              1.2,
+              0.6,
+              0.32
+            ],
+            "type": "box",
+            "center": [
+              1.0,
+              3.5,
+              -0.446
+            ],
+            "size": [
+              1.2,
+              0.6,
+              0.32
+            ]
+          }
+        ]
+      },
+      "desc": "Fortified gateway: two ashlar piers in staggered courses with offset end stones, a semicircular arch of nine wedge-shaped voussoirs with a wider keystone inside a rectangular outline, and a barrel-vaulted passage 1.60 m wide and 2.20 m high to the springing line. A raised iron portcullis hangs inside the arch: a header bar with seven vertical bars ending in points, tips at 2.05 m. Bronze studs on the front of the arch ring, a dark core behind the joints, and a flat roof with two coped merlons on each face."
+    },
+    {
+      "name": "castle_rampart_walk_4m",
+      "files": [
+        "glb/castle_rampart_walk_4m.glb",
+        "fbx/castle_rampart_walk_4m.fbx"
+      ],
+      "tris": 436,
+      "tri_cap": 3500,
+      "category": "Architecture",
+      "size_m_width_height_depth": [
+        4.0,
+        0.2,
+        4.0
+      ],
+      "materials": [
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "floor_top (walking surface at height 0, centred)",
+      "front": "none (no one-sided front)",
+      "occlusion_fade": false,
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "one solid box over the whole 4 x 4 m cell, top at the walking surface. The recessed joints are covered by the collider top.",
+        "shells": [
+          {
+            "node": "castle_rampart_walk_4m_col_00",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              -0.1,
+              0.0
+            ],
+            "bounds_size": [
+              4.0,
+              0.2,
+              4.0
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              -0.1,
+              0.0
+            ],
+            "size": [
+              4.0,
+              0.2,
+              4.0
+            ]
+          }
+        ]
+      },
+      "desc": "Walkable 4 × 4 m rampart deck tile: 14 heavy 0.20 m thick ashlar blocks in five staggered rows, two of them dark slate, chamfered tile corners, set over a dark core that shows in the 16 mm joints. The end blocks span rows in offset pairs, so joints at the tile seams meet as T joints. The top surface is at height 0."
+    },
+    {
+      "name": "castle_corner_turret_4m",
+      "files": [
+        "glb/castle_corner_turret_4m.glb",
+        "fbx/castle_corner_turret_4m.fbx"
+      ],
+      "tris": 3352,
+      "tri_cap": 3500,
+      "category": "Architecture",
+      "size_m_width_height_depth": [
+        4.0,
+        4.2,
+        4.0
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "GLB +Z, raw FBX -Z (Y-up)",
+      "occlusion_fade": true,
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "three convex hulls over the octagonal plinth, the shaft and the corbelled top, and one hull per merlon (twelve). The embrasures between the merlons are open.",
+        "shells": [
+          {
+            "node": "castle_corner_turret_4m_col_00",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.25,
+              0.0
+            ],
+            "bounds_size": [
+              4.0,
+              0.5,
+              4.0
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                -1.4,
+                0.0,
+                2.0
+              ],
+              [
+                -1.4,
+                0.5,
+                2.0
+              ],
+              [
+                1.4,
+                0.0,
+                2.0
+              ],
+              [
+                1.4,
+                0.5,
+                2.0
+              ],
+              [
+                2.0,
+                0.0,
+                1.4
+              ],
+              [
+                2.0,
+                0.5,
+                1.4
+              ],
+              [
+                2.0,
+                0.0,
+                -1.4
+              ],
+              [
+                2.0,
+                0.5,
+                -1.4
+              ],
+              [
+                1.4,
+                0.0,
+                -2.0
+              ],
+              [
+                1.4,
+                0.5,
+                -2.0
+              ],
+              [
+                -1.4,
+                0.0,
+                -2.0
+              ],
+              [
+                -1.4,
+                0.5,
+                -2.0
+              ],
+              [
+                -2.0,
+                0.0,
+                -1.4
+              ],
+              [
+                -2.0,
+                0.5,
+                -1.4
+              ],
+              [
+                -2.0,
+                0.0,
+                1.4
+              ],
+              [
+                -2.0,
+                0.5,
+                1.4
+              ]
+            ]
+          },
+          {
+            "node": "castle_corner_turret_4m_col_01",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              1.9,
+              0.0
+            ],
+            "bounds_size": [
+              3.8,
+              2.8,
+              3.8
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                -1.33,
+                0.5,
+                1.9
+              ],
+              [
+                -1.33,
+                3.3,
+                1.9
+              ],
+              [
+                1.33,
+                0.5,
+                1.9
+              ],
+              [
+                1.33,
+                3.3,
+                1.9
+              ],
+              [
+                1.9,
+                0.5,
+                1.33
+              ],
+              [
+                1.9,
+                3.3,
+                1.33
+              ],
+              [
+                1.9,
+                0.5,
+                -1.33
+              ],
+              [
+                1.9,
+                3.3,
+                -1.33
+              ],
+              [
+                1.33,
+                0.5,
+                -1.9
+              ],
+              [
+                1.33,
+                3.3,
+                -1.9
+              ],
+              [
+                -1.33,
+                0.5,
+                -1.9
+              ],
+              [
+                -1.33,
+                3.3,
+                -1.9
+              ],
+              [
+                -1.9,
+                0.5,
+                -1.33
+              ],
+              [
+                -1.9,
+                3.3,
+                -1.33
+              ],
+              [
+                -1.9,
+                0.5,
+                1.33
+              ],
+              [
+                -1.9,
+                3.3,
+                1.33
+              ]
+            ]
+          },
+          {
+            "node": "castle_corner_turret_4m_col_02",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              3.45,
+              0.0
+            ],
+            "bounds_size": [
+              4.0,
+              0.3,
+              4.0
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                -1.4,
+                3.3,
+                2.0
+              ],
+              [
+                -1.4,
+                3.6,
+                2.0
+              ],
+              [
+                1.4,
+                3.3,
+                2.0
+              ],
+              [
+                1.4,
+                3.6,
+                2.0
+              ],
+              [
+                2.0,
+                3.3,
+                1.4
+              ],
+              [
+                2.0,
+                3.6,
+                1.4
+              ],
+              [
+                2.0,
+                3.3,
+                -1.4
+              ],
+              [
+                2.0,
+                3.6,
+                -1.4
+              ],
+              [
+                1.4,
+                3.3,
+                -2.0
+              ],
+              [
+                1.4,
+                3.6,
+                -2.0
+              ],
+              [
+                -1.4,
+                3.3,
+                -2.0
+              ],
+              [
+                -1.4,
+                3.6,
+                -2.0
+              ],
+              [
+                -2.0,
+                3.3,
+                -1.4
+              ],
+              [
+                -2.0,
+                3.6,
+                -1.4
+              ],
+              [
+                -2.0,
+                3.3,
+                1.4
+              ],
+              [
+                -2.0,
+                3.6,
+                1.4
+              ]
+            ]
+          },
+          {
+            "node": "castle_corner_turret_4m_col_03",
+            "convex": true,
+            "bounds_center": [
+              -0.625,
+              3.9,
+              1.82
+            ],
+            "bounds_size": [
+              0.75,
+              0.6,
+              0.36
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                -0.25,
+                3.6,
+                1.64
+              ],
+              [
+                -0.25,
+                4.2,
+                1.64
+              ],
+              [
+                -0.25,
+                3.6,
+                2.0
+              ],
+              [
+                -0.25,
+                4.2,
+                2.0
+              ],
+              [
+                -1.0,
+                3.6,
+                1.64
+              ],
+              [
+                -1.0,
+                4.2,
+                1.64
+              ],
+              [
+                -1.0,
+                3.6,
+                2.0
+              ],
+              [
+                -1.0,
+                4.2,
+                2.0
+              ]
+            ]
+          },
+          {
+            "node": "castle_corner_turret_4m_col_04",
+            "convex": true,
+            "bounds_center": [
+              0.625,
+              3.9,
+              1.82
+            ],
+            "bounds_size": [
+              0.75,
+              0.6,
+              0.36
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                1.0,
+                3.6,
+                1.64
+              ],
+              [
+                1.0,
+                4.2,
+                1.64
+              ],
+              [
+                1.0,
+                3.6,
+                2.0
+              ],
+              [
+                1.0,
+                4.2,
+                2.0
+              ],
+              [
+                0.25,
+                3.6,
+                1.64
+              ],
+              [
+                0.25,
+                4.2,
+                1.64
+              ],
+              [
+                0.25,
+                3.6,
+                2.0
+              ],
+              [
+                0.25,
+                4.2,
+                2.0
+              ]
+            ]
+          },
+          {
+            "node": "castle_corner_turret_4m_col_05",
+            "convex": true,
+            "bounds_center": [
+              1.5728,
+              3.9,
+              1.5728
+            ],
+            "bounds_size": [
+              0.6081,
+              0.6,
+              0.6081
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                1.6222,
+                3.6,
+                1.2687
+              ],
+              [
+                1.6222,
+                4.2,
+                1.2687
+              ],
+              [
+                1.8768,
+                3.6,
+                1.5232
+              ],
+              [
+                1.8768,
+                4.2,
+                1.5232
+              ],
+              [
+                1.2687,
+                3.6,
+                1.6222
+              ],
+              [
+                1.2687,
+                4.2,
+                1.6222
+              ],
+              [
+                1.5232,
+                3.6,
+                1.8768
+              ],
+              [
+                1.5232,
+                4.2,
+                1.8768
+              ]
+            ]
+          },
+          {
+            "node": "castle_corner_turret_4m_col_06",
+            "convex": true,
+            "bounds_center": [
+              1.82,
+              3.9,
+              0.625
+            ],
+            "bounds_size": [
+              0.36,
+              0.6,
+              0.75
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                1.64,
+                3.6,
+                0.25
+              ],
+              [
+                1.64,
+                4.2,
+                0.25
+              ],
+              [
+                2.0,
+                3.6,
+                0.25
+              ],
+              [
+                2.0,
+                4.2,
+                0.25
+              ],
+              [
+                1.64,
+                3.6,
+                1.0
+              ],
+              [
+                1.64,
+                4.2,
+                1.0
+              ],
+              [
+                2.0,
+                3.6,
+                1.0
+              ],
+              [
+                2.0,
+                4.2,
+                1.0
+              ]
+            ]
+          },
+          {
+            "node": "castle_corner_turret_4m_col_07",
+            "convex": true,
+            "bounds_center": [
+              1.82,
+              3.9,
+              -0.625
+            ],
+            "bounds_size": [
+              0.36,
+              0.6,
+              0.75
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                1.64,
+                3.6,
+                -1.0
+              ],
+              [
+                1.64,
+                4.2,
+                -1.0
+              ],
+              [
+                2.0,
+                3.6,
+                -1.0
+              ],
+              [
+                2.0,
+                4.2,
+                -1.0
+              ],
+              [
+                1.64,
+                3.6,
+                -0.25
+              ],
+              [
+                1.64,
+                4.2,
+                -0.25
+              ],
+              [
+                2.0,
+                3.6,
+                -0.25
+              ],
+              [
+                2.0,
+                4.2,
+                -0.25
+              ]
+            ]
+          },
+          {
+            "node": "castle_corner_turret_4m_col_08",
+            "convex": true,
+            "bounds_center": [
+              1.5728,
+              3.9,
+              -1.5728
+            ],
+            "bounds_size": [
+              0.6081,
+              0.6,
+              0.6081
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                1.2687,
+                3.6,
+                -1.6222
+              ],
+              [
+                1.2687,
+                4.2,
+                -1.6222
+              ],
+              [
+                1.5232,
+                3.6,
+                -1.8768
+              ],
+              [
+                1.5232,
+                4.2,
+                -1.8768
+              ],
+              [
+                1.6222,
+                3.6,
+                -1.2687
+              ],
+              [
+                1.6222,
+                4.2,
+                -1.2687
+              ],
+              [
+                1.8768,
+                3.6,
+                -1.5232
+              ],
+              [
+                1.8768,
+                4.2,
+                -1.5232
+              ]
+            ]
+          },
+          {
+            "node": "castle_corner_turret_4m_col_09",
+            "convex": true,
+            "bounds_center": [
+              0.625,
+              3.9,
+              -1.82
+            ],
+            "bounds_size": [
+              0.75,
+              0.6,
+              0.36
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                0.25,
+                3.6,
+                -1.64
+              ],
+              [
+                0.25,
+                4.2,
+                -1.64
+              ],
+              [
+                0.25,
+                3.6,
+                -2.0
+              ],
+              [
+                0.25,
+                4.2,
+                -2.0
+              ],
+              [
+                1.0,
+                3.6,
+                -1.64
+              ],
+              [
+                1.0,
+                4.2,
+                -1.64
+              ],
+              [
+                1.0,
+                3.6,
+                -2.0
+              ],
+              [
+                1.0,
+                4.2,
+                -2.0
+              ]
+            ]
+          },
+          {
+            "node": "castle_corner_turret_4m_col_10",
+            "convex": true,
+            "bounds_center": [
+              -0.625,
+              3.9,
+              -1.82
+            ],
+            "bounds_size": [
+              0.75,
+              0.6,
+              0.36
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                -1.0,
+                3.6,
+                -1.64
+              ],
+              [
+                -1.0,
+                4.2,
+                -1.64
+              ],
+              [
+                -1.0,
+                3.6,
+                -2.0
+              ],
+              [
+                -1.0,
+                4.2,
+                -2.0
+              ],
+              [
+                -0.25,
+                3.6,
+                -1.64
+              ],
+              [
+                -0.25,
+                4.2,
+                -1.64
+              ],
+              [
+                -0.25,
+                3.6,
+                -2.0
+              ],
+              [
+                -0.25,
+                4.2,
+                -2.0
+              ]
+            ]
+          },
+          {
+            "node": "castle_corner_turret_4m_col_11",
+            "convex": true,
+            "bounds_center": [
+              -1.5728,
+              3.9,
+              -1.5728
+            ],
+            "bounds_size": [
+              0.6081,
+              0.6,
+              0.6081
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                -1.6222,
+                3.6,
+                -1.2687
+              ],
+              [
+                -1.6222,
+                4.2,
+                -1.2687
+              ],
+              [
+                -1.8768,
+                3.6,
+                -1.5232
+              ],
+              [
+                -1.8768,
+                4.2,
+                -1.5232
+              ],
+              [
+                -1.2687,
+                3.6,
+                -1.6222
+              ],
+              [
+                -1.2687,
+                4.2,
+                -1.6222
+              ],
+              [
+                -1.5232,
+                3.6,
+                -1.8768
+              ],
+              [
+                -1.5232,
+                4.2,
+                -1.8768
+              ]
+            ]
+          },
+          {
+            "node": "castle_corner_turret_4m_col_12",
+            "convex": true,
+            "bounds_center": [
+              -1.82,
+              3.9,
+              -0.625
+            ],
+            "bounds_size": [
+              0.36,
+              0.6,
+              0.75
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                -1.64,
+                3.6,
+                -0.25
+              ],
+              [
+                -1.64,
+                4.2,
+                -0.25
+              ],
+              [
+                -2.0,
+                3.6,
+                -0.25
+              ],
+              [
+                -2.0,
+                4.2,
+                -0.25
+              ],
+              [
+                -1.64,
+                3.6,
+                -1.0
+              ],
+              [
+                -1.64,
+                4.2,
+                -1.0
+              ],
+              [
+                -2.0,
+                3.6,
+                -1.0
+              ],
+              [
+                -2.0,
+                4.2,
+                -1.0
+              ]
+            ]
+          },
+          {
+            "node": "castle_corner_turret_4m_col_13",
+            "convex": true,
+            "bounds_center": [
+              -1.82,
+              3.9,
+              0.625
+            ],
+            "bounds_size": [
+              0.36,
+              0.6,
+              0.75
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                -1.64,
+                3.6,
+                1.0
+              ],
+              [
+                -1.64,
+                4.2,
+                1.0
+              ],
+              [
+                -2.0,
+                3.6,
+                1.0
+              ],
+              [
+                -2.0,
+                4.2,
+                1.0
+              ],
+              [
+                -1.64,
+                3.6,
+                0.25
+              ],
+              [
+                -1.64,
+                4.2,
+                0.25
+              ],
+              [
+                -2.0,
+                3.6,
+                0.25
+              ],
+              [
+                -2.0,
+                4.2,
+                0.25
+              ]
+            ]
+          },
+          {
+            "node": "castle_corner_turret_4m_col_14",
+            "convex": true,
+            "bounds_center": [
+              -1.5728,
+              3.9,
+              1.5728
+            ],
+            "bounds_size": [
+              0.6081,
+              0.6,
+              0.6081
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                -1.2687,
+                3.6,
+                1.6222
+              ],
+              [
+                -1.2687,
+                4.2,
+                1.6222
+              ],
+              [
+                -1.5232,
+                3.6,
+                1.8768
+              ],
+              [
+                -1.5232,
+                4.2,
+                1.8768
+              ],
+              [
+                -1.6222,
+                3.6,
+                1.2687
+              ],
+              [
+                -1.6222,
+                4.2,
+                1.2687
+              ],
+              [
+                -1.8768,
+                3.6,
+                1.5232
+              ],
+              [
+                -1.8768,
+                4.2,
+                1.5232
+              ]
+            ]
+          }
+        ]
+      },
+      "desc": "Corner watch bastion with chamfered corners (octagonal plan, 4.00 × 4.00 m): a plinth ring, three courses of staggered ashlar that wrap the chamfers, a dark core, a corbelled top ring, a stone deck and twelve coped merlons (two on each straight face, one on each chamfer) with embrasures between them. A crimson banner hangs from an iron rod on the front face."
+    },
+    {
+      "name": "castle_siege_mantlet",
+      "files": [
+        "glb/castle_siege_mantlet.glb",
+        "fbx/castle_siege_mantlet.fbx"
+      ],
+      "tris": 660,
+      "tri_cap": 2500,
+      "category": "Props",
+      "size_m_width_height_depth": [
+        1.72,
+        1.7768,
+        1.448
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "GLB +Z, raw FBX -Z (Y-up)",
+      "occlusion_fade": false,
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "one convex hull over the leaning timber panel, one thin hull over each iron band with its studs, one hull per rear strut and one over each iron shoe.",
+        "shells": [
+          {
+            "node": "castle_siege_mantlet_col_00",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.8902,
+              0.442
+            ],
+            "bounds_size": [
+              1.7,
+              1.7804,
+              0.5713
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                -0.85,
+                0.0339,
+                0.7276
+              ],
+              [
+                -0.85,
+                1.7804,
+                0.2921
+              ],
+              [
+                -0.85,
+                0.0,
+                0.5918
+              ],
+              [
+                -0.85,
+                1.7465,
+                0.1563
+              ],
+              [
+                0.85,
+                0.0339,
+                0.7276
+              ],
+              [
+                0.85,
+                1.7804,
+                0.2921
+              ],
+              [
+                0.85,
+                0.0,
+                0.5918
+              ],
+              [
+                0.85,
+                1.7465,
+                0.1563
+              ]
+            ]
+          },
+          {
+            "node": "castle_siege_mantlet_col_01",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.4763,
+              0.642
+            ],
+            "bounds_size": [
+              1.38,
+              0.1474,
+              0.0804
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                -0.69,
+                0.4142,
+                0.6822
+              ],
+              [
+                -0.69,
+                0.55,
+                0.6484
+              ],
+              [
+                -0.69,
+                0.4026,
+                0.6357
+              ],
+              [
+                -0.69,
+                0.5384,
+                0.6018
+              ],
+              [
+                0.69,
+                0.4142,
+                0.6822
+              ],
+              [
+                0.69,
+                0.55,
+                0.6484
+              ],
+              [
+                0.69,
+                0.4026,
+                0.6357
+              ],
+              [
+                0.69,
+                0.5384,
+                0.6018
+              ]
+            ]
+          },
+          {
+            "node": "castle_siege_mantlet_col_02",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              1.3496,
+              0.4243
+            ],
+            "bounds_size": [
+              1.38,
+              0.1475,
+              0.0804
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                -0.69,
+                1.2875,
+                0.4645
+              ],
+              [
+                -0.69,
+                1.4233,
+                0.4306
+              ],
+              [
+                -0.69,
+                1.2758,
+                0.4179
+              ],
+              [
+                -0.69,
+                1.4117,
+                0.3841
+              ],
+              [
+                0.69,
+                1.2875,
+                0.4645
+              ],
+              [
+                0.69,
+                1.4233,
+                0.4306
+              ],
+              [
+                0.69,
+                1.2758,
+                0.4179
+              ],
+              [
+                0.69,
+                1.4117,
+                0.3841
+              ]
+            ]
+          },
+          {
+            "node": "castle_siege_mantlet_col_03",
+            "convex": true,
+            "bounds_center": [
+              -0.77,
+              0.6193,
+              -0.159
+            ],
+            "bounds_size": [
+              0.1,
+              1.2026,
+              1.0268
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                -0.82,
+                1.1566,
+                0.3544
+              ],
+              [
+                -0.82,
+                1.2206,
+                0.2776
+              ],
+              [
+                -0.72,
+                1.1566,
+                0.3544
+              ],
+              [
+                -0.72,
+                1.2206,
+                0.2776
+              ],
+              [
+                -0.82,
+                0.018,
+                -0.5956
+              ],
+              [
+                -0.82,
+                0.082,
+                -0.6724
+              ],
+              [
+                -0.72,
+                0.018,
+                -0.5956
+              ],
+              [
+                -0.72,
+                0.082,
+                -0.6724
+              ]
+            ]
+          },
+          {
+            "node": "castle_siege_mantlet_col_04",
+            "convex": true,
+            "bounds_center": [
+              -0.77,
+              0.025,
+              -0.634
+            ],
+            "bounds_size": [
+              0.18,
+              0.05,
+              0.18
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                -0.86,
+                0.0,
+                -0.544
+              ],
+              [
+                -0.86,
+                0.05,
+                -0.544
+              ],
+              [
+                -0.86,
+                0.0,
+                -0.724
+              ],
+              [
+                -0.86,
+                0.05,
+                -0.724
+              ],
+              [
+                -0.68,
+                0.0,
+                -0.544
+              ],
+              [
+                -0.68,
+                0.05,
+                -0.544
+              ],
+              [
+                -0.68,
+                0.0,
+                -0.724
+              ],
+              [
+                -0.68,
+                0.05,
+                -0.724
+              ]
+            ]
+          },
+          {
+            "node": "castle_siege_mantlet_col_05",
+            "convex": true,
+            "bounds_center": [
+              0.77,
+              0.6193,
+              -0.159
+            ],
+            "bounds_size": [
+              0.1,
+              1.2026,
+              1.0268
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                0.72,
+                1.1566,
+                0.3544
+              ],
+              [
+                0.72,
+                1.2206,
+                0.2776
+              ],
+              [
+                0.82,
+                1.1566,
+                0.3544
+              ],
+              [
+                0.82,
+                1.2206,
+                0.2776
+              ],
+              [
+                0.72,
+                0.018,
+                -0.5956
+              ],
+              [
+                0.72,
+                0.082,
+                -0.6724
+              ],
+              [
+                0.82,
+                0.018,
+                -0.5956
+              ],
+              [
+                0.82,
+                0.082,
+                -0.6724
+              ]
+            ]
+          },
+          {
+            "node": "castle_siege_mantlet_col_06",
+            "convex": true,
+            "bounds_center": [
+              0.77,
+              0.025,
+              -0.634
+            ],
+            "bounds_size": [
+              0.18,
+              0.05,
+              0.18
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                0.68,
+                0.0,
+                -0.544
+              ],
+              [
+                0.68,
+                0.05,
+                -0.544
+              ],
+              [
+                0.68,
+                0.0,
+                -0.724
+              ],
+              [
+                0.68,
+                0.05,
+                -0.724
+              ],
+              [
+                0.86,
+                0.0,
+                -0.544
+              ],
+              [
+                0.86,
+                0.05,
+                -0.544
+              ],
+              [
+                0.86,
+                0.0,
+                -0.724
+              ],
+              [
+                0.86,
+                0.05,
+                -0.724
+              ]
+            ]
+          }
+        ]
+      },
+      "desc": "Heavy timber mobile shield: two upright stiles with six horizontal oak planks between them, two iron bands with bronze studs running between the stiles, leaning back about 14° on two rear struts that stand on iron shoes and are joined by a tie bar."
+    },
+    {
+      "name": "castle_boulder_rack",
+      "files": [
+        "glb/castle_boulder_rack.glb",
+        "fbx/castle_boulder_rack.fbx"
+      ],
+      "tris": 1052,
+      "tri_cap": 2500,
+      "category": "Props",
+      "size_m_width_height_depth": [
+        2.0,
+        1.5447,
+        0.87
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "none (no one-sided front)",
+      "occlusion_fade": false,
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "one box for the sledge base, one box per corner post (with its iron strap), one box per side and end rail, and one convex hull over the six boulders.",
+        "shells": [
+          {
+            "node": "castle_boulder_rack_col_00",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.07,
+              0.0
+            ],
+            "bounds_size": [
+              2.0,
+              0.14,
+              0.84
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              0.07,
+              0.0
+            ],
+            "size": [
+              2.0,
+              0.14,
+              0.84
+            ]
+          },
+          {
+            "node": "castle_boulder_rack_col_01",
+            "convex": true,
+            "bounds_center": [
+              -0.92,
+              0.39,
+              0.3475
+            ],
+            "bounds_size": [
+              0.16,
+              0.5,
+              0.175
+            ],
+            "type": "box",
+            "center": [
+              -0.92,
+              0.39,
+              0.3475
+            ],
+            "size": [
+              0.16,
+              0.5,
+              0.175
+            ]
+          },
+          {
+            "node": "castle_boulder_rack_col_02",
+            "convex": true,
+            "bounds_center": [
+              -0.92,
+              0.39,
+              -0.3475
+            ],
+            "bounds_size": [
+              0.16,
+              0.5,
+              0.175
+            ],
+            "type": "box",
+            "center": [
+              -0.92,
+              0.39,
+              -0.3475
+            ],
+            "size": [
+              0.16,
+              0.5,
+              0.175
+            ]
+          },
+          {
+            "node": "castle_boulder_rack_col_03",
+            "convex": true,
+            "bounds_center": [
+              0.92,
+              0.39,
+              0.3475
+            ],
+            "bounds_size": [
+              0.16,
+              0.5,
+              0.175
+            ],
+            "type": "box",
+            "center": [
+              0.92,
+              0.39,
+              0.3475
+            ],
+            "size": [
+              0.16,
+              0.5,
+              0.175
+            ]
+          },
+          {
+            "node": "castle_boulder_rack_col_04",
+            "convex": true,
+            "bounds_center": [
+              0.92,
+              0.39,
+              -0.3475
+            ],
+            "bounds_size": [
+              0.16,
+              0.5,
+              0.175
+            ],
+            "type": "box",
+            "center": [
+              0.92,
+              0.39,
+              -0.3475
+            ],
+            "size": [
+              0.16,
+              0.5,
+              0.175
+            ]
+          },
+          {
+            "node": "castle_boulder_rack_col_05",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.56,
+              -0.34
+            ],
+            "bounds_size": [
+              1.68,
+              0.12,
+              0.08
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              0.56,
+              -0.34
+            ],
+            "size": [
+              1.68,
+              0.12,
+              0.08
+            ]
+          },
+          {
+            "node": "castle_boulder_rack_col_06",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.56,
+              0.34
+            ],
+            "bounds_size": [
+              1.68,
+              0.12,
+              0.08
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              0.56,
+              0.34
+            ],
+            "size": [
+              1.68,
+              0.12,
+              0.08
+            ]
+          },
+          {
+            "node": "castle_boulder_rack_col_07",
+            "convex": true,
+            "bounds_center": [
+              0.92,
+              0.56,
+              0.0
+            ],
+            "bounds_size": [
+              0.08,
+              0.12,
+              0.52
+            ],
+            "type": "box",
+            "center": [
+              0.92,
+              0.56,
+              0.0
+            ],
+            "size": [
+              0.08,
+              0.12,
+              0.52
+            ]
+          },
+          {
+            "node": "castle_boulder_rack_col_08",
+            "convex": true,
+            "bounds_center": [
+              -0.92,
+              0.56,
+              0.0
+            ],
+            "bounds_size": [
+              0.08,
+              0.12,
+              0.52
+            ],
+            "type": "box",
+            "center": [
+              -0.92,
+              0.56,
+              0.0
+            ],
+            "size": [
+              0.08,
+              0.12,
+              0.52
+            ]
+          },
+          {
+            "node": "castle_boulder_rack_col_09",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.8463,
+              0.0
+            ],
+            "bounds_size": [
+              1.896,
+              1.3967,
+              0.55
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                -0.855,
+                0.148,
+                0.275
+              ],
+              [
+                -0.855,
+                0.64,
+                0.275
+              ],
+              [
+                -0.855,
+                0.148,
+                -0.275
+              ],
+              [
+                -0.855,
+                0.64,
+                -0.275
+              ],
+              [
+                0.855,
+                0.148,
+                0.275
+              ],
+              [
+                0.855,
+                0.64,
+                0.275
+              ],
+              [
+                0.855,
+                0.148,
+                -0.275
+              ],
+              [
+                0.855,
+                0.64,
+                -0.275
+              ],
+              [
+                -0.948,
+                0.512,
+                0.252
+              ],
+              [
+                -0.948,
+                0.5,
+                0.24
+              ],
+              [
+                -0.948,
+                0.512,
+                -0.252
+              ],
+              [
+                -0.948,
+                0.5,
+                -0.24
+              ],
+              [
+                -0.948,
+                0.608,
+                0.252
+              ],
+              [
+                -0.948,
+                0.62,
+                0.24
+              ],
+              [
+                -0.948,
+                0.62,
+                -0.24
+              ],
+              [
+                -0.948,
+                0.608,
+                -0.252
+              ],
+              [
+                0.948,
+                0.512,
+                0.252
+              ],
+              [
+                0.948,
+                0.5,
+                0.24
+              ],
+              [
+                0.948,
+                0.512,
+                -0.252
+              ],
+              [
+                0.948,
+                0.5,
+                -0.24
+              ],
+              [
+                0.948,
+                0.608,
+                0.252
+              ],
+              [
+                0.948,
+                0.62,
+                0.24
+              ],
+              [
+                0.948,
+                0.608,
+                -0.252
+              ],
+              [
+                0.948,
+                0.62,
+                -0.24
+              ],
+              [
+                0.1294,
+                1.5171,
+                -0.0
+              ],
+              [
+                0.0984,
+                1.5099,
+                -0.0826
+              ],
+              [
+                0.0224,
+                1.5211,
+                -0.1271
+              ],
+              [
+                -0.0616,
+                1.5056,
+                -0.1066
+              ],
+              [
+                -0.1175,
+                1.5135,
+                -0.0428
+              ],
+              [
+                -0.1224,
+                1.5088,
+                0.0446
+              ],
+              [
+                -0.0637,
+                1.5086,
+                0.1103
+              ],
+              [
+                0.0231,
+                1.507,
+                0.1312
+              ],
+              [
+                0.103,
+                1.5162,
+                0.0864
+              ],
+              [
+                0.2277,
+                1.399,
+                -0.0829
+              ],
+              [
+                0.1113,
+                1.3939,
+                -0.1927
+              ],
+              [
+                -0.0387,
+                1.3963,
+                -0.2193
+              ],
+              [
+                -0.1908,
+                1.3941,
+                -0.1601
+              ],
+              [
+                -0.238,
+                1.3961,
+                -0.0
+              ],
+              [
+                -0.1712,
+                1.4,
+                0.1436
+              ],
+              [
+                -0.0428,
+                1.3946,
+                0.2429
+              ],
+              [
+                0.1209,
+                1.3935,
+                0.2094
+              ],
+              [
+                0.0,
+                1.5447,
+                -0.0
+              ]
+            ]
+          }
+        ]
+      },
+      "desc": "Low timber sledge for siege ammunition: two long runners joined by three tie timbers, four corner posts with iron straps, side and end rails, holding six carved grey stone boulders stacked 3-2-1."
+    },
+    {
+      "name": "castle_shield_rack",
+      "files": [
+        "glb/castle_shield_rack.glb",
+        "fbx/castle_shield_rack.fbx"
+      ],
+      "tris": 1300,
+      "tri_cap": 2500,
+      "category": "Props",
+      "size_m_width_height_depth": [
+        3.12,
+        2.0,
+        0.44
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "GLB +Z, raw FBX -Z (Y-up)",
+      "occlusion_fade": false,
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "boxes for the sill, the two posts, the backboard and the top beam, one box over the three shields and one over the three halberds.",
+        "shells": [
+          {
+            "node": "castle_shield_rack_col_00",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.07,
+              0.0
+            ],
+            "bounds_size": [
+              3.0,
+              0.14,
+              0.44
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              0.07,
+              0.0
+            ],
+            "size": [
+              3.0,
+              0.14,
+              0.44
+            ]
+          },
+          {
+            "node": "castle_shield_rack_col_01",
+            "convex": true,
+            "bounds_center": [
+              -1.43,
+              0.995,
+              -0.045
+            ],
+            "bounds_size": [
+              0.14,
+              1.71,
+              0.11
+            ],
+            "type": "box",
+            "center": [
+              -1.43,
+              0.995,
+              -0.045
+            ],
+            "size": [
+              0.14,
+              1.71,
+              0.11
+            ]
+          },
+          {
+            "node": "castle_shield_rack_col_02",
+            "convex": true,
+            "bounds_center": [
+              1.43,
+              0.995,
+              -0.045
+            ],
+            "bounds_size": [
+              0.14,
+              1.71,
+              0.11
+            ],
+            "type": "box",
+            "center": [
+              1.43,
+              0.995,
+              -0.045
+            ],
+            "size": [
+              0.14,
+              1.71,
+              0.11
+            ]
+          },
+          {
+            "node": "castle_shield_rack_col_03",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.995,
+              -0.045
+            ],
+            "bounds_size": [
+              2.72,
+              1.71,
+              0.05
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              0.995,
+              -0.045
+            ],
+            "size": [
+              2.72,
+              1.71,
+              0.05
+            ]
+          },
+          {
+            "node": "castle_shield_rack_col_04",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              1.925,
+              -0.07
+            ],
+            "bounds_size": [
+              3.12,
+              0.15,
+              0.09
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              1.925,
+              -0.07
+            ],
+            "size": [
+              3.12,
+              0.15,
+              0.09
+            ]
+          },
+          {
+            "node": "castle_shield_rack_col_05",
+            "convex": true,
+            "bounds_center": [
+              -0.625,
+              1.165,
+              0.009
+            ],
+            "bounds_size": [
+              1.21,
+              0.47,
+              0.058
+            ],
+            "type": "box",
+            "center": [
+              -0.625,
+              1.165,
+              0.009
+            ],
+            "size": [
+              1.21,
+              0.47,
+              0.058
+            ]
+          },
+          {
+            "node": "castle_shield_rack_col_06",
+            "convex": true,
+            "bounds_center": [
+              0.9,
+              0.995,
+              0.03
+            ],
+            "bounds_size": [
+              1.0,
+              1.71,
+              0.1
+            ],
+            "type": "box",
+            "center": [
+              0.9,
+              0.995,
+              0.03
+            ],
+            "size": [
+              1.0,
+              1.71,
+              0.1
+            ]
+          }
+        ]
+      },
+      "desc": "Freestanding armory rack: a sill beam, two posts, a backboard of six vertical planks over a dark backing panel and a top beam resting on the posts. It holds three plain heater shields (iron rim, crimson face) and three upright halberds (oak shaft, iron socket, spike and a one-sided blade) standing parallel on the sill."
+    },
+    {
+      "name": "castle_banner_stand",
+      "files": [
+        "glb/castle_banner_stand.glb",
+        "fbx/castle_banner_stand.fbx"
+      ],
+      "tris": 428,
+      "tri_cap": 2500,
+      "category": "Props",
+      "size_m_width_height_depth": [
+        1.6236,
+        3.13,
+        1.1172
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "GLB +Z, raw FBX -Z (Y-up)",
+      "occlusion_fade": false,
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "one hull per weighted foot, one box over the pole with the hub collar and a thin box over the arm, and one thin hull over the pennant. The area between the legs is open.",
+        "shells": [
+          {
+            "node": "castle_banner_stand_col_00",
+            "convex": true,
+            "bounds_center": [
+              -0.1882,
+              0.065,
+              0.0
+            ],
+            "bounds_size": [
+              1.2471,
+              0.13,
+              1.1172
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                -0.0496,
+                0.0,
+                -0.4774
+              ],
+              [
+                -0.0496,
+                0.13,
+                -0.4774
+              ],
+              [
+                -0.1308,
+                0.0,
+                -0.5586
+              ],
+              [
+                -0.1308,
+                0.13,
+                -0.5586
+              ],
+              [
+                -0.2456,
+                0.0,
+                -0.5586
+              ],
+              [
+                -0.2456,
+                0.13,
+                -0.5586
+              ],
+              [
+                -0.3268,
+                0.0,
+                -0.4774
+              ],
+              [
+                -0.3268,
+                0.13,
+                -0.4774
+              ],
+              [
+                -0.8118,
+                0.0,
+                0.3626
+              ],
+              [
+                -0.8118,
+                0.13,
+                0.3626
+              ],
+              [
+                -0.8118,
+                0.0,
+                0.4774
+              ],
+              [
+                -0.8118,
+                0.13,
+                0.4774
+              ],
+              [
+                -0.7306,
+                0.0,
+                0.5586
+              ],
+              [
+                -0.7306,
+                0.13,
+                0.5586
+              ],
+              [
+                0.4353,
+                0.0,
+                0.3626
+              ],
+              [
+                0.4353,
+                0.13,
+                0.3626
+              ],
+              [
+                0.3542,
+                0.0,
+                0.5586
+              ],
+              [
+                0.3542,
+                0.13,
+                0.5586
+              ],
+              [
+                0.4353,
+                0.0,
+                0.4774
+              ],
+              [
+                0.4353,
+                0.13,
+                0.4774
+              ]
+            ]
+          },
+          {
+            "node": "castle_banner_stand_col_01",
+            "convex": true,
+            "bounds_center": [
+              -0.1882,
+              1.565,
+              0.14
+            ],
+            "bounds_size": [
+              0.12,
+              3.13,
+              0.12
+            ],
+            "type": "box",
+            "center": [
+              -0.1882,
+              1.565,
+              0.14
+            ],
+            "size": [
+              0.12,
+              3.13,
+              0.12
+            ]
+          },
+          {
+            "node": "castle_banner_stand_col_02",
+            "convex": true,
+            "bounds_center": [
+              0.2918,
+              2.98,
+              0.14
+            ],
+            "bounds_size": [
+              1.04,
+              0.06,
+              0.06
+            ],
+            "type": "box",
+            "center": [
+              0.2918,
+              2.98,
+              0.14
+            ],
+            "size": [
+              1.04,
+              0.06,
+              0.06
+            ]
+          },
+          {
+            "node": "castle_banner_stand_col_03",
+            "convex": true,
+            "bounds_center": [
+              0.3318,
+              2.1975,
+              0.14
+            ],
+            "bounds_size": [
+              0.8,
+              1.495,
+              0.022
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                -0.0682,
+                2.945,
+                0.151
+              ],
+              [
+                0.7318,
+                2.945,
+                0.151
+              ],
+              [
+                0.3318,
+                1.45,
+                0.151
+              ],
+              [
+                -0.0682,
+                2.945,
+                0.129
+              ],
+              [
+                0.7318,
+                2.945,
+                0.129
+              ],
+              [
+                0.3318,
+                1.45,
+                0.129
+              ]
+            ]
+          }
+        ]
+      },
+      "desc": "Iron tripod with three weighted feet (two stacked discs each), a bronze hub collar and foot ring, a vertical pole with a bronze finial, an arm at the top and a tapered crimson pennant with a horizontal bronze trim band."
+    },
+    {
+      "name": "castle_guard_brazier",
+      "files": [
+        "glb/castle_guard_brazier.glb",
+        "fbx/castle_guard_brazier.fbx"
+      ],
+      "tris": 706,
+      "tri_cap": 2500,
+      "category": "Props",
+      "size_m_width_height_depth": [
+        1.38,
+        1.085,
+        1.0256
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "none (no one-sided front)",
+      "occlusion_fade": false,
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "one convex shell over the stone base, one over the shaft with its capital, one over the iron bowl with its hoops (the bowl is filled), and one thin box over the two side lugs.",
+        "shells": [
+          {
+            "node": "castle_guard_brazier_col_00",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.09,
+              0.0
+            ],
+            "bounds_size": [
+              0.9238,
+              0.18,
+              0.9238
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                0.0,
+                0.0,
+                -0.0
+              ],
+              [
+                0.4619,
+                0.0,
+                -0.1913
+              ],
+              [
+                0.1913,
+                0.0,
+                -0.4619
+              ],
+              [
+                -0.1913,
+                0.0,
+                -0.4619
+              ],
+              [
+                -0.4619,
+                0.0,
+                -0.1913
+              ],
+              [
+                -0.4619,
+                0.0,
+                0.1913
+              ],
+              [
+                -0.1913,
+                0.0,
+                0.4619
+              ],
+              [
+                0.1913,
+                0.0,
+                0.4619
+              ],
+              [
+                0.4619,
+                0.0,
+                0.1913
+              ],
+              [
+                0.4619,
+                0.18,
+                -0.1913
+              ],
+              [
+                0.1913,
+                0.18,
+                -0.4619
+              ],
+              [
+                -0.1913,
+                0.18,
+                -0.4619
+              ],
+              [
+                -0.4619,
+                0.18,
+                -0.1913
+              ],
+              [
+                -0.4619,
+                0.18,
+                0.1913
+              ],
+              [
+                -0.1913,
+                0.18,
+                0.4619
+              ],
+              [
+                0.1913,
+                0.18,
+                0.4619
+              ],
+              [
+                0.4619,
+                0.18,
+                0.1913
+              ],
+              [
+                0.0,
+                0.18,
+                -0.0
+              ]
+            ]
+          },
+          {
+            "node": "castle_guard_brazier_col_01",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.46,
+              0.0
+            ],
+            "bounds_size": [
+              0.813,
+              0.56,
+              0.813
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                0.0,
+                0.18,
+                -0.0
+              ],
+              [
+                0.3326,
+                0.18,
+                -0.1378
+              ],
+              [
+                0.1378,
+                0.18,
+                -0.3326
+              ],
+              [
+                -0.1378,
+                0.18,
+                -0.3326
+              ],
+              [
+                -0.3326,
+                0.18,
+                -0.1378
+              ],
+              [
+                -0.3326,
+                0.18,
+                0.1378
+              ],
+              [
+                -0.1378,
+                0.18,
+                0.3326
+              ],
+              [
+                0.1378,
+                0.18,
+                0.3326
+              ],
+              [
+                0.3326,
+                0.18,
+                0.1378
+              ],
+              [
+                0.4065,
+                0.62,
+                -0.1684
+              ],
+              [
+                0.1684,
+                0.62,
+                -0.4065
+              ],
+              [
+                -0.1684,
+                0.62,
+                -0.4065
+              ],
+              [
+                -0.4065,
+                0.62,
+                -0.1684
+              ],
+              [
+                -0.4065,
+                0.62,
+                0.1684
+              ],
+              [
+                -0.1684,
+                0.62,
+                0.4065
+              ],
+              [
+                0.1684,
+                0.62,
+                0.4065
+              ],
+              [
+                0.4065,
+                0.62,
+                0.1684
+              ],
+              [
+                0.4065,
+                0.74,
+                -0.1684
+              ],
+              [
+                0.1684,
+                0.74,
+                -0.4065
+              ],
+              [
+                -0.1684,
+                0.74,
+                -0.4065
+              ],
+              [
+                -0.4065,
+                0.74,
+                -0.1684
+              ],
+              [
+                -0.4065,
+                0.74,
+                0.1684
+              ],
+              [
+                -0.1684,
+                0.74,
+                0.4065
+              ],
+              [
+                0.1684,
+                0.74,
+                0.4065
+              ],
+              [
+                0.4065,
+                0.74,
+                0.1684
+              ],
+              [
+                0.0,
+                0.74,
+                -0.0
+              ]
+            ]
+          },
+          {
+            "node": "castle_guard_brazier_col_02",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.9145,
+              0.0
+            ],
+            "bounds_size": [
+              1.0256,
+              0.341,
+              1.0256
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                0.0,
+                0.744,
+                -0.0
+              ],
+              [
+                0.2033,
+                0.744,
+                -0.0842
+              ],
+              [
+                0.0842,
+                0.744,
+                -0.2033
+              ],
+              [
+                -0.0842,
+                0.744,
+                -0.2033
+              ],
+              [
+                -0.2033,
+                0.744,
+                -0.0842
+              ],
+              [
+                -0.2033,
+                0.744,
+                0.0842
+              ],
+              [
+                -0.0842,
+                0.744,
+                0.2033
+              ],
+              [
+                0.0842,
+                0.744,
+                0.2033
+              ],
+              [
+                0.2033,
+                0.744,
+                0.0842
+              ],
+              [
+                0.5128,
+                1.0,
+                -0.2124
+              ],
+              [
+                0.2124,
+                1.0,
+                -0.5128
+              ],
+              [
+                -0.2124,
+                1.0,
+                -0.5128
+              ],
+              [
+                -0.5128,
+                1.0,
+                -0.2124
+              ],
+              [
+                -0.5128,
+                1.0,
+                0.2124
+              ],
+              [
+                -0.2124,
+                1.0,
+                0.5128
+              ],
+              [
+                0.2124,
+                1.0,
+                0.5128
+              ],
+              [
+                0.5128,
+                1.0,
+                0.2124
+              ],
+              [
+                0.5128,
+                1.06,
+                -0.2124
+              ],
+              [
+                0.2124,
+                1.06,
+                -0.5128
+              ],
+              [
+                -0.2124,
+                1.06,
+                -0.5128
+              ],
+              [
+                -0.5128,
+                1.06,
+                -0.2124
+              ],
+              [
+                -0.5128,
+                1.06,
+                0.2124
+              ],
+              [
+                -0.2124,
+                1.06,
+                0.5128
+              ],
+              [
+                0.2124,
+                1.06,
+                0.5128
+              ],
+              [
+                0.5128,
+                1.06,
+                0.2124
+              ],
+              [
+                0.2402,
+                1.085,
+                -0.0995
+              ],
+              [
+                0.0995,
+                1.085,
+                -0.2402
+              ],
+              [
+                -0.0995,
+                1.085,
+                -0.2402
+              ],
+              [
+                -0.2402,
+                1.085,
+                -0.0995
+              ],
+              [
+                -0.2402,
+                1.085,
+                0.0995
+              ],
+              [
+                -0.0995,
+                1.085,
+                0.2402
+              ],
+              [
+                0.0995,
+                1.085,
+                0.2402
+              ],
+              [
+                0.2402,
+                1.085,
+                0.0995
+              ],
+              [
+                0.0,
+                1.085,
+                -0.0
+              ]
+            ]
+          },
+          {
+            "node": "castle_guard_brazier_col_03",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.93,
+              0.0
+            ],
+            "bounds_size": [
+              1.38,
+              0.16,
+              0.07
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              0.93,
+              0.0
+            ],
+            "size": [
+              1.38,
+              0.16,
+              0.07
+            ]
+          }
+        ]
+      },
+      "desc": "Octagonal courtyard brazier: four stacked stone courses (base, two shaft courses, capital), an iron bowl with two iron hoops and two L-shaped side lugs, filled with a heap of dark charcoal and ember lumps."
+    }
+  ],
+  "pack_files": [
+    "CONTACT_SHEET.png",
+    "CREDITS.md",
+    "HONEST_LOOK.md",
+    "LICENSE",
+    "MANIFEST.json",
+    "README.md",
+    "VALIDATION.json",
+    "glb/castle_banner_stand.glb",
+    "glb/castle_battlement_4m.glb",
+    "glb/castle_boulder_rack.glb",
+    "glb/castle_corner_turret_4m.glb",
+    "glb/castle_gatehouse_4m.glb",
+    "glb/castle_guard_brazier.glb",
+    "glb/castle_rampart_walk_4m.glb",
+    "glb/castle_shield_rack.glb",
+    "glb/castle_siege_mantlet.glb",
+    "fbx/castle_banner_stand.fbx",
+    "fbx/castle_battlement_4m.fbx",
+    "fbx/castle_boulder_rack.fbx",
+    "fbx/castle_corner_turret_4m.fbx",
+    "fbx/castle_gatehouse_4m.fbx",
+    "fbx/castle_guard_brazier.fbx",
+    "fbx/castle_rampart_walk_4m.fbx",
+    "fbx/castle_shield_rack.fbx",
+    "fbx/castle_siege_mantlet.fbx",
+    "tex/mat_ashlar_grey_BaseColor.png",
+    "tex/mat_bronze_warm_BaseColor.png",
+    "tex/mat_crimson_cloth_BaseColor.png",
+    "tex/mat_ember_charcoal_BaseColor.png",
+    "tex/mat_iron_dark_BaseColor.png",
+    "tex/mat_oak_heavy_BaseColor.png",
+    "SHA256SUMS"
+  ]
+}

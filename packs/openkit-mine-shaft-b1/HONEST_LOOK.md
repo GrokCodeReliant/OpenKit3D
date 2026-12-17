@@ -1,0 +1,14 @@
+# Look and limits
+
+- Timber is straight, chamfered or square-section members in one flat colour. The rough look comes from the dark colour and chamfered edges only: there are no knots, splits, adze marks or sagging, and the optional `tex/` albedos only add soft mottling.
+- The rock is faceted low-poly. The wall face is a relief grid (10 × 7 cells) with stratified bumps up to 0.17 m deep, so it reads as rock from a game camera and as a faceted sheet up close. The same face repeats on every wall copy. Its back is plain flat slate, so a wall is best used with its timbered face toward the tunnel.
+- The wall's rock profile is identical at both ends and the rock reaches the module edge exactly, so neighbours meet without a gap. The ends are open profiles: there is no separate corner or end piece, and two walls meeting at a corner overlap.
+- Ore crystals are one hexagonal shape in different sizes and angles. They are solid amber colour with no glow or transparency; the wall's twenty crystals stand roughly 0.1 to 0.3 m out of the face.
+- The arch has one opening size. Its copper strip and bolt heads are on the front frame only; the back frame has plain iron gusset squares.
+- The rail section is straight only: there are no curves, switches or end caps other than the buffer. The ties are short (1.08 m, about 0.025 m beyond the rail flanges on each side) so each tie meets a rail as a T and the ties read as sleepers under the rails rather than full-length ties. The gravel bed is a plain prism with a gentler shoulder on the front; its loose stones are about 0.1 m and fixed in place.
+- The cart wheels are 12-sided discs with a flange and a boss; there are no spokes, bearings or moving parts. The tub is hollow but the ore heap fills it, and the heap is a fixed arrangement of faceted chunks. The cart's rail height assumes the wheel tread rests on the rail head (set the cart 0.265 m above the rail section's ground).
+- The chute's hopper is open at the top with an ore heap in it; the spout is a solid beam, not a hollow trough, so ore cannot be shown flowing through it. The spilled mound is a plain low gravel dome with a few stones.
+- The pickaxe and shovel are simple: a square handle, a box socket and a pointed four-sided pick head, or a flat tilted blade. The rope is two plain rings with no free end.
+- The crate is solid inside and its lid does not open. The lantern is an iron frame with one solid amber glass block and gives no light unless you add a light. The bucket is open at the top with a floor inside and no other interior detail; its bail is six straight segments.
+- UVs are 1 m cube projections, which suits the tiling albedos but is not a hand unwrap for decals.
+- All observations above come from Blender Workbench previews of the exported files with neutral studio lighting. These files are on 3D ENGINE HOLD: nothing in this pack has been checked in a game engine, under game-engine lighting, or with a camera-fade shader.

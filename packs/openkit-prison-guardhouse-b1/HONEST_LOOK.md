@@ -1,0 +1,14 @@
+# Look and limits
+
+- Each slot is one flat colour, so stone, iron, timber and brass read clean and uniform unless you use the `tex/` albedos or your own textures.
+- The cell wall repeats exactly. Its ashlar faces are plain blocks in staggered courses (32 blocks on the window face, 44 on the other face), and every block joint meets as a T or an L. The arched window recess sits on the front face with a dressed surround; the opening itself passes through the wall and carries nine 6-sided iron bars whose ends sink 7 cm into the stone sill and the stone arch. Dark core stone shows in the narrow gaps beside the arch. The pilasters are half width with a stepped base and capital.
+- The floor tile shows 13 slabs in four staggered rows. Rows with a joint at the tile edge alternate with rows whose slabs run straight through the tile seam, so all joints on the layout of a 3 × 3 field of tiles meet as T joints. Slab tops are flat at height 0 for walking, and four slabs stand 8 mm lower. The drainage channel is a straight recess along the front edge; its floor is a flat damp-teal slab in the Accent slot.
+- The gate frame arch is nine wedge-shaped stones with a raised keystone, and the jambs alternate long and short stones. The gate leaf sits in the middle of the opening: bars and stiles are 6-sided, the arched top rail is ten short beams, and the lock plate is a flat brass slab.
+- The cot slats leave 4 cm gaps. The corner straps are L-shaped iron plates in the Secondary slot, and the blanket is a 10-sided roll in the Accent slot; its folds and weave come from your own texture.
+- The desk ledger pages and the brass fittings share the Accent slot, an ochre brass tone; page text comes from your own texture. The lockbox bands are single bent straps in the Secondary slot.
+- The key rack cabinet lantern glass is a flat amber hexagonal tube in the Accent slot, with a lit look coming from the engine material. Key tags are small flat slabs hanging from the pegs.
+- The brazier basket is a hexagonal bowl, and its coal bed is two stacked hexagonal mounds with six ember lumps in the Accent slot; glow and flicker come from the engine material. Its three feet make the front the side between the two front feet.
+- The barrels are 12-sided with 4 hoops each. The ladle bowl is an 8-sided sphere, and its handle is a 6-sided rod resting in the groove between the barrels.
+- The bench seat is a beveled slab; the stool seat is an 8-sided disc on three 6-sided legs.
+- UVs are 1 m cube projections, which suits the tiling albedos; decals call for a hand unwrap.
+- All observations above come from Blender Workbench previews of the exported files with neutral studio lighting. These files are on 3D ENGINE HOLD: they are checked in Blender only, and a game-engine look, game-engine lighting and a camera-fade shader are still to be checked.

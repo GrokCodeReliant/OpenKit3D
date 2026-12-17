@@ -1,0 +1,14 @@
+# Look and limits
+
+- Each slot is one flat colour, so steel, graphite, copper and signal colours read clean and uniform unless you use the `tex/` albedos or your own textures.
+- The deck plate shows eight plate rows with chamfered long edges over a dark void core. Every row holds two parallel vent slots, and four slot patterns alternate along the rows, so each short seam ends on a long row seam. On the layout of a 3 × 3 field of tiles all plate seams meet as T joints. The plates are a little shallow in the relief (0.12 m under the walking surface), so the slots read as clean dark grooves.
+- The bulkhead wall repeats exactly. The service door is a flat slab seated 0.06 m behind the wall face; the conduit ribs are 8-sided tubes with 8-sided amber collars, and the amber collars are the strongest colour accent on the wall. The half-width stanchions form one full stanchion in a row of modules.
+- The fusion core is built from flat-faced octagonal tiers, a 16-sided plasma cylinder and three 5-sided flat cooling fins. The glow is a flat cyan slot colour, so the plasma reads as a bright solid; a glow shader or an emissive map is up to the engine.
+- The coolant tank body is 16-sided with chamfered ends; the valve wheel has a 16-sided rim, an 8-sided hub and six 6-sided spokes. The three legs are flat plates; the gauge face is a 12-sided disc.
+- The turbine housings are 16-sided, the flange rings and the rotor drum are 12-sided, and the ten rotor fins are flat boards in the copper slot. The cowling is a flat-faceted hood; the exhaust plenum is a plain block with two 12-sided stacks.
+- The control desk screens are flat cyan panels in dark bezels; the screens are ready for a screen shader or a texture. The lever knob is an 8-sided turned piece; the toggles are small stepped 8-sided pieces and the six indicator lamps are tiny blocks.
+- The conduit arch bundle is five 12-sided tubes: three lower tubes of two different lengths and two upper tubes. The flange discs are 10-sided. The piers are plain boxes with a front rib.
+- The battery rack frame leans back and the bays are open at the front. The cells are hexagonal prisms with hexagonal band rings and terminal caps; the heat fins sit on the outer faces only.
+- The hazard drums are 16-sided and the ribs and warning bands are 12-sided rings, so the rings stand a little proud at the facet midpoints. The pallet is a beveled slab with a raised rim; the lift lugs are flat five-sided tabs.
+- UVs are 1 m cube projections, which suits the tiling albedos; decals call for a hand unwrap.
+- All observations above come from Blender Workbench previews of the exported files with neutral studio lighting. These files are on 3D ENGINE HOLD: they are checked in Blender only, and a game-engine look, game-engine lighting and a camera-fade shader are still to be checked.

@@ -23,12 +23,14 @@ A few supporting folders ship alongside these: body coverage for the hero, share
 
 ## Prop packs (batch 1)
 
-The `packs/` folder contains **231** CC0-licensed medieval prop packs. Each pack includes FBX models, textures, a contact sheet, and documentation.
+The `packs/` folder contains **256** CC0-licensed prop packs. Each pack includes FBX models, textures, a contact sheet, and documentation.
 
 | Pack | Description |
 | --- | --- |
 | `openkit-adze-extras-b1` | Carpenter hewing-adze extras: blade blank, eye, handle, wedge |
+| `openkit-alchemy-lab-b1` | 9 alchemy and apothecary workshop pieces (FBX + GLB) |
 | `openkit-alchemy-props-b1` | Alchemy lab equipment |
+| `openkit-ancient-ruin-b1` | 9 ancient ruin and temple exterior pieces (FBX + GLB) |
 | `openkit-apothecary-props-b1` | Apothecary workshop props |
 | `openkit-arcane-focus-b1` | Arcane focus props |
 | `openkit-armorer-props-b1` | Armorer workshop props |
@@ -38,6 +40,7 @@ The `packs/` folder contains **231** CC0-licensed medieval prop packs. Each pack
 | `openkit-axe-extras-b1` | Felling/hewing axe extras: head blank, eye socket blank, handle blank, eye wedge |
 | `openkit-bagpiper-props-b1` | Bagpiper workshop props |
 | `openkit-baker-props-b1` | Bakery props |
+| `openkit-bakery-hearth-b1` | 9 bakery and hearth kitchen pieces (FBX + GLB) |
 | `openkit-barber-props-b1` | Barber workshop props |
 | `openkit-barrel-bung-maker-props-b1` | Barrel bung-maker workshop props |
 | `openkit-barrel-chest-b1` | Barrels, chests, and storage containers |
@@ -75,6 +78,7 @@ The `packs/` folder contains **231** CC0-licensed medieval prop packs. Each pack
 | `openkit-cart-crate-b1` | Carts and crates |
 | `openkit-cartographer-props-b1` | Cartographer workshop props |
 | `openkit-cartwright-props-b1` | Cartwright workshop props |
+| `openkit-castle-courtyard-b1` | 9 castle courtyard and battlement pieces (FBX + GLB) |
 | `openkit-chain-maker-props-b1` | Chain-maker workshop props |
 | `openkit-chalk-line-maker-props-b1` | Chalk-line maker workshop props |
 | `openkit-chapel-furnishings-b1` | Chapel furnishings |
@@ -90,6 +94,7 @@ The `packs/` folder contains **231** CC0-licensed medieval prop packs. Each pack
 | `openkit-crossbow-maker-props-b1` | Crossbow-maker workshop props |
 | `openkit-crypt-undercroft-b1` | Crypt undercroft pieces |
 | `openkit-cutler-props-b1` | Cutler (knife-maker) workshop props |
+| `openkit-desert-caravan-b1` | 9 desert oasis and caravan outpost pieces (FBX + GLB) |
 | `openkit-dock-harbor-b1` | Dock and harbor props |
 | `openkit-doors-windows-b1` | Doors and windows |
 | `openkit-dovetail-marker-props-b1` | Dovetail layout props |
@@ -98,6 +103,7 @@ The `packs/` folder contains **231** CC0-licensed medieval prop packs. Each pack
 | `openkit-dungeon-clutter-b1` | Dungeon debris and clutter |
 | `openkit-dyer-props-b1` | Dyer workshop props |
 | `openkit-embroiderer-props-b1` | Embroiderer workshop props |
+| `openkit-farm-homestead-b1` | 9 farm and homestead pieces (FBX + GLB) |
 | `openkit-farm-props-b1` | Farm equipment |
 | `openkit-farmhouse-market-equipment-b1` | Farmhouse and market equipment props |
 | `openkit-farrier-props-b1` | Farrier workshop props |
@@ -108,6 +114,7 @@ The `packs/` folder contains **231** CC0-licensed medieval prop packs. Each pack
 | `openkit-fishmonger-props-b1` | Fishmonger stall props |
 | `openkit-flail-maker-props-b1` | Flail-maker workshop props |
 | `openkit-fletcher-props-b1` | Fletcher workshop props |
+| `openkit-forest-camp-b1` | 9 forest camp and wilderness props (FBX + GLB) |
 | `openkit-forge-props-b1` | Forge and metalworking props |
 | `openkit-foundry-props-b1` | Foundry (casting) workshop props |
 | `openkit-froe-maker-props-b1` | Froe-maker workshop props |
@@ -125,6 +132,7 @@ The `packs/` folder contains **231** CC0-licensed medieval prop packs. Each pack
 | `openkit-graveyard-b1` | Graveyard props |
 | `openkit-grindstone-dresser-props-b1` | Grindstone dresser workshop props |
 | `openkit-grindstone-frame-props-b1` | Grindstone-frame workshop props |
+| `openkit-harbor-dock-b1` | 9 harbor and dockyard pieces (FBX + GLB) |
 | `openkit-harness-maker-props-b1` | Harness-maker workshop props |
 | `openkit-hat-maker-props-b1` | Hat-maker workshop props |
 | `openkit-hatchet-extras-b1` | Carpenter hatchet extras: head blank, eye, handle, wedge |
@@ -153,12 +161,14 @@ The `packs/` folder contains **231** CC0-licensed medieval prop packs. Each pack
 | `openkit-latch-maker-props-b1` | Latch-maker workshop props |
 | `openkit-laundry-props-b1` | Laundry and washhouse props |
 | `openkit-library-props-b1` | Library furniture and books |
+| `openkit-library-study-b1` | 9 library and study pieces (FBX + GLB) |
 | `openkit-lime-burner-props-b1` | Lime burner workshop props |
 | `openkit-light-hearth-b1` | Lighting and hearth props |
 | `openkit-locksmith-props-b1` | Locksmith workshop props |
 | `openkit-lute-maker-props-b1` | Lute-maker workshop props |
 | `openkit-mail-maker-props-b1` | Mail-maker workshop props |
 | `openkit-map-maker-props-b1` | Map-maker workshop props |
+| `openkit-market-bazaar-b1` | 9 market and bazaar pieces (FBX + GLB) |
 | `openkit-marking-knife-props-b1` | CC0 Open Kit medieval-fantasy carpenter marking / striking knife blanks (4 props) |
 | `openkit-market-stall-b1` | Market stalls and vendor props |
 | `openkit-mason-props-b1` | Mason workshop props |
@@ -166,6 +176,7 @@ The `packs/` folder contains **231** CC0-licensed medieval prop packs. Each pack
 | `openkit-medieval-env-b1` | Medieval environment pieces |
 | `openkit-mill-props-b1` | Mill and grinding equipment |
 | `openkit-miller-props-b1` | Miller workshop props |
+| `openkit-mine-shaft-b1` | 9 mine shaft and quarry pieces (FBX + GLB) |
 | `openkit-mining-props-b1` | Mining tools and equipment |
 | `openkit-mirror-maker-props-b1` | Mirror-maker workshop props |
 | `openkit-molding-plane-props-b1` | Molding plane blanks: body, iron, wedge, side fence |
@@ -192,6 +203,7 @@ The `packs/` folder contains **231** CC0-licensed medieval prop packs. Each pack
 | `openkit-plasterer-props-b1` | Plasterer workshop props |
 | `openkit-pottery-props-b1` | Pottery and ceramics |
 | `openkit-pouch-maker-props-b1` | Pouch-maker workshop props |
+| `openkit-prison-guardhouse-b1` | 9 dungeon prison and guardhouse pieces (FBX + GLB) |
 | `openkit-quill-cutter-props-b1` | Quill-cutter workshop props |
 | `openkit-quill-maker-props-b1` | Quill/pen-maker workshop props |
 | `openkit-quiver-maker-props-b1` | Quiver-maker workshop props |
@@ -206,12 +218,21 @@ The `packs/` folder contains **231** CC0-licensed medieval prop packs. Each pack
 | `openkit-sawyer-props-b1` | Sawyer (pit-saw) workshop props |
 | `openkit-saw-set-maker-props-b1` | Saw-set maker workshop props |
 | `openkit-scabbard-maker-props-b1` | Scabbard-maker workshop props |
+| `openkit-scifi-bridge-b1` | 9 sci-fi command bridge pieces (FBX + GLB) |
+| `openkit-scifi-cargo-b1` | 9 sci-fi cargo bay and hangar pieces (FBX + GLB) |
+| `openkit-scifi-corridor-b1` | 9 sci-fi corridor and station pieces (FBX + GLB) |
+| `openkit-scifi-lab-b1` | 9 sci-fi medbay and research lab pieces (FBX + GLB) |
+| `openkit-scifi-medbay-b1` | 9 sci-fi medbay and cryo pieces (FBX + GLB) |
+| `openkit-scifi-outpost-b1` | 9 sci-fi landing pad and outpost pieces (FBX + GLB) |
+| `openkit-scifi-reactor-b1` | 9 sci-fi reactor and engine room pieces (FBX + GLB) |
 | `openkit-scratch-awl-props-b1` | Carpenter marking-awl blanks: blade, ferrule, handle, brad |
 | `openkit-scribe-props-b1` | Scribe workshop props |
 | `openkit-seal-engraver-props-b1` | Seal-engraver workshop props |
 | `openkit-seal-maker-props-b1` | Seal-maker workshop props |
+| `openkit-sewer-cistern-b1` | 9 sewer and cistern pieces (FBX + GLB) |
 | `openkit-shield-maker-props-b1` | Shield-maker workshop props |
 | `openkit-shingle-maker-props-b1` | Shingle-maker workshop props |
+| `openkit-ship-galleon-b1` | 9 ship deck and galleon pieces (FBX + GLB) |
 | `openkit-shop-wall-b1` | Shop wall decorations |
 | `openkit-shoulder-plane-props-b1` | Shoulder plane workshop props |
 | `openkit-siege-yard-b1` | Siege yard props |
@@ -220,6 +241,7 @@ The `packs/` folder contains **231** CC0-licensed medieval prop packs. Each pack
 | `openkit-sieve-mender-props-b1` | Sieve-mender workshop props |
 | `openkit-silversmith-props-b1` | Silversmith workshop props |
 | `openkit-sliding-bevel-props-b1` | Sliding bevel workshop props |
+| `openkit-smithy-forge-b1` | 9 blacksmith and forge workshop pieces (FBX + GLB) |
 | `openkit-smithy-tools-b1` | Blacksmith tools |
 | `openkit-soap-maker-props-b1` | Soap-maker workshop props |
 | `openkit-soapstone-carver-props-b1` | Soapstone-carver workshop props |
@@ -234,6 +256,7 @@ The `packs/` folder contains **231** CC0-licensed medieval prop packs. Each pack
 | `openkit-sword-cutler-props-b1` | Sword-cutler workshop props |
 | `openkit-tailor-props-b1` | Tailor shop props |
 | `openkit-tanner-props-b1` | Tanner workshop props |
+| `openkit-tavern-inn-b1` | 9 medieval tavern and inn interior pieces (FBX + GLB) |
 | `openkit-tenon-saw-props-b1` | Tenon/backsaw blanks: blade, back, handle, nut |
 | `openkit-thatcher-tools-props-b1` | Thatcher workshop tools |
 | `openkit-tavern-dressing-b1` | Tavern decorations |
@@ -257,7 +280,9 @@ The `packs/` folder contains **231** CC0-licensed medieval prop packs. Each pack
 | `openkit-wheelwright-props-b1` | Wheelwright workshop props |
 | `openkit-winding-sticks-props-b1` | Winding sticks workshop props |
 | `openkit-winery-props-b1` | Winery workshop props |
+| `openkit-wizard-observatory-b1` | 9 wizard observatory and sanctum pieces (FBX + GLB) |
 | `openkit-woodcarver-props-b1` | Woodcarver workshop props |
+| `openkit-woodland-glade-b1` | 9 woodland glade and garden pieces (FBX + GLB) |
 
 ## Coming in v0.3.1
 

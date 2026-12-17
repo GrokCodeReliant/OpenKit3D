@@ -1,0 +1,610 @@
+{
+  "pack": "openkit-forest-camp-b1",
+  "license": "CC0-1.0",
+  "units": "metres (1 unit = 1 m)",
+  "up": "Y (GLB and FBX)",
+  "grid": "4 m snap; camp_palisade_4m 4.00 m wide × 2.40 m high, pivot at the bottom centre of its bounds",
+  "facing": "GLB front +Z; raw FBX front −Z (FBX mesh = GLB mesh turned 180° about Y)",
+  "materials_mode": "slot colours only (no embedded or linked images), FBX path_mode STRIP; optional tiling albedos in tex/",
+  "engine_status": "3D ENGINE HOLD (pre-engine test; local geometry, GLB, FBX, UV, pivot and privacy checks passed)",
+  "camera_fade": "camp_palisade_4m and camp_tent_aframe are each one mesh with three opaque slots and closed shells; nothing on the palisade projects past its 4.00 m ends, so a per-renderer fade hides either piece in one step",
+  "renames": [],
+  "collision_check": "Names checked against the Open Kit 3D and 2D pack lists and earlier Open Kit families. The nearest existing items are an earlier camp props pack (bedroll, camp stool, hanging cook pot, wedge tent), a tent-maker props pack, a sign post pack and a fence and gate pack. Every file here uses the camp_ prefix, so no file name collides; the models here are new.",
+  "judgment_calls": [
+    "Pack and file names follow the requested camp_ underscore names rather than the earlier kit's prop-/wall- hyphen style.",
+    "The palisade pivot is the bottom centre of its bounds (as requested for every piece), not its back face; move it half its depth inward to put the back on a boundary line.",
+    "The signpost boards are one-sided and sit at clearly different heights (upper 1.62 to 1.80 m, lower 1.06 to 1.24 m, 0.38 m apart); each starts at the side of the post, and the lower board is turned 25 degrees toward the back.",
+    "Tent uprights stop under the ridge pole, and the fire's spit pole rests in the forks of the side posts.",
+    "The cairn is a plain trail marker of stacked stones with no inscription or symbol.",
+    "The fire has no flame mesh; the ash bed and charred tips use the pot's dark iron slot because the mesh already uses three slots.",
+    "The tent back wall, stump root flares and two bench moss tufts start 3 to 4 mm above the floor, overlapping the parts they lean on."
+  ],
+  "assets": [
+    {
+      "name": "camp_tent_aframe",
+      "files": [
+        "glb/camp_tent_aframe.glb",
+        "fbx/camp_tent_aframe.fbx"
+      ],
+      "tris": 1956,
+      "tris_glb": 1956,
+      "material_slots": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "size_m_w_h_d": [
+        2.338,
+        1.47,
+        3.438
+      ],
+      "pivot": "bottom centre of the bounds (x and z centred, base at y = 0)",
+      "budget_tris": 3500,
+      "category": "Props",
+      "facing": "door and open flaps toward the front; closed back wall at the back; ridge runs front to back",
+      "desc": "Pitched A-frame canvas tent, 2.0 m wide and 2.15 m long under the canvas, with a gentle sag along the ridge and the slopes, two stitched seam welts, a closed back wall and two front flaps pinned open. A timber ridge pole runs out past both ends on two uprights; guy lines run from the ridge-pole ends to two pegs, and six side pegs hold the hem loops. Inside: a ground sheet and a russet wool bedroll with its rolled head end tied by two canvas ties.",
+      "colliders": {
+        "axes": "GLB axes: x right, y up, z front; metres",
+        "note": "one convex shell over the canvas body from the ground to the ridge (the ridge-pole ends, guy lines and pegs have no collider). Camera occlusion fade: the canvas, back wall and flaps are one mesh with closed shells, so a per-renderer fade hides the whole tent at once.",
+        "shells": [
+          {
+            "type": "convex_mesh",
+            "bounds_center_m": [
+              0.0,
+              0.735,
+              0.0173
+            ],
+            "bounds_size_m": [
+              2.04,
+              1.47,
+              2.1546
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "camp_fire_spit",
+      "files": [
+        "glb/camp_fire_spit.glb",
+        "fbx/camp_fire_spit.fbx"
+      ],
+      "tris": 1624,
+      "tris_glb": 1624,
+      "material_slots": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "size_m_w_h_d": [
+        1.705,
+        0.999,
+        1.433
+      ],
+      "pivot": "bottom centre of the bounds (x and z centred, base at y = 0)",
+      "budget_tris": 2500,
+      "category": "Props",
+      "facing": "spit pole runs left to right; spare logs at the back right",
+      "desc": "Ring of eleven field stones round a domed ash bed, five leaning logs with charred tips under a cast-iron cooking pot. The pot hangs by its bail from a hook on a horizontal spit pole that rests in two forked timber side posts. Two spare logs lie stacked beside the ring.",
+      "colliders": {
+        "axes": "GLB axes: x right, y up, z front; metres",
+        "note": "a low 10-sided cylinder over the stone ring and logs, a box round each forked post, a box along the spit pole, a convex shell round the pot and bail, and a box over the two spare logs.",
+        "shells": [
+          {
+            "type": "convex_mesh",
+            "bounds_center_m": [
+              -0.0075,
+              0.08,
+              0.1422
+            ],
+            "bounds_size_m": [
+              1.2,
+              0.16,
+              1.1412
+            ]
+          },
+          {
+            "type": "box",
+            "center_m": [
+              -0.8075,
+              0.5,
+              0.1422
+            ],
+            "size_m": [
+              0.12,
+              1.0,
+              0.2
+            ]
+          },
+          {
+            "type": "box",
+            "center_m": [
+              0.7925,
+              0.5,
+              0.1422
+            ],
+            "size_m": [
+              0.12,
+              1.0,
+              0.2
+            ]
+          },
+          {
+            "type": "box",
+            "center_m": [
+              -0.0075,
+              0.905,
+              0.1422
+            ],
+            "size_m": [
+              1.6,
+              0.07,
+              0.07
+            ]
+          },
+          {
+            "type": "convex_mesh",
+            "bounds_center_m": [
+              -0.0075,
+              0.6189,
+              0.1422
+            ],
+            "bounds_size_m": [
+              0.372,
+              0.3578,
+              0.3412
+            ]
+          },
+          {
+            "type": "box",
+            "center_m": [
+              0.5325,
+              0.11,
+              -0.6278
+            ],
+            "size_m": [
+              0.64,
+              0.22,
+              0.18
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "camp_log_bench",
+      "files": [
+        "glb/camp_log_bench.glb",
+        "fbx/camp_log_bench.fbx"
+      ],
+      "tris": 636,
+      "tris_glb": 636,
+      "material_slots": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "size_m_w_h_d": [
+        1.81,
+        0.447,
+        0.564
+      ],
+      "pivot": "bottom centre of the bounds (x and z centred, base at y = 0)",
+      "budget_tris": 2500,
+      "category": "Props",
+      "facing": "long side toward the front; seat usable from both sides",
+      "desc": "Hewn half-log bench, 1.80 m long with the seat face at 0.45 m: a bark-sided half log with a flat hewn top, a seasoning check along the seat and three bark knots, resting in the curved notches of two timber cradle blocks. Moss tufts sit on the block shoulders, at the block feet and on the bark.",
+      "colliders": {
+        "axes": "GLB axes: x right, y up, z front; metres",
+        "note": "one box for the bench, 1.81 x 0.45 m in plan and 0.45 m high (moss tufts and knots sit inside or within a few cm of it).",
+        "shells": [
+          {
+            "type": "box",
+            "center_m": [
+              0.0,
+              0.2233,
+              -0.0481
+            ],
+            "size_m": [
+              1.81,
+              0.4465,
+              0.444
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "camp_woodpile_stump",
+      "files": [
+        "glb/camp_woodpile_stump.glb",
+        "fbx/camp_woodpile_stump.fbx"
+      ],
+      "tris": 2022,
+      "tris_glb": 2022,
+      "material_slots": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "size_m_w_h_d": [
+        2.099,
+        1.0,
+        0.791
+      ],
+      "pivot": "bottom centre of the bounds (x and z centred, base at y = 0)",
+      "budget_tris": 2500,
+      "category": "Props",
+      "facing": "wood ends toward the front; rack on the left, stump on the right",
+      "desc": "Timber firewood rack (four posts, two ground rails and two top ties) stacked with nine rows of split firewood in alternating wedge orientations, beside a heavy chopping stump with three root flares, a pale cut top with a split line, and a steel splitting wedge driven into the top. Five wood chips lie on the ground.",
+      "colliders": {
+        "axes": "GLB axes: x right, y up, z front; metres",
+        "note": "one box for the rack and its stacked wood, and an 8-sided cylinder over the stump and wedge (root flares and wood chips have no collider).",
+        "shells": [
+          {
+            "type": "box",
+            "center_m": [
+              -0.4596,
+              0.5,
+              -0.0568
+            ],
+            "size_m": [
+              1.18,
+              1.0,
+              0.5
+            ]
+          },
+          {
+            "type": "convex_mesh",
+            "bounds_center_m": [
+              0.6104,
+              0.3,
+              -0.0568
+            ],
+            "bounds_size_m": [
+              0.62,
+              0.6,
+              0.62
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "camp_supply_pack",
+      "files": [
+        "glb/camp_supply_pack.glb",
+        "fbx/camp_supply_pack.fbx"
+      ],
+      "tris": 2148,
+      "tris_glb": 2148,
+      "material_slots": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "size_m_w_h_d": [
+        1.322,
+        0.621,
+        0.834
+      ],
+      "pivot": "bottom centre of the bounds (x and z centred, base at y = 0)",
+      "budget_tris": 2500,
+      "category": "Props",
+      "facing": "pack front pocket and the bedroll toward the front; pack on the left, sack on the right",
+      "desc": "Camp clutter group: a strapped canvas travel pack with a cinched top, top flap, front pocket, two buckled straps and shoulder straps, leaning on a slatted wooden supply crate with corner battens, a lid and a rope handle; a coil of rope on the lid; a rolled russet wool bedroll with two canvas ties in front; and a tied canvas sack beside the crate.",
+      "colliders": {
+        "axes": "GLB axes: x right, y up, z front; metres",
+        "note": "a box for the crate (the rope coil sits on its lid), a convex shell over the leaning pack, a box for the bedroll and an 8-sided cylinder for the sack.",
+        "shells": [
+          {
+            "type": "box",
+            "center_m": [
+              0.021,
+              0.205,
+              -0.1889
+            ],
+            "size_m": [
+              0.58,
+              0.41,
+              0.46
+            ]
+          },
+          {
+            "type": "convex_mesh",
+            "bounds_center_m": [
+              -0.4672,
+              0.3138,
+              -0.1424
+            ],
+            "bounds_size_m": [
+              0.3877,
+              0.6137,
+              0.3471
+            ]
+          },
+          {
+            "type": "box",
+            "center_m": [
+              -0.269,
+              0.1,
+              0.3011
+            ],
+            "size_m": [
+              0.72,
+              0.2,
+              0.21
+            ]
+          },
+          {
+            "type": "convex_mesh",
+            "bounds_center_m": [
+              0.511,
+              0.195,
+              -0.1189
+            ],
+            "bounds_size_m": [
+              0.3,
+              0.39,
+              0.3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "camp_trail_signpost",
+      "files": [
+        "glb/camp_trail_signpost.glb",
+        "fbx/camp_trail_signpost.fbx"
+      ],
+      "tris": 644,
+      "tris_glb": 644,
+      "material_slots": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "size_m_w_h_d": [
+        1.518,
+        2.16,
+        0.623
+      ],
+      "pivot": "bottom centre of the bounds (x and z centred, base at y = 0)",
+      "budget_tris": 2500,
+      "category": "Props",
+      "facing": "board faces toward the front and back; upper board points right, lower board points left and back",
+      "desc": "Weathered square timber trail post with a pyramid cap, set in a footing of nine field stones. Two blank arrow-tip boards: the upper one points right at 1.62 to 1.80 m; the lower one points left and is turned 25 degrees toward the back at 1.06 to 1.24 m. Each board starts at the side of the post, so neither board passes across it. Each board has a carved groove line and two peg heads.",
+      "colliders": {
+        "axes": "GLB axes: x right, y up, z front; metres",
+        "note": "a box round the post up to the cap and a low 8-sided cylinder over the stone footing; the two boards are above head height and have no collider.",
+        "shells": [
+          {
+            "type": "box",
+            "center_m": [
+              -0.0309,
+              1.08,
+              0.0178
+            ],
+            "size_m": [
+              0.14,
+              2.16,
+              0.14
+            ]
+          },
+          {
+            "type": "convex_mesh",
+            "bounds_center_m": [
+              -0.0309,
+              0.09,
+              0.0178
+            ],
+            "bounds_size_m": [
+              0.64,
+              0.18,
+              0.64
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "camp_stone_cairn",
+      "files": [
+        "glb/camp_stone_cairn.glb",
+        "fbx/camp_stone_cairn.fbx"
+      ],
+      "tris": 1188,
+      "tris_glb": 1188,
+      "material_slots": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "size_m_w_h_d": [
+        1.454,
+        0.924,
+        1.388
+      ],
+      "pivot": "bottom centre of the bounds (x and z centred, base at y = 0)",
+      "budget_tris": 2500,
+      "category": "Props",
+      "facing": "round; no one-sided front",
+      "desc": "Trail-marker cairn: eight flat field stones of graduating size stacked with small offsets and tilts up to a pointed capstone, on a low moss mound ringed by nine dark stones. Two moss pads grow on the lower ledges and three loose pebbles lie nearby.",
+      "colliders": {
+        "axes": "GLB axes: x right, y up, z front; metres",
+        "note": "a low 10-sided cylinder over the moss mound and ring stones and an 8-sided tapered cone over the stack (the three loose pebbles have no collider).",
+        "shells": [
+          {
+            "type": "convex_mesh",
+            "bounds_center_m": [
+              -0.0202,
+              0.06,
+              -0.0739
+            ],
+            "bounds_size_m": [
+              1.28,
+              0.12,
+              1.2174
+            ]
+          },
+          {
+            "type": "convex_mesh",
+            "bounds_center_m": [
+              -0.0202,
+              0.5,
+              -0.0739
+            ],
+            "bounds_size_m": [
+              0.8,
+              1.0,
+              0.8
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "camp_water_station",
+      "files": [
+        "glb/camp_water_station.glb",
+        "fbx/camp_water_station.fbx"
+      ],
+      "tris": 1820,
+      "tris_glb": 1820,
+      "material_slots": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "size_m_w_h_d": [
+        1.139,
+        0.714,
+        0.941
+      ],
+      "pivot": "bottom centre of the bounds (x and z centred, base at y = 0)",
+      "budget_tris": 2500,
+      "category": "Props",
+      "facing": "tap and cup toward the front; cask axis runs front to back; basket on the right",
+      "desc": "Banded oak water cask lying on two notched chocks on a rectangular rail frame, with four tinned-iron hoops and a tap (horizontal pipe, down spout and a side lever) over a tin cup on the ground. Beside it: a coiled-strand basket with a bow handle and a tin ladle resting in it.",
+      "colliders": {
+        "axes": "GLB axes: x right, y up, z front; metres",
+        "note": "a box over the cask, chocks and rail frame, and an 8-sided cylinder over the basket (the ladle handle, tap and cup have no collider).",
+        "shells": [
+          {
+            "type": "box",
+            "center_m": [
+              -0.2677,
+              0.36,
+              -0.0707
+            ],
+            "size_m": [
+              0.64,
+              0.72,
+              0.84
+            ]
+          },
+          {
+            "type": "convex_mesh",
+            "bounds_center_m": [
+              0.3423,
+              0.165,
+              -0.0107
+            ],
+            "bounds_size_m": [
+              0.44,
+              0.33,
+              0.44
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "camp_palisade_4m",
+      "files": [
+        "glb/camp_palisade_4m.glb",
+        "fbx/camp_palisade_4m.fbx"
+      ],
+      "tris": 2456,
+      "tris_glb": 2456,
+      "material_slots": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "size_m_w_h_d": [
+        4.0,
+        2.4,
+        0.35
+      ],
+      "pivot": "bottom centre of the bounds (x and z centred, base at y = 0)",
+      "budget_tris": 3500,
+      "category": "Architecture",
+      "facing": "log faces toward the front; backing rails at the back",
+      "desc": "Modular camp palisade wall, exactly 4.00 m wide and 2.40 m high: sixteen upright bark logs of varied height with sharpened pale tips, rope lashings at two heights on the fourteen inner logs, and two hewn backing rails behind the logs.",
+      "colliders": {
+        "axes": "GLB axes: x right, y up, z front; metres",
+        "note": "one box for the whole segment, 4.00 x 2.40 x 0.34 m (log tips are inside it). Camera occlusion fade: one mesh, three opaque slots, closed shells; nothing projects past the 4.00 m ends, so a per-renderer fade hides the whole segment.",
+        "shells": [
+          {
+            "type": "box",
+            "center_m": [
+              0.0,
+              1.2,
+              -0.0049
+            ],
+            "size_m": [
+              4.0,
+              2.4,
+              0.34
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pack_files": [
+    "CONTACT_SHEET.png",
+    "CREDITS.md",
+    "HONEST_LOOK.md",
+    "LICENSE",
+    "MANIFEST.json",
+    "README.md",
+    "SHA256SUMS",
+    "VALIDATION.json",
+    "fbx/camp_fire_spit.fbx",
+    "fbx/camp_log_bench.fbx",
+    "fbx/camp_palisade_4m.fbx",
+    "fbx/camp_stone_cairn.fbx",
+    "fbx/camp_supply_pack.fbx",
+    "fbx/camp_tent_aframe.fbx",
+    "fbx/camp_trail_signpost.fbx",
+    "fbx/camp_water_station.fbx",
+    "fbx/camp_woodpile_stump.fbx",
+    "glb/camp_fire_spit.glb",
+    "glb/camp_log_bench.glb",
+    "glb/camp_palisade_4m.glb",
+    "glb/camp_stone_cairn.glb",
+    "glb/camp_supply_pack.glb",
+    "glb/camp_tent_aframe.glb",
+    "glb/camp_trail_signpost.glb",
+    "glb/camp_water_station.glb",
+    "glb/camp_woodpile_stump.glb",
+    "tex/mat_bark_BaseColor.png",
+    "tex/mat_camp_timber_BaseColor.png",
+    "tex/mat_canvas_BaseColor.png",
+    "tex/mat_dark_stone_BaseColor.png",
+    "tex/mat_dark_timber_BaseColor.png",
+    "tex/mat_field_stone_BaseColor.png",
+    "tex/mat_grey_boards_BaseColor.png",
+    "tex/mat_hewn_wood_BaseColor.png",
+    "tex/mat_iron_BaseColor.png",
+    "tex/mat_moss_BaseColor.png",
+    "tex/mat_rope_BaseColor.png",
+    "tex/mat_steel_BaseColor.png",
+    "tex/mat_tin_BaseColor.png",
+    "tex/mat_wicker_BaseColor.png",
+    "tex/mat_wool_BaseColor.png"
+  ]
+}

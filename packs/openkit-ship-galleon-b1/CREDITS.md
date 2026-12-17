@@ -1,0 +1,1 @@
+Original procedural geometry by the Open Kit art team. Built with the kit's shared CC0 geometry helpers. Slot albedos are procedural noise. All shapes and colours are original work. Released under CC0 1.0.

@@ -1,0 +1,1276 @@
+{
+  "pack": "openkit-tavern-inn-b1",
+  "license": "CC0-1.0",
+  "units": "metres (1 BU = 1 m)",
+  "up": "Z (Blender) / Y (GLB, FBX)",
+  "grid_m": 4.0,
+  "materials_mode": "flat colour slots only (no embedded or linked images in GLB or FBX), FBX path_mode STRIP",
+  "engine_status": "3D ENGINE HOLD",
+  "renames": [],
+  "collision_check": "Names checked against the live Open Kit pack-folder list and the earlier Open Kit 3D plan folders. No live pack or asset uses the tavern_ stem or the names bar counter, trestle table, bench, chair, keg stand, hearth fireplace, tankard shelf, coat stand or timber wall. The nearest live pack (tavern-dressing) is a set of small tabletop and wall props with prop- kebab-case names (tankard, plate, jug, bowl, hanging sign, wall hook); this pack has no file name in common with it.",
+  "occlusion_fade": {
+    "pieces": [
+      "tavern_wall_timber_4m",
+      "tavern_hearth_fireplace"
+    ],
+    "structure": "one opaque mesh object per file, three slots, no geometry above 3.20 m; the wall collider is one solid box independent of the renderer",
+    "tested": false
+  },
+  "judgment_calls": [
+    "Asset names use the tavern_ snake_case stems set for this set. Earlier Open Kit 3D packs used prop-, wall- and tile- kebab-case names.",
+    "The pack name shares the word tavern with the earlier tavern-dressing pack; the two sets have different pieces and no shared file names.",
+    "The tankard rack is wall mounted; its pivot is the bottom of its end boards, so it is placed at a mounting height rather than on the floor.",
+    "The coat stand's three-legged foot is not symmetric, so the bounding-box pivot is about 0.1 m from the post centre (documented in the README).",
+    "The wall is dressed on the front face only; the back is plain plaster.",
+    "The hearth's fire opening is filled by its solid collider.",
+    "Facing in the raw exported frames: GLB front +Z, raw FBX front -Z (Y-up); the FBX copy is the GLB copy turned 180 deg about the vertical. No engine import frame has been measured yet.",
+    "Slot albedos in tex/ are optional and not referenced by the model materials."
+  ],
+  "assets": [
+    {
+      "name": "tavern_bar_counter_2m",
+      "files": [
+        "glb/tavern_bar_counter_2m.glb",
+        "fbx/tavern_bar_counter_2m.fbx"
+      ],
+      "tris": 1524,
+      "tri_cap": 2500,
+      "category": "Props",
+      "size_m_width_height_depth": [
+        2.0,
+        1.08,
+        0.76
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "GLB +Z, raw FBX -Z (Y-up)",
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "one box over the counter body and top, one box around the foot rail.",
+        "shells": [
+          {
+            "node": "tavern_bar_counter_2m-col-00",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.54,
+              -0.026
+            ],
+            "bounds_size": [
+              2.0,
+              1.08,
+              0.708
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              0.54,
+              -0.026
+            ],
+            "size": [
+              2.0,
+              1.08,
+              0.708
+            ]
+          },
+          {
+            "node": "tavern_bar_counter_2m-col-01",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.2,
+              0.3528
+            ],
+            "bounds_size": [
+              1.91,
+              0.057,
+              0.0543
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              0.2,
+              0.3528
+            ],
+            "size": [
+              1.91,
+              0.057,
+              0.0543
+            ]
+          }
+        ]
+      },
+      "desc": "oak, dark oak, iron"
+    },
+    {
+      "name": "tavern_trestle_table",
+      "files": [
+        "glb/tavern_trestle_table.glb",
+        "fbx/tavern_trestle_table.fbx"
+      ],
+      "tris": 768,
+      "tri_cap": 2500,
+      "category": "Props",
+      "size_m_width_height_depth": [
+        2.4,
+        0.765,
+        0.8
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "none (no one-sided front)",
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "one box for the top, one box for each A-frame trestle and one box for the stretcher. The space under the top is a real gap.",
+        "shells": [
+          {
+            "node": "tavern_trestle_table-col-00",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.71,
+              0.0
+            ],
+            "bounds_size": [
+              2.4,
+              0.11,
+              0.8
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              0.71,
+              0.0
+            ],
+            "size": [
+              2.4,
+              0.11,
+              0.8
+            ]
+          },
+          {
+            "node": "tavern_trestle_table-col-01",
+            "convex": true,
+            "bounds_center": [
+              0.8222,
+              0.324,
+              0.0
+            ],
+            "bounds_size": [
+              0.1485,
+              0.648,
+              0.76
+            ],
+            "type": "box",
+            "center": [
+              0.8222,
+              0.324,
+              0.0
+            ],
+            "size": [
+              0.1485,
+              0.648,
+              0.76
+            ]
+          },
+          {
+            "node": "tavern_trestle_table-col-02",
+            "convex": true,
+            "bounds_center": [
+              -0.8222,
+              0.324,
+              0.0
+            ],
+            "bounds_size": [
+              0.1485,
+              0.648,
+              0.76
+            ],
+            "type": "box",
+            "center": [
+              -0.8222,
+              0.324,
+              0.0
+            ],
+            "size": [
+              0.1485,
+              0.648,
+              0.76
+            ]
+          },
+          {
+            "node": "tavern_trestle_table-col-03",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.375,
+              0.0
+            ],
+            "bounds_size": [
+              1.544,
+              0.024,
+              0.124
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              0.375,
+              0.0
+            ],
+            "size": [
+              1.544,
+              0.024,
+              0.124
+            ]
+          }
+        ]
+      },
+      "desc": "oak, dark oak, iron"
+    },
+    {
+      "name": "tavern_bench",
+      "files": [
+        "glb/tavern_bench.glb",
+        "fbx/tavern_bench.fbx"
+      ],
+      "tris": 632,
+      "tri_cap": 2500,
+      "category": "Props",
+      "size_m_width_height_depth": [
+        2.0,
+        0.466,
+        0.312
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "none (no one-sided front)",
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "one box for the seat and aprons, one box for each slab leg and one box for the stretcher.",
+        "shells": [
+          {
+            "node": "tavern_bench-col-00",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.408,
+              0.0
+            ],
+            "bounds_size": [
+              2.0,
+              0.116,
+              0.312
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              0.408,
+              0.0
+            ],
+            "size": [
+              2.0,
+              0.116,
+              0.312
+            ]
+          },
+          {
+            "node": "tavern_bench-col-01",
+            "convex": true,
+            "bounds_center": [
+              0.72,
+              0.151,
+              0.0
+            ],
+            "bounds_size": [
+              0.06,
+              0.302,
+              0.28
+            ],
+            "type": "box",
+            "center": [
+              0.72,
+              0.151,
+              0.0
+            ],
+            "size": [
+              0.06,
+              0.302,
+              0.28
+            ]
+          },
+          {
+            "node": "tavern_bench-col-02",
+            "convex": true,
+            "bounds_center": [
+              -0.72,
+              0.151,
+              0.0
+            ],
+            "bounds_size": [
+              0.06,
+              0.302,
+              0.28
+            ],
+            "type": "box",
+            "center": [
+              -0.72,
+              0.151,
+              0.0
+            ],
+            "size": [
+              0.06,
+              0.302,
+              0.28
+            ]
+          },
+          {
+            "node": "tavern_bench-col-03",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.235,
+              0.0
+            ],
+            "bounds_size": [
+              1.47,
+              0.07,
+              0.05
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              0.235,
+              0.0
+            ],
+            "size": [
+              1.47,
+              0.07,
+              0.05
+            ]
+          }
+        ]
+      },
+      "desc": "oak, dark oak, iron"
+    },
+    {
+      "name": "tavern_chair",
+      "files": [
+        "glb/tavern_chair.glb",
+        "fbx/tavern_chair.fbx"
+      ],
+      "tris": 944,
+      "tri_cap": 2500,
+      "category": "Props",
+      "size_m_width_height_depth": [
+        0.47,
+        1.16,
+        0.485
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "GLB +Z, raw FBX -Z (Y-up)",
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "one box for the seat and legs, one box for the back.",
+        "shells": [
+          {
+            "node": "tavern_chair-col-00",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.235,
+              0.0225
+            ],
+            "bounds_size": [
+              0.47,
+              0.47,
+              0.44
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              0.235,
+              0.0225
+            ],
+            "size": [
+              0.47,
+              0.47,
+              0.44
+            ]
+          },
+          {
+            "node": "tavern_chair-col-01",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.88,
+              -0.2125
+            ],
+            "bounds_size": [
+              0.45,
+              0.56,
+              0.06
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              0.88,
+              -0.2125
+            ],
+            "size": [
+              0.45,
+              0.56,
+              0.06
+            ]
+          }
+        ]
+      },
+      "desc": "oak, dark oak, iron"
+    },
+    {
+      "name": "tavern_keg_stand",
+      "files": [
+        "glb/tavern_keg_stand.glb",
+        "fbx/tavern_keg_stand.fbx"
+      ],
+      "tris": 2392,
+      "tri_cap": 2500,
+      "category": "Props",
+      "size_m_width_height_depth": [
+        0.82,
+        1.1943,
+        0.9396
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "GLB +Z, raw FBX -Z (Y-up)",
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "one box over the frame and both kegs, one box over the spigots and one box for the drip bucket.",
+        "shells": [
+          {
+            "node": "tavern_keg_stand-col-00",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.5971,
+              -0.1448
+            ],
+            "bounds_size": [
+              0.82,
+              1.1943,
+              0.65
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              0.5971,
+              -0.1448
+            ],
+            "size": [
+              0.82,
+              1.1943,
+              0.65
+            ]
+          },
+          {
+            "node": "tavern_keg_stand-col-01",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.7347,
+              0.2312
+            ],
+            "bounds_size": [
+              0.8,
+              0.8693,
+              0.178
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              0.7347,
+              0.2312
+            ],
+            "size": [
+              0.8,
+              0.8693,
+              0.178
+            ]
+          },
+          {
+            "node": "tavern_keg_stand-col-02",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.11,
+              0.336
+            ],
+            "bounds_size": [
+              0.82,
+              0.22,
+              0.2676
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              0.11,
+              0.336
+            ],
+            "size": [
+              0.82,
+              0.22,
+              0.2676
+            ]
+          }
+        ]
+      },
+      "desc": "oak, dark oak, iron"
+    },
+    {
+      "name": "tavern_hearth_fireplace",
+      "files": [
+        "glb/tavern_hearth_fireplace.glb",
+        "fbx/tavern_hearth_fireplace.fbx"
+      ],
+      "tris": 2844,
+      "tri_cap": 3500,
+      "category": "Architecture",
+      "size_m_width_height_depth": [
+        2.72,
+        3.2,
+        1.25
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "GLB +Z, raw FBX -Z (Y-up)",
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "a low box for the hearth slab, one solid box over the stone breast, mantel and chimney breast (the fire opening is filled), and one box for the log pile.",
+        "shells": [
+          {
+            "node": "tavern_hearth_fireplace-col-00",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.0314,
+              0.0
+            ],
+            "bounds_size": [
+              2.6,
+              0.0627,
+              1.25
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              0.0314,
+              0.0
+            ],
+            "size": [
+              2.6,
+              0.0627,
+              1.25
+            ]
+          },
+          {
+            "node": "tavern_hearth_fireplace-col-01",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              1.625,
+              -0.1212
+            ],
+            "bounds_size": [
+              2.72,
+              3.15,
+              1.0076
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              1.625,
+              -0.1212
+            ],
+            "size": [
+              2.72,
+              3.15,
+              1.0076
+            ]
+          },
+          {
+            "node": "tavern_hearth_fireplace-col-02",
+            "convex": true,
+            "bounds_center": [
+              1.05,
+              0.218,
+              0.4372
+            ],
+            "bounds_size": [
+              0.5,
+              0.336,
+              0.3756
+            ],
+            "type": "box",
+            "center": [
+              1.05,
+              0.218,
+              0.4372
+            ],
+            "size": [
+              0.5,
+              0.336,
+              0.3756
+            ]
+          }
+        ]
+      },
+      "desc": "sandstone, oak, iron"
+    },
+    {
+      "name": "tavern_tankard_shelf",
+      "files": [
+        "glb/tavern_tankard_shelf.glb",
+        "fbx/tavern_tankard_shelf.fbx"
+      ],
+      "tris": 2044,
+      "tri_cap": 2500,
+      "category": "Props",
+      "size_m_width_height_depth": [
+        1.4,
+        0.95,
+        0.255
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "GLB +Z, raw FBX -Z (Y-up)",
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "one solid box over the rack and its contents.",
+        "shells": [
+          {
+            "node": "tavern_tankard_shelf-col-00",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.475,
+              0.0
+            ],
+            "bounds_size": [
+              1.4,
+              0.95,
+              0.255
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              0.475,
+              0.0
+            ],
+            "size": [
+              1.4,
+              0.95,
+              0.255
+            ]
+          }
+        ]
+      },
+      "desc": "oak, stoneware, pewter"
+    },
+    {
+      "name": "tavern_coat_stand",
+      "files": [
+        "glb/tavern_coat_stand.glb",
+        "fbx/tavern_coat_stand.fbx"
+      ],
+      "tris": 1088,
+      "tri_cap": 2500,
+      "category": "Props",
+      "size_m_width_height_depth": [
+        0.7203,
+        1.88,
+        0.8317
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "none (no one-sided front)",
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "a convex hull over the tripod foot, a slim box for the post and a convex hull over the two peg tiers.",
+        "shells": [
+          {
+            "node": "tavern_coat_stand-col-00",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.131,
+              0.0
+            ],
+            "bounds_size": [
+              0.7204,
+              0.262,
+              0.8318
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                -0.0478,
+                0.262,
+                -0.0
+              ],
+              [
+                -0.0578,
+                0.262,
+                -0.0306
+              ],
+              [
+                -0.0838,
+                0.262,
+                -0.0495
+              ],
+              [
+                -0.1159,
+                0.262,
+                -0.0495
+              ],
+              [
+                -0.1419,
+                0.262,
+                -0.0306
+              ],
+              [
+                -0.1518,
+                0.262,
+                -0.0
+              ],
+              [
+                -0.1419,
+                0.262,
+                0.0306
+              ],
+              [
+                -0.1159,
+                0.262,
+                0.0495
+              ],
+              [
+                -0.0838,
+                0.262,
+                0.0495
+              ],
+              [
+                -0.0578,
+                0.262,
+                0.0306
+              ],
+              [
+                0.3073,
+                0.0859,
+                -0.025
+              ],
+              [
+                0.3073,
+                0.0859,
+                0.025
+              ],
+              [
+                0.3602,
+                0.0,
+                0.035
+              ],
+              [
+                0.3602,
+                0.0,
+                -0.035
+              ],
+              [
+                0.3602,
+                0.045,
+                0.035
+              ],
+              [
+                0.3602,
+                0.045,
+                -0.035
+              ],
+              [
+                -0.3251,
+                0.0859,
+                -0.3401
+              ],
+              [
+                -0.2818,
+                0.0859,
+                -0.3651
+              ],
+              [
+                -0.2995,
+                0.0,
+                -0.4159
+              ],
+              [
+                -0.3602,
+                0.0,
+                -0.3809
+              ],
+              [
+                -0.2995,
+                0.045,
+                -0.4159
+              ],
+              [
+                -0.3602,
+                0.045,
+                -0.3809
+              ],
+              [
+                -0.2818,
+                0.0859,
+                0.3651
+              ],
+              [
+                -0.3251,
+                0.0859,
+                0.3401
+              ],
+              [
+                -0.3602,
+                0.0,
+                0.3809
+              ],
+              [
+                -0.2995,
+                0.0,
+                0.4159
+              ],
+              [
+                -0.3602,
+                0.045,
+                0.3809
+              ],
+              [
+                -0.2995,
+                0.045,
+                0.4159
+              ]
+            ]
+          },
+          {
+            "node": "tavern_coat_stand-col-01",
+            "convex": true,
+            "bounds_center": [
+              -0.0998,
+              0.83,
+              0.0
+            ],
+            "bounds_size": [
+              0.1,
+              1.14,
+              0.099
+            ],
+            "type": "box",
+            "center": [
+              -0.0998,
+              0.83,
+              0.0
+            ],
+            "size": [
+              0.1,
+              1.14,
+              0.099
+            ]
+          },
+          {
+            "node": "tavern_coat_stand-col-02",
+            "convex": true,
+            "bounds_center": [
+              -0.0998,
+              1.63,
+              0.0
+            ],
+            "bounds_size": [
+              0.3497,
+              0.5,
+              0.3938
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                -0.0688,
+                1.38,
+                -0.0
+              ],
+              [
+                -0.0748,
+                1.38,
+                -0.0182
+              ],
+              [
+                -0.0903,
+                1.38,
+                -0.0295
+              ],
+              [
+                -0.1094,
+                1.38,
+                -0.0295
+              ],
+              [
+                -0.1249,
+                1.38,
+                -0.0182
+              ],
+              [
+                -0.1308,
+                1.38,
+                -0.0
+              ],
+              [
+                -0.1249,
+                1.38,
+                0.0182
+              ],
+              [
+                -0.1094,
+                1.38,
+                0.0295
+              ],
+              [
+                -0.0903,
+                1.38,
+                0.0295
+              ],
+              [
+                -0.0748,
+                1.38,
+                0.0182
+              ],
+              [
+                -0.0838,
+                1.875,
+                -0.0
+              ],
+              [
+                -0.0949,
+                1.875,
+                -0.0152
+              ],
+              [
+                -0.1048,
+                1.875,
+                -0.0152
+              ],
+              [
+                -0.1158,
+                1.875,
+                -0.0
+              ],
+              [
+                -0.1128,
+                1.875,
+                0.0094
+              ],
+              [
+                -0.0869,
+                1.875,
+                0.0094
+              ],
+              [
+                -0.0998,
+                1.88,
+                -0.0
+              ],
+              [
+                0.07,
+                1.8204,
+                -0.0726
+              ],
+              [
+                0.075,
+                1.8082,
+                -0.083
+              ],
+              [
+                0.0707,
+                1.8031,
+                -0.0985
+              ],
+              [
+                0.0595,
+                1.8082,
+                -0.1099
+              ],
+              [
+                0.048,
+                1.8204,
+                -0.1107
+              ],
+              [
+                0.0429,
+                1.8327,
+                -0.1004
+              ],
+              [
+                0.0472,
+                1.8378,
+                -0.0849
+              ],
+              [
+                0.0584,
+                1.8327,
+                -0.0734
+              ],
+              [
+                -0.2476,
+                1.8204,
+                -0.1107
+              ],
+              [
+                -0.2592,
+                1.8082,
+                -0.1099
+              ],
+              [
+                -0.2704,
+                1.8031,
+                -0.0985
+              ],
+              [
+                -0.2747,
+                1.8082,
+                -0.083
+              ],
+              [
+                -0.2696,
+                1.8204,
+                -0.0726
+              ],
+              [
+                -0.2581,
+                1.8327,
+                -0.0734
+              ],
+              [
+                -0.2469,
+                1.8378,
+                -0.0849
+              ],
+              [
+                -0.2426,
+                1.8327,
+                -0.1004
+              ],
+              [
+                -0.1218,
+                1.8204,
+                0.1834
+              ],
+              [
+                -0.1154,
+                1.8082,
+                0.1929
+              ],
+              [
+                -0.0998,
+                1.8031,
+                0.1969
+              ],
+              [
+                -0.0843,
+                1.8082,
+                0.1929
+              ],
+              [
+                -0.0778,
+                1.8204,
+                0.1834
+              ],
+              [
+                -0.0843,
+                1.8327,
+                0.1738
+              ],
+              [
+                -0.0998,
+                1.8378,
+                0.1698
+              ],
+              [
+                -0.1154,
+                1.8327,
+                0.1738
+              ],
+              [
+                -0.0843,
+                1.5682,
+                -0.1929
+              ],
+              [
+                -0.0998,
+                1.5631,
+                -0.1969
+              ],
+              [
+                -0.1154,
+                1.5682,
+                -0.1929
+              ],
+              [
+                -0.2747,
+                1.5682,
+                0.083
+              ],
+              [
+                -0.2704,
+                1.5631,
+                0.0985
+              ],
+              [
+                -0.2592,
+                1.5682,
+                0.1099
+              ],
+              [
+                0.0595,
+                1.5682,
+                0.1099
+              ],
+              [
+                0.0707,
+                1.5631,
+                0.0985
+              ],
+              [
+                0.075,
+                1.5682,
+                0.083
+              ]
+            ]
+          }
+        ]
+      },
+      "desc": "oak, dark oak, iron"
+    },
+    {
+      "name": "tavern_wall_timber_4m",
+      "files": [
+        "glb/tavern_wall_timber_4m.glb",
+        "fbx/tavern_wall_timber_4m.fbx"
+      ],
+      "tris": 1012,
+      "tri_cap": 3500,
+      "category": "Architecture",
+      "size_m_width_height_depth": [
+        4.0,
+        3.2,
+        0.226
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "GLB +Z, raw FBX -Z (Y-up)",
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "one solid box over the full 4 m module.",
+        "shells": [
+          {
+            "node": "tavern_wall_timber_4m-col-00",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              1.6,
+              0.0
+            ],
+            "bounds_size": [
+              4.0,
+              3.2,
+              0.226
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              1.6,
+              0.0
+            ],
+            "size": [
+              4.0,
+              3.2,
+              0.226
+            ]
+          }
+        ]
+      },
+      "desc": "lime plaster, dark oak, oak"
+    }
+  ],
+  "pack_files": [
+    "CONTACT_SHEET.png",
+    "CREDITS.md",
+    "HONEST_LOOK.md",
+    "LICENSE",
+    "MANIFEST.json",
+    "README.md",
+    "VALIDATION.json",
+    "glb/tavern_bar_counter_2m.glb",
+    "glb/tavern_bench.glb",
+    "glb/tavern_chair.glb",
+    "glb/tavern_coat_stand.glb",
+    "glb/tavern_hearth_fireplace.glb",
+    "glb/tavern_keg_stand.glb",
+    "glb/tavern_tankard_shelf.glb",
+    "glb/tavern_trestle_table.glb",
+    "glb/tavern_wall_timber_4m.glb",
+    "fbx/tavern_bar_counter_2m.fbx",
+    "fbx/tavern_bench.fbx",
+    "fbx/tavern_chair.fbx",
+    "fbx/tavern_coat_stand.fbx",
+    "fbx/tavern_hearth_fireplace.fbx",
+    "fbx/tavern_keg_stand.fbx",
+    "fbx/tavern_tankard_shelf.fbx",
+    "fbx/tavern_trestle_table.fbx",
+    "fbx/tavern_wall_timber_4m.fbx",
+    "tex/mat_dark_oak_BaseColor.png",
+    "tex/mat_iron_BaseColor.png",
+    "tex/mat_lime_plaster_BaseColor.png",
+    "tex/mat_oak_BaseColor.png",
+    "tex/mat_pewter_BaseColor.png",
+    "tex/mat_sandstone_BaseColor.png",
+    "tex/mat_stoneware_BaseColor.png",
+    "SHA256SUMS"
+  ]
+}

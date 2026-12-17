@@ -1,0 +1,907 @@
+{
+  "pack": "openkit-scifi-corridor-b1",
+  "license": "CC0-1.0",
+  "units": "metres (1 BU = 1 m)",
+  "up": "Z (Blender) / Y (GLB, FBX)",
+  "grid_m": 4.0,
+  "materials_mode": "flat colour slots only (no embedded or linked images in GLB or FBX), FBX path_mode STRIP",
+  "engine_status": "3D ENGINE HOLD",
+  "renames": [],
+  "collision_check": "Names checked against the live OpenKit3D pack-folder list and the earlier Open Kit 3D plan folders. No live pack or asset is named for scifi, corridor, deck plate, bulkhead, airlock, ceiling duct, cargo crate, control console, canister rack, hazard barrier or wall locker. The nearest live pack (cart-crate) is a timber cart and crate set with different pieces and names.",
+  "judgment_calls": [
+    "Asset names use the scifi_ snake_case stems set for this set. Earlier Open Kit 3D packs used prop-, wall- and tile- kebab-case names.",
+    "The deck plate, bulkhead, arch and ceiling duct are 4 m modules on a 4 m grid, not the 1.5 m cell of the earlier medieval kit modules.",
+    "The deck plate uses a floor_top pivot (walking surface at height 0, plate extends 0.20 m below). All other pieces are bottom-centre.",
+    "Facing in the raw exported frames: GLB front +Z, raw FBX front -Z (Y-up); the FBX copy is the GLB copy turned 180 deg about the vertical. No engine import frame has been measured yet.",
+    "The deck plate collider is one solid box over the whole cell; the grate bays are filled. The bulkhead service bay is filled by its solid collider.",
+    "The arch opening and the space under the hazard barrier rail are real collider gaps.",
+    "The ceiling duct hung across a 4 m cell passes into the bulkheads at both ends; there is no separate end bracket.",
+    "Slot albedos in tex/ are optional and not referenced by the model materials."
+  ],
+  "assets": [
+    {
+      "name": "scifi_floor_deck_4m",
+      "files": [
+        "glb/scifi_floor_deck_4m.glb",
+        "fbx/scifi_floor_deck_4m.fbx"
+      ],
+      "tris": 1888,
+      "tri_cap": 3500,
+      "category": "Architecture",
+      "size_m_width_height_depth": [
+        4.0,
+        0.2,
+        4.0
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "floor_top (walking surface at height 0, centred)",
+      "front": "none (no one-sided front)",
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "one solid box over the whole 4 x 4 m cell, top at the walking surface. The grate bays are filled by the collider.",
+        "shells": [
+          {
+            "node": "scifi_floor_deck_4m-col-00",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              -0.1,
+              0.0
+            ],
+            "bounds_size": [
+              4.0,
+              0.2,
+              4.0
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              -0.1,
+              0.0
+            ],
+            "size": [
+              4.0,
+              0.2,
+              4.0
+            ]
+          }
+        ]
+      },
+      "desc": "hull, gunmetal, teal"
+    },
+    {
+      "name": "scifi_wall_bulkhead_4m",
+      "files": [
+        "glb/scifi_wall_bulkhead_4m.glb",
+        "fbx/scifi_wall_bulkhead_4m.fbx"
+      ],
+      "tris": 988,
+      "tri_cap": 3500,
+      "category": "Architecture",
+      "size_m_width_height_depth": [
+        4.0,
+        3.2,
+        0.495
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "GLB +Z, raw FBX -Z (Y-up)",
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "one solid box for the whole wall. The service bay recess is filled by the collider.",
+        "shells": [
+          {
+            "node": "scifi_wall_bulkhead_4m-col-00",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              1.6,
+              -0.0075
+            ],
+            "bounds_size": [
+              4.0,
+              3.2,
+              0.48
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              1.6,
+              -0.0075
+            ],
+            "size": [
+              4.0,
+              3.2,
+              0.48
+            ]
+          }
+        ]
+      },
+      "desc": "hull, gunmetal, teal"
+    },
+    {
+      "name": "scifi_airlock_arch_4m",
+      "files": [
+        "glb/scifi_airlock_arch_4m.glb",
+        "fbx/scifi_airlock_arch_4m.fbx"
+      ],
+      "tris": 640,
+      "tri_cap": 3500,
+      "category": "Architecture",
+      "size_m_width_height_depth": [
+        4.0,
+        3.2,
+        0.624
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "both faces dressed the same",
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "two jamb boxes, a lintel box and two corner wedges. The opening (2.22 m clear at the floor) is a real gap down to the floor.",
+        "shells": [
+          {
+            "node": "scifi_airlock_arch_4m-col-00",
+            "convex": true,
+            "bounds_center": [
+              -1.555,
+              1.6,
+              0.0
+            ],
+            "bounds_size": [
+              0.89,
+              3.2,
+              0.624
+            ],
+            "type": "box",
+            "center": [
+              -1.555,
+              1.6,
+              0.0
+            ],
+            "size": [
+              0.89,
+              3.2,
+              0.624
+            ]
+          },
+          {
+            "node": "scifi_airlock_arch_4m-col-01",
+            "convex": true,
+            "bounds_center": [
+              1.555,
+              1.6,
+              0.0
+            ],
+            "bounds_size": [
+              0.89,
+              3.2,
+              0.624
+            ],
+            "type": "box",
+            "center": [
+              1.555,
+              1.6,
+              0.0
+            ],
+            "size": [
+              0.89,
+              3.2,
+              0.624
+            ]
+          },
+          {
+            "node": "scifi_airlock_arch_4m-col-02",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              2.905,
+              0.0
+            ],
+            "bounds_size": [
+              2.22,
+              0.59,
+              0.624
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              2.905,
+              0.0
+            ],
+            "size": [
+              2.22,
+              0.59,
+              0.624
+            ]
+          },
+          {
+            "node": "scifi_airlock_arch_4m-col-03",
+            "convex": true,
+            "bounds_center": [
+              -0.93,
+              2.4,
+              0.0
+            ],
+            "bounds_size": [
+              0.36,
+              0.42,
+              0.624
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                -1.11,
+                2.19,
+                0.312
+              ],
+              [
+                -1.11,
+                2.61,
+                0.312
+              ],
+              [
+                -1.11,
+                2.19,
+                -0.312
+              ],
+              [
+                -1.11,
+                2.61,
+                -0.312
+              ],
+              [
+                -0.75,
+                2.19,
+                0.312
+              ],
+              [
+                -0.75,
+                2.61,
+                0.312
+              ],
+              [
+                -0.75,
+                2.19,
+                -0.312
+              ],
+              [
+                -0.75,
+                2.61,
+                -0.312
+              ]
+            ]
+          },
+          {
+            "node": "scifi_airlock_arch_4m-col-04",
+            "convex": true,
+            "bounds_center": [
+              0.93,
+              2.4,
+              0.0
+            ],
+            "bounds_size": [
+              0.36,
+              0.42,
+              0.624
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                0.75,
+                2.19,
+                0.312
+              ],
+              [
+                0.75,
+                2.61,
+                0.312
+              ],
+              [
+                0.75,
+                2.19,
+                -0.312
+              ],
+              [
+                0.75,
+                2.61,
+                -0.312
+              ],
+              [
+                1.11,
+                2.19,
+                0.312
+              ],
+              [
+                1.11,
+                2.61,
+                0.312
+              ],
+              [
+                1.11,
+                2.19,
+                -0.312
+              ],
+              [
+                1.11,
+                2.61,
+                -0.312
+              ]
+            ]
+          }
+        ]
+      },
+      "desc": "hull, gunmetal, teal"
+    },
+    {
+      "name": "scifi_ceiling_duct_4m",
+      "files": [
+        "glb/scifi_ceiling_duct_4m.glb",
+        "fbx/scifi_ceiling_duct_4m.fbx"
+      ],
+      "tris": 912,
+      "tri_cap": 3500,
+      "category": "Architecture",
+      "size_m_width_height_depth": [
+        4.0,
+        0.78,
+        1.06
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "none (no one-sided front)",
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "one box around the truss and duct.",
+        "shells": [
+          {
+            "node": "scifi_ceiling_duct_4m-col-00",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.39,
+              0.0
+            ],
+            "bounds_size": [
+              4.0,
+              0.78,
+              1.06
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              0.39,
+              0.0
+            ],
+            "size": [
+              4.0,
+              0.78,
+              1.06
+            ]
+          }
+        ]
+      },
+      "desc": "hull, gunmetal, teal"
+    },
+    {
+      "name": "scifi_cargo_crate",
+      "files": [
+        "glb/scifi_cargo_crate.glb",
+        "fbx/scifi_cargo_crate.fbx"
+      ],
+      "tris": 748,
+      "tri_cap": 2500,
+      "category": "Props",
+      "size_m_width_height_depth": [
+        1.24,
+        0.81,
+        0.8
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "GLB +Z, raw FBX -Z (Y-up)",
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "one solid box.",
+        "shells": [
+          {
+            "node": "scifi_cargo_crate-col-00",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.4,
+              0.0
+            ],
+            "bounds_size": [
+              1.24,
+              0.8,
+              0.8
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              0.4,
+              0.0
+            ],
+            "size": [
+              1.24,
+              0.8,
+              0.8
+            ]
+          }
+        ]
+      },
+      "desc": "hull, gunmetal, amber"
+    },
+    {
+      "name": "scifi_control_console",
+      "files": [
+        "glb/scifi_control_console.glb",
+        "fbx/scifi_control_console.fbx"
+      ],
+      "tris": 376,
+      "tri_cap": 2500,
+      "category": "Props",
+      "size_m_width_height_depth": [
+        0.72,
+        1.4413,
+        0.58
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "GLB +Z, raw FBX -Z (Y-up)",
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "one box for the plinth and column, one convex hull for the head.",
+        "shells": [
+          {
+            "node": "scifi_control_console-col-00",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.42,
+              -0.02
+            ],
+            "bounds_size": [
+              0.72,
+              0.84,
+              0.54
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              0.42,
+              -0.02
+            ],
+            "size": [
+              0.72,
+              0.84,
+              0.54
+            ]
+          },
+          {
+            "node": "scifi_control_console-col-01",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              1.1406,
+              0.03
+            ],
+            "bounds_size": [
+              0.68,
+              0.6013,
+              0.52
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                -0.32,
+                0.84,
+                0.27
+              ],
+              [
+                -0.32,
+                0.84,
+                -0.23
+              ],
+              [
+                -0.32,
+                1.4,
+                -0.23
+              ],
+              [
+                -0.32,
+                1.44,
+                -0.13
+              ],
+              [
+                -0.32,
+                0.96,
+                0.29
+              ],
+              [
+                0.32,
+                0.84,
+                0.27
+              ],
+              [
+                0.32,
+                0.84,
+                -0.23
+              ],
+              [
+                0.32,
+                1.4,
+                -0.23
+              ],
+              [
+                0.32,
+                1.44,
+                -0.13
+              ],
+              [
+                0.32,
+                0.96,
+                0.29
+              ],
+              [
+                -0.34,
+                0.86,
+                0.24
+              ],
+              [
+                -0.34,
+                0.86,
+                -0.21
+              ],
+              [
+                -0.34,
+                1.36,
+                -0.21
+              ],
+              [
+                -0.34,
+                1.38,
+                -0.14
+              ],
+              [
+                -0.34,
+                0.98,
+                0.25
+              ],
+              [
+                0.34,
+                0.86,
+                0.24
+              ],
+              [
+                0.34,
+                0.86,
+                -0.21
+              ],
+              [
+                0.34,
+                1.36,
+                -0.21
+              ],
+              [
+                0.34,
+                1.38,
+                -0.14
+              ],
+              [
+                0.34,
+                0.98,
+                0.25
+              ],
+              [
+                -0.28,
+                1.4413,
+                -0.1015
+              ],
+              [
+                0.28,
+                1.4413,
+                -0.1015
+              ]
+            ]
+          }
+        ]
+      },
+      "desc": "hull, gunmetal, teal"
+    },
+    {
+      "name": "scifi_canister_rack",
+      "files": [
+        "glb/scifi_canister_rack.glb",
+        "fbx/scifi_canister_rack.fbx"
+      ],
+      "tris": 1352,
+      "tri_cap": 2500,
+      "category": "Props",
+      "size_m_width_height_depth": [
+        1.24,
+        1.58,
+        0.52
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "GLB +Z, raw FBX -Z (Y-up)",
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "one solid box over the frame and canisters.",
+        "shells": [
+          {
+            "node": "scifi_canister_rack-col-00",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.795,
+              0.0
+            ],
+            "bounds_size": [
+              1.24,
+              1.59,
+              0.52
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              0.795,
+              0.0
+            ],
+            "size": [
+              1.24,
+              1.59,
+              0.52
+            ]
+          }
+        ]
+      },
+      "desc": "hull, gunmetal, teal"
+    },
+    {
+      "name": "scifi_hazard_barrier",
+      "files": [
+        "glb/scifi_hazard_barrier.glb",
+        "fbx/scifi_hazard_barrier.fbx"
+      ],
+      "tris": 504,
+      "tri_cap": 2500,
+      "category": "Props",
+      "size_m_width_height_depth": [
+        1.64,
+        0.88,
+        0.32
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "GLB +Z, raw FBX -Z (Y-up)",
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "a low box for the foot rail, two boxes for the bollards and one box for the bumper rail. The space under the rail is a real gap above the foot rail.",
+        "shells": [
+          {
+            "node": "scifi_hazard_barrier-col-00",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.025,
+              0.0
+            ],
+            "bounds_size": [
+              1.64,
+              0.05,
+              0.32
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              0.025,
+              0.0
+            ],
+            "size": [
+              1.64,
+              0.05,
+              0.32
+            ]
+          },
+          {
+            "node": "scifi_hazard_barrier-col-01",
+            "convex": true,
+            "bounds_center": [
+              -0.66,
+              0.44,
+              0.0
+            ],
+            "bounds_size": [
+              0.2,
+              0.88,
+              0.32
+            ],
+            "type": "box",
+            "center": [
+              -0.66,
+              0.44,
+              0.0
+            ],
+            "size": [
+              0.2,
+              0.88,
+              0.32
+            ]
+          },
+          {
+            "node": "scifi_hazard_barrier-col-02",
+            "convex": true,
+            "bounds_center": [
+              0.66,
+              0.44,
+              0.0
+            ],
+            "bounds_size": [
+              0.2,
+              0.88,
+              0.32
+            ],
+            "type": "box",
+            "center": [
+              0.66,
+              0.44,
+              0.0
+            ],
+            "size": [
+              0.2,
+              0.88,
+              0.32
+            ]
+          },
+          {
+            "node": "scifi_hazard_barrier-col-03",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.55,
+              0.025
+            ],
+            "bounds_size": [
+              1.16,
+              0.22,
+              0.19
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              0.55,
+              0.025
+            ],
+            "size": [
+              1.16,
+              0.22,
+              0.19
+            ]
+          }
+        ]
+      },
+      "desc": "hull, gunmetal, amber"
+    },
+    {
+      "name": "scifi_wall_locker",
+      "files": [
+        "glb/scifi_wall_locker.glb",
+        "fbx/scifi_wall_locker.fbx"
+      ],
+      "tris": 436,
+      "tri_cap": 2500,
+      "category": "Props",
+      "size_m_width_height_depth": [
+        0.74,
+        2.12,
+        0.62
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "GLB +Z, raw FBX -Z (Y-up)",
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "one solid box.",
+        "shells": [
+          {
+            "node": "scifi_wall_locker-col-00",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              1.06,
+              0.0
+            ],
+            "bounds_size": [
+              0.74,
+              2.12,
+              0.62
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              1.06,
+              0.0
+            ],
+            "size": [
+              0.74,
+              2.12,
+              0.62
+            ]
+          }
+        ]
+      },
+      "desc": "hull, gunmetal, teal"
+    }
+  ],
+  "pack_files": [
+    "CONTACT_SHEET.png",
+    "CREDITS.md",
+    "HONEST_LOOK.md",
+    "LICENSE",
+    "MANIFEST.json",
+    "README.md",
+    "VALIDATION.json",
+    "glb/scifi_airlock_arch_4m.glb",
+    "glb/scifi_canister_rack.glb",
+    "glb/scifi_cargo_crate.glb",
+    "glb/scifi_ceiling_duct_4m.glb",
+    "glb/scifi_control_console.glb",
+    "glb/scifi_floor_deck_4m.glb",
+    "glb/scifi_hazard_barrier.glb",
+    "glb/scifi_wall_bulkhead_4m.glb",
+    "glb/scifi_wall_locker.glb",
+    "fbx/scifi_airlock_arch_4m.fbx",
+    "fbx/scifi_canister_rack.fbx",
+    "fbx/scifi_cargo_crate.fbx",
+    "fbx/scifi_ceiling_duct_4m.fbx",
+    "fbx/scifi_control_console.fbx",
+    "fbx/scifi_floor_deck_4m.fbx",
+    "fbx/scifi_hazard_barrier.fbx",
+    "fbx/scifi_wall_bulkhead_4m.fbx",
+    "fbx/scifi_wall_locker.fbx",
+    "tex/mat_amber_indicator_BaseColor.png",
+    "tex/mat_gunmetal_BaseColor.png",
+    "tex/mat_hull_brushed_BaseColor.png",
+    "tex/mat_teal_indicator_BaseColor.png",
+    "SHA256SUMS"
+  ]
+}

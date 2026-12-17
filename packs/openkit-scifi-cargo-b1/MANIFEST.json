@@ -1,0 +1,1112 @@
+{
+  "pack": "openkit-scifi-cargo-b1",
+  "license": "CC0-1.0",
+  "units": "metres (1 BU = 1 m)",
+  "up": "Z (Blender) / Y (GLB, FBX)",
+  "grid_m": 4.0,
+  "materials_mode": "flat colour slots only (no embedded or linked images in GLB or FBX), FBX path_mode STRIP",
+  "engine_status": "3D ENGINE HOLD",
+  "renames": [],
+  "collision_check": "Names checked against the OpenKit3D project folders, the earlier Open Kit 3D plan folders and every staged Open Kit pack manifest. No other pack or asset is named for cargo, hangar, container, hover pallet, drum rack, bollard, freight terminal, loading ramp, crane or deck plate, and every asset here carries the scifi_cargo_ prefix. The nearest packs (the sci-fi corridor, outpost and lab sets) share the scifi_ prefix and palette but no asset names.",
+  "judgment_calls": [
+    "Asset names use the scifi_cargo_ snake_case prefix so none can collide with the scifi_ names of the corridor, outpost and lab sets.",
+    "The wall, the deck plate and the crane rail are 4 m modules on a 4 m grid, matching the sci-fi corridor and outpost sets; the wall is 3.20 m tall like their walls. Panel seams are staggered and meet in T joints.",
+    "The deck plate uses a floor_top pivot (walking surface at height 0, plate extends 0.20 m below), the same convention as the earlier sci-fi deck plates. Its seams and channels are 4 cm deep and its collider is one solid walkable box. The tie-down channels stop short of the cell edge, and the amber edge strips run along the front and back edges only.",
+    "The crane rail pivot is the bottom of the hook, not the beam; place it at 1.72 m to put the beam top flush with a 3.20 m wall top. The trolley is fixed at one position on the rail.",
+    "Every other piece uses a bottom-centre pivot.",
+    "Facing in the raw exported frames: GLB front +Z, raw FBX front -Z (Y-up); the FBX copy is the GLB copy turned 180 deg about the vertical. No engine import frame has been measured yet. The deck plate, the pallet and the drum rack have no one-sided front.",
+    "Safety amber is the only accent colour; the set uses no teal.",
+    "The wall and the crane rail are tagged for camera occlusion fade; no fade shader has been tested.",
+    "The wall, container, pallet, drum rack and bollard colliders are single solid boxes that fill gaps (between drums, between posts, between pods). The ramp collider is a convex wedge matched to the rib tops and a wedge per curb.",
+    "Vertex positions are quantised to a 0.1 mm grid at export so raw FBX and GLB read-backs agree exactly after rounding.",
+    "Slot albedos in tex/ are optional and not referenced by the model materials; they use the same procedural recipe as the sci-fi corridor set's hull, gunmetal and amber albedos (so those three files are byte-identical to the corridor set's)."
+  ],
+  "assets": [
+    {
+      "name": "scifi_cargo_wall_4m",
+      "files": [
+        "glb/scifi_cargo_wall_4m.glb",
+        "fbx/scifi_cargo_wall_4m.fbx"
+      ],
+      "tris": 968,
+      "tri_cap": 3500,
+      "category": "Architecture",
+      "size_m_width_height_depth": [
+        4.0,
+        3.2,
+        0.42
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "GLB +Z, raw FBX -Z (Y-up): the ribbed amber-striped bay face",
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "one solid box over the whole wall (plinth, panels, columns, ribs and rear ribs). The wall blocks movement and shots over its full face.",
+        "shells": [
+          {
+            "node": "scifi_cargo_wall_4m_col_00",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              1.6,
+              0.0
+            ],
+            "bounds_size": [
+              4.0,
+              3.2,
+              0.42
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              1.6,
+              0.0
+            ],
+            "size": [
+              4.0,
+              3.2,
+              0.42
+            ]
+          }
+        ]
+      },
+      "desc": "Heavy hangar bulkhead wall: a gunmetal base plinth and top cap, hull cladding in two full-height side columns (each carrying a gunmetal rib) and three panel rows between them whose vertical seams are staggered so every seam meets in a T joint, a lower row with gunmetal bump bars and amber hazard stripes, a middle row with three gunmetal stiffener ribs, a header row with gunmetal louvre slats and a thin amber stripe under the cap, and two gunmetal service ribs on the back.",
+      "occlusion_fade": "tagged: fade this single opaque mesh (and its collider) when it sits between the camera and the bay; not tested with any fade shader"
+    },
+    {
+      "name": "scifi_cargo_floor_4m",
+      "files": [
+        "glb/scifi_cargo_floor_4m.glb",
+        "fbx/scifi_cargo_floor_4m.fbx"
+      ],
+      "tris": 1124,
+      "tri_cap": 3500,
+      "category": "Architecture",
+      "size_m_width_height_depth": [
+        4.0,
+        0.2,
+        4.0
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "floor_top (walking surface at height 0, centred in plan; plate extends 0.20 m below)",
+      "front": "none (no one-sided front)",
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "one solid walkable box over the whole 4 x 4 m cell, top face at the walking surface (height 0). Seams, channels and corner pockets are filled by the collider.",
+        "shells": [
+          {
+            "node": "scifi_cargo_floor_4m_col_00",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              -0.1,
+              0.0
+            ],
+            "bounds_size": [
+              4.0,
+              0.2,
+              4.0
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              -0.1,
+              0.0
+            ],
+            "size": [
+              4.0,
+              0.2,
+              4.0
+            ]
+          }
+        ]
+      },
+      "desc": "Walkable loading-bay deck plate, 4 × 4 m with its walking surface at height 0 and the plate extending 0.20 m below: a gunmetal sub-plate under hull plates with staggered seams, a hull border strip on every edge, two recessed tie-down channels that end short of the cell edge (each holding three gunmetal cleats), amber bay-edge strips along the front and back edges, and an open pocket in every corner holding an amber quarter disc (four neighbouring cells make one full disc).",
+      "walkable": "solid box collider, top face at height 0"
+    },
+    {
+      "name": "scifi_cargo_crane_4m",
+      "files": [
+        "glb/scifi_cargo_crane_4m.glb",
+        "fbx/scifi_cargo_crane_4m.fbx"
+      ],
+      "tris": 768,
+      "tri_cap": 3500,
+      "category": "Architecture",
+      "size_m_width_height_depth": [
+        4.0,
+        1.48,
+        0.545
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre of the hook (0,0,0)",
+      "front": "GLB +Z, raw FBX -Z (Y-up): the side with the amber web dashes and housing band",
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "one box over the beam, flanges, hanger plates and wheels, one convex hull over the hoist housing, cable and hook. The crane hangs overhead, so the colliders matter mainly for camera fade and shots.",
+        "shells": [
+          {
+            "node": "scifi_cargo_crane_4m_col_00",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              1.2,
+              -0.0125
+            ],
+            "bounds_size": [
+              4.0,
+              0.56,
+              0.47
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              1.2,
+              -0.0125
+            ],
+            "size": [
+              4.0,
+              0.56,
+              0.47
+            ]
+          },
+          {
+            "node": "scifi_cargo_crane_4m_col_01",
+            "convex": true,
+            "bounds_center": [
+              0.15,
+              0.46,
+              0.0
+            ],
+            "bounds_size": [
+              0.9,
+              0.92,
+              0.545
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                -0.27,
+                0.57,
+                0.2475
+              ],
+              [
+                -0.3,
+                0.57,
+                0.2175
+              ],
+              [
+                -0.27,
+                0.54,
+                0.2175
+              ],
+              [
+                0.57,
+                0.57,
+                0.2475
+              ],
+              [
+                0.57,
+                0.54,
+                0.2175
+              ],
+              [
+                0.6,
+                0.57,
+                0.2175
+              ],
+              [
+                -0.3,
+                0.57,
+                -0.2425
+              ],
+              [
+                -0.27,
+                0.57,
+                -0.2725
+              ],
+              [
+                -0.27,
+                0.54,
+                -0.2425
+              ],
+              [
+                0.57,
+                0.57,
+                -0.2725
+              ],
+              [
+                0.6,
+                0.57,
+                -0.2425
+              ],
+              [
+                0.57,
+                0.54,
+                -0.2425
+              ],
+              [
+                -0.3,
+                0.89,
+                0.2175
+              ],
+              [
+                -0.27,
+                0.89,
+                0.2475
+              ],
+              [
+                -0.27,
+                0.92,
+                0.2175
+              ],
+              [
+                0.57,
+                0.89,
+                0.2475
+              ],
+              [
+                0.6,
+                0.89,
+                0.2175
+              ],
+              [
+                0.57,
+                0.92,
+                0.2175
+              ],
+              [
+                -0.3,
+                0.89,
+                -0.2425
+              ],
+              [
+                -0.27,
+                0.92,
+                -0.2425
+              ],
+              [
+                -0.27,
+                0.89,
+                -0.2725
+              ],
+              [
+                0.6,
+                0.89,
+                -0.2425
+              ],
+              [
+                0.57,
+                0.89,
+                -0.2725
+              ],
+              [
+                0.57,
+                0.92,
+                -0.2425
+              ],
+              [
+                -0.3,
+                0.64,
+                0.2595
+              ],
+              [
+                0.6,
+                0.64,
+                0.2595
+              ],
+              [
+                -0.3,
+                0.72,
+                0.2595
+              ],
+              [
+                0.6,
+                0.72,
+                0.2595
+              ],
+              [
+                -0.172,
+                0.568,
+                0.2725
+              ],
+              [
+                -0.172,
+                0.612,
+                0.2725
+              ],
+              [
+                0.472,
+                0.568,
+                0.2725
+              ],
+              [
+                0.472,
+                0.612,
+                0.2725
+              ],
+              [
+                0.12,
+                0.0741,
+                0.0841
+              ],
+              [
+                0.12,
+                0.0357,
+                0.0641
+              ],
+              [
+                0.12,
+                0.0094,
+                0.0298
+              ],
+              [
+                0.12,
+                0.0,
+                -0.0125
+              ],
+              [
+                0.12,
+                0.0094,
+                -0.0548
+              ],
+              [
+                0.12,
+                0.0357,
+                -0.0891
+              ],
+              [
+                0.12,
+                0.0741,
+                -0.1091
+              ],
+              [
+                0.18,
+                0.0741,
+                0.0841
+              ],
+              [
+                0.18,
+                0.0357,
+                0.0641
+              ],
+              [
+                0.18,
+                0.0094,
+                0.0298
+              ],
+              [
+                0.18,
+                0.0,
+                -0.0125
+              ],
+              [
+                0.18,
+                0.0094,
+                -0.0548
+              ],
+              [
+                0.18,
+                0.0357,
+                -0.0891
+              ],
+              [
+                0.18,
+                0.0741,
+                -0.1091
+              ]
+            ]
+          }
+        ]
+      },
+      "desc": "Overhead I-beam crane rail, 4 m along X: hull top and bottom flanges around a hull web, paired gunmetal web stiffeners (one on each side of the web), amber hazard dashes on the web front, and a hoist trolley with two gunmetal hanger plates, four gunmetal wheels on the lower flange, a hull hoist housing with an amber front band and two gunmetal ribs, a cable, an amber hook block and a gunmetal hook.",
+      "occlusion_fade": "tagged: fade this single opaque mesh (and its collider) when it sits between the camera and the bay; not tested with any fade shader"
+    },
+    {
+      "name": "scifi_cargo_container",
+      "files": [
+        "glb/scifi_cargo_container.glb",
+        "fbx/scifi_cargo_container.fbx"
+      ],
+      "tris": 1440,
+      "tri_cap": 2500,
+      "category": "Props",
+      "size_m_width_height_depth": [
+        1.25,
+        1.31,
+        2.443
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "GLB +Z, raw FBX -Z (Y-up): the door end",
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "one solid box over the container, castings, ribs and door hardware.",
+        "shells": [
+          {
+            "node": "scifi_cargo_container_col_00",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.655,
+              0.0
+            ],
+            "bounds_size": [
+              1.25,
+              1.31,
+              2.443
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              0.655,
+              0.0
+            ],
+            "size": [
+              1.25,
+              1.31,
+              2.443
+            ]
+          }
+        ]
+      },
+      "desc": "Armoured shipping container: a chamfered hull body standing on four gunmetal corner lock castings, four matching castings on top, gunmetal bottom and top side rails, nine vertical gunmetal ribs and two amber marker plates on each long side, three gunmetal roof stiffeners, a door end with two hull door leaves, four gunmetal lock rods with end brackets and an amber stripe on each leaf, and two gunmetal ribs on the rear end."
+    },
+    {
+      "name": "scifi_cargo_hover_pallet",
+      "files": [
+        "glb/scifi_cargo_hover_pallet.glb",
+        "fbx/scifi_cargo_hover_pallet.fbx"
+      ],
+      "tris": 1184,
+      "tri_cap": 2500,
+      "category": "Props",
+      "size_m_width_height_depth": [
+        1.6,
+        0.3185,
+        1.32
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "none (front and back edges are the same)",
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "one solid box over the thruster pods, deck, bumpers and rails (the space between the thruster pods is filled).",
+        "shells": [
+          {
+            "node": "scifi_cargo_hover_pallet_col_00",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.1593,
+              0.0
+            ],
+            "bounds_size": [
+              1.6,
+              0.3185,
+              1.32
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              0.1593,
+              0.0
+            ],
+            "size": [
+              1.6,
+              0.3185,
+              1.32
+            ]
+          }
+        ]
+      },
+      "desc": "Low-profile cargo sled: a hull deck slab on four round gunmetal thruster pods, each with an amber band, gunmetal bumpers and amber deck edge stripes along the front and back edges, three gunmetal grip strips along the deck, and a gunmetal tie-down rail on three posts along each of the front and back edges."
+    },
+    {
+      "name": "scifi_cargo_drum_rack",
+      "files": [
+        "glb/scifi_cargo_drum_rack.glb",
+        "fbx/scifi_cargo_drum_rack.fbx"
+      ],
+      "tris": 2384,
+      "tri_cap": 2500,
+      "category": "Props",
+      "size_m_width_height_depth": [
+        1.76,
+        1.06,
+        0.76
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "none (front and back are the same)",
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "one solid box over the pallet, drums and frame (the gaps between the drums are filled).",
+        "shells": [
+          {
+            "node": "scifi_cargo_drum_rack_col_00",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.53,
+              0.0
+            ],
+            "bounds_size": [
+              1.76,
+              1.06,
+              0.76
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              0.53,
+              0.0
+            ],
+            "size": [
+              1.76,
+              1.06,
+              0.76
+            ]
+          }
+        ]
+      },
+      "desc": "Steel-frame pallet with three drums: three gunmetal skids under a hull pallet deck, three hull drums each with two gunmetal hoops, an amber content band, a gunmetal top rim, an amber pressure cap and a small gunmetal vent stub, and a gunmetal frame of eight posts (four corners and two between the drums on each long side) under a rectangular top rail."
+    },
+    {
+      "name": "scifi_cargo_bollard",
+      "files": [
+        "glb/scifi_cargo_bollard.glb",
+        "fbx/scifi_cargo_bollard.fbx"
+      ],
+      "tris": 524,
+      "tri_cap": 2500,
+      "category": "Props",
+      "size_m_width_height_depth": [
+        1.56,
+        0.98,
+        0.52
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "GLB +Z, raw FBX -Z (Y-up): the side toward which the post tops slope down",
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "one solid box over the base plate, both posts and the guard rails (the space between the posts is filled).",
+        "shells": [
+          {
+            "node": "scifi_cargo_bollard_col_00",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.49,
+              0.0
+            ],
+            "bounds_size": [
+              1.56,
+              0.98,
+              0.52
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              0.49,
+              0.0
+            ],
+            "size": [
+              1.56,
+              0.98,
+              0.52
+            ]
+          }
+        ]
+      },
+      "desc": "Safety bollard pair on a shared base: a gunmetal base plate with a gunmetal shoe and four bolt heads under each post, two tapered hull posts with a top that slopes down toward the front and a wide amber hazard band, and two gunmetal guard rails running between the posts (one low, one high)."
+    },
+    {
+      "name": "scifi_cargo_terminal",
+      "files": [
+        "glb/scifi_cargo_terminal.glb",
+        "fbx/scifi_cargo_terminal.fbx"
+      ],
+      "tris": 464,
+      "tri_cap": 2500,
+      "category": "Props",
+      "size_m_width_height_depth": [
+        0.6,
+        1.493,
+        0.6066
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "GLB +Z, raw FBX -Z (Y-up): the keypad and screen side",
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "one box over the plinth and pedestal, one convex hull over the keypad deck, neck, monitor housing and hood.",
+        "shells": [
+          {
+            "node": "scifi_cargo_terminal_col_00",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.44,
+              -0.0433
+            ],
+            "bounds_size": [
+              0.6,
+              0.88,
+              0.52
+            ],
+            "type": "box",
+            "center": [
+              0.0,
+              0.44,
+              -0.0433
+            ],
+            "size": [
+              0.6,
+              0.88,
+              0.52
+            ]
+          },
+          {
+            "node": "scifi_cargo_terminal_col_01",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              1.1865,
+              0.001
+            ],
+            "bounds_size": [
+              0.574,
+              0.613,
+              0.6046
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                -0.25,
+                0.88,
+                0.1367
+              ],
+              [
+                -0.23,
+                0.88,
+                0.1567
+              ],
+              [
+                0.23,
+                0.88,
+                0.1567
+              ],
+              [
+                0.25,
+                0.88,
+                0.1367
+              ],
+              [
+                -0.25,
+                0.88,
+                -0.2433
+              ],
+              [
+                -0.23,
+                0.88,
+                -0.2633
+              ],
+              [
+                0.25,
+                0.88,
+                -0.2433
+              ],
+              [
+                0.23,
+                0.88,
+                -0.2633
+              ],
+              [
+                0.0,
+                1.02,
+                -0.3013
+              ],
+              [
+                -0.24,
+                0.8809,
+                0.2898
+              ],
+              [
+                0.24,
+                0.8809,
+                0.2898
+              ],
+              [
+                -0.24,
+                0.9142,
+                0.3033
+              ],
+              [
+                0.24,
+                0.9142,
+                0.3033
+              ],
+              [
+                -0.27,
+                1.3987,
+                -0.1652
+              ],
+              [
+                0.27,
+                1.3987,
+                -0.1652
+              ],
+              [
+                -0.28,
+                1.4413,
+                -0.1145
+              ],
+              [
+                0.28,
+                1.4413,
+                -0.1145
+              ],
+              [
+                -0.28,
+                1.4582,
+                0.088
+              ],
+              [
+                0.28,
+                1.4582,
+                0.088
+              ],
+              [
+                -0.28,
+                1.493,
+                0.0787
+              ],
+              [
+                0.28,
+                1.493,
+                0.0787
+              ],
+              [
+                -0.287,
+                1.0906,
+                -0.0206
+              ],
+              [
+                -0.287,
+                1.4094,
+                -0.106
+              ],
+              [
+                -0.287,
+                1.1372,
+                0.1533
+              ],
+              [
+                -0.287,
+                1.456,
+                0.0679
+              ],
+              [
+                0.287,
+                1.0906,
+                -0.0206
+              ],
+              [
+                0.287,
+                1.4094,
+                -0.106
+              ],
+              [
+                0.287,
+                1.1372,
+                0.1533
+              ],
+              [
+                0.287,
+                1.456,
+                0.0679
+              ],
+              [
+                0.0107,
+                1.45,
+                -0.1291
+              ],
+              [
+                -0.0107,
+                1.45,
+                -0.1291
+              ]
+            ]
+          }
+        ]
+      },
+      "desc": "Freight manifest kiosk: a gunmetal plinth, a hull pedestal with side ribs, an amber front stripe, a printout slot and a rear cable conduit, a keypad deck tilted 22° carrying staggered rows of hull keys (two amber), a short neck, and a gunmetal monitor housing tilted back 15° with an amber screen, a hull hood (top visor and two cheeks) and an amber beacon on top."
+    },
+    {
+      "name": "scifi_cargo_ramp",
+      "files": [
+        "glb/scifi_cargo_ramp.glb",
+        "fbx/scifi_cargo_ramp.fbx"
+      ],
+      "tris": 252,
+      "tri_cap": 2500,
+      "category": "Props",
+      "size_m_width_height_depth": [
+        1.6,
+        0.4,
+        2.001
+      ],
+      "materials": [
+        "Accent",
+        "Primary",
+        "Secondary"
+      ],
+      "pivot": "bottom_centre (0,0,0)",
+      "front": "GLB +Z, raw FBX -Z (Y-up): the low entry end",
+      "collider": {
+        "frame": "glTF axes, x right, y up, z toward the GLB front, metres",
+        "behaviour": "one convex wedge over the sloped deck (top at the anti-slip rib tops, a walkable slope of about 7.4 deg) and one convex wedge over each side curb rail.",
+        "shells": [
+          {
+            "node": "scifi_cargo_ramp_col_00",
+            "convex": true,
+            "bounds_center": [
+              0.0,
+              0.162,
+              0.0005
+            ],
+            "bounds_size": [
+              1.4,
+              0.324,
+              2.0
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                -0.7,
+                0.0,
+                1.0005
+              ],
+              [
+                -0.7,
+                0.0,
+                -0.9995
+              ],
+              [
+                -0.7,
+                0.324,
+                -0.9995
+              ],
+              [
+                -0.7,
+                0.064,
+                1.0005
+              ],
+              [
+                0.7,
+                0.0,
+                1.0005
+              ],
+              [
+                0.7,
+                0.0,
+                -0.9995
+              ],
+              [
+                0.7,
+                0.324,
+                -0.9995
+              ],
+              [
+                0.7,
+                0.064,
+                1.0005
+              ]
+            ]
+          },
+          {
+            "node": "scifi_cargo_ramp_col_01",
+            "convex": true,
+            "bounds_center": [
+              0.75,
+              0.2,
+              0.0005
+            ],
+            "bounds_size": [
+              0.1,
+              0.4,
+              2.0
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                0.7,
+                0.0,
+                1.0005
+              ],
+              [
+                0.7,
+                0.0,
+                -0.9995
+              ],
+              [
+                0.7,
+                0.4,
+                -0.9995
+              ],
+              [
+                0.7,
+                0.14,
+                1.0005
+              ],
+              [
+                0.8,
+                0.0,
+                1.0005
+              ],
+              [
+                0.8,
+                0.0,
+                -0.9995
+              ],
+              [
+                0.8,
+                0.4,
+                -0.9995
+              ],
+              [
+                0.8,
+                0.14,
+                1.0005
+              ]
+            ]
+          },
+          {
+            "node": "scifi_cargo_ramp_col_02",
+            "convex": true,
+            "bounds_center": [
+              -0.75,
+              0.2,
+              0.0005
+            ],
+            "bounds_size": [
+              0.1,
+              0.4,
+              2.0
+            ],
+            "type": "convex_mesh",
+            "vertices": [
+              [
+                -0.8,
+                0.0,
+                1.0005
+              ],
+              [
+                -0.8,
+                0.0,
+                -0.9995
+              ],
+              [
+                -0.8,
+                0.4,
+                -0.9995
+              ],
+              [
+                -0.8,
+                0.14,
+                1.0005
+              ],
+              [
+                -0.7,
+                0.0,
+                1.0005
+              ],
+              [
+                -0.7,
+                0.0,
+                -0.9995
+              ],
+              [
+                -0.7,
+                0.4,
+                -0.9995
+              ],
+              [
+                -0.7,
+                0.14,
+                1.0005
+              ]
+            ]
+          }
+        ]
+      },
+      "desc": "Low-angle loading ramp rising about 7.4° toward the back: a hull sloped deck wedge, ten gunmetal anti-slip ribs spanning the deck width, a gunmetal curb rail on each side with amber dashes on top, an amber toe stripe at the low end, and a gunmetal hinge lip at the high end.",
+      "walkable": "convex sloped deck collider, slope 7.41 deg"
+    }
+  ],
+  "pack_files": [
+    "CONTACT_SHEET.png",
+    "CREDITS.md",
+    "HONEST_LOOK.md",
+    "LICENSE",
+    "MANIFEST.json",
+    "README.md",
+    "VALIDATION.json",
+    "glb/scifi_cargo_bollard.glb",
+    "glb/scifi_cargo_container.glb",
+    "glb/scifi_cargo_crane_4m.glb",
+    "glb/scifi_cargo_drum_rack.glb",
+    "glb/scifi_cargo_floor_4m.glb",
+    "glb/scifi_cargo_hover_pallet.glb",
+    "glb/scifi_cargo_ramp.glb",
+    "glb/scifi_cargo_terminal.glb",
+    "glb/scifi_cargo_wall_4m.glb",
+    "fbx/scifi_cargo_bollard.fbx",
+    "fbx/scifi_cargo_container.fbx",
+    "fbx/scifi_cargo_crane_4m.fbx",
+    "fbx/scifi_cargo_drum_rack.fbx",
+    "fbx/scifi_cargo_floor_4m.fbx",
+    "fbx/scifi_cargo_hover_pallet.fbx",
+    "fbx/scifi_cargo_ramp.fbx",
+    "fbx/scifi_cargo_terminal.fbx",
+    "fbx/scifi_cargo_wall_4m.fbx",
+    "tex/mat_amber_indicator_BaseColor.png",
+    "tex/mat_gunmetal_BaseColor.png",
+    "tex/mat_hull_brushed_BaseColor.png",
+    "SHA256SUMS"
+  ]
+}

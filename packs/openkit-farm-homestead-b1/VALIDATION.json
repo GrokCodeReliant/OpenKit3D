@@ -1,0 +1,189 @@
+{
+ "status": "3D ENGINE HOLD",
+ "unity_test": "not run (pre-engine-test)",
+ "method": "Blender 5.2.1 FBX and glTF importers re-reading the exported files; an independent GLB binary parse; raw FBX vertex read-back; numpy/mathutils measurements",
+ "gates": {
+  "farm_fence_4m": {
+   "checks": {
+    "tris_within_cap_fbx_glb": true,
+    "material_slots_<=3_named": true,
+    "pivot_and_ground_contact": true,
+    "fbx_glb_agree": true,
+    "uv_present": true,
+    "flat_shaded": true,
+    "glb_closed_edges": true,
+    "glb_no_inward_parts": true,
+    "glb_no_degenerate_tris": true,
+    "glb_no_coplanar_same_facing_overlaps": true,
+    "glb_no_images": true,
+    "raw_fbx_points_equal_glb_turned_180": true,
+    "no_floating_parts": true,
+    "collider_matches_visual_size": true,
+    "module_is_4m_grid_size": true,
+    "tiles_at_4m_without_intersections": true,
+    "front_feature_on_glb_plus_z": true
+   },
+   "measured_geometry": "PASS"
+  },
+  "farm_hay_wagon": {
+   "checks": {
+    "tris_within_cap_fbx_glb": true,
+    "material_slots_<=3_named": true,
+    "pivot_and_ground_contact": true,
+    "fbx_glb_agree": true,
+    "uv_present": true,
+    "flat_shaded": true,
+    "glb_closed_edges": true,
+    "glb_no_inward_parts": true,
+    "glb_no_degenerate_tris": true,
+    "glb_no_coplanar_same_facing_overlaps": true,
+    "glb_no_images": true,
+    "raw_fbx_points_equal_glb_turned_180": true,
+    "no_floating_parts": true,
+    "collider_matches_visual_size": true,
+    "front_feature_on_glb_plus_z": true,
+    "wheels_6_spokes_30deg_offset": true
+   },
+   "measured_geometry": "PASS"
+  },
+  "farm_hay_bales": {
+   "checks": {
+    "tris_within_cap_fbx_glb": true,
+    "material_slots_<=3_named": true,
+    "pivot_and_ground_contact": true,
+    "fbx_glb_agree": true,
+    "uv_present": true,
+    "flat_shaded": true,
+    "glb_closed_edges": true,
+    "glb_no_inward_parts": true,
+    "glb_no_degenerate_tris": true,
+    "glb_no_coplanar_same_facing_overlaps": true,
+    "glb_no_images": true,
+    "raw_fbx_points_equal_glb_turned_180": true,
+    "no_floating_parts": true,
+    "collider_matches_visual_size": true,
+    "bale_bands_parallel": true
+   },
+   "measured_geometry": "PASS"
+  },
+  "farm_feed_trough": {
+   "checks": {
+    "tris_within_cap_fbx_glb": true,
+    "material_slots_<=3_named": true,
+    "pivot_and_ground_contact": true,
+    "fbx_glb_agree": true,
+    "uv_present": true,
+    "flat_shaded": true,
+    "glb_closed_edges": true,
+    "glb_no_inward_parts": true,
+    "glb_no_degenerate_tris": true,
+    "glb_no_coplanar_same_facing_overlaps": true,
+    "glb_no_images": true,
+    "raw_fbx_points_equal_glb_turned_180": true,
+    "no_floating_parts": true,
+    "collider_matches_visual_size": true
+   },
+   "measured_geometry": "PASS"
+  },
+  "farm_garden_bed": {
+   "checks": {
+    "tris_within_cap_fbx_glb": true,
+    "material_slots_<=3_named": true,
+    "pivot_and_ground_contact": true,
+    "fbx_glb_agree": true,
+    "uv_present": true,
+    "flat_shaded": true,
+    "glb_closed_edges": true,
+    "glb_no_inward_parts": true,
+    "glb_no_degenerate_tris": true,
+    "glb_no_coplanar_same_facing_overlaps": true,
+    "glb_no_images": true,
+    "raw_fbx_points_equal_glb_turned_180": true,
+    "no_floating_parts": true,
+    "collider_matches_visual_size": true,
+    "front_feature_on_glb_plus_z": true
+   },
+   "measured_geometry": "PASS"
+  },
+  "farm_chicken_coop": {
+   "checks": {
+    "tris_within_cap_fbx_glb": true,
+    "material_slots_<=3_named": true,
+    "pivot_and_ground_contact": true,
+    "fbx_glb_agree": true,
+    "uv_present": true,
+    "flat_shaded": true,
+    "glb_closed_edges": true,
+    "glb_no_inward_parts": true,
+    "glb_no_degenerate_tris": true,
+    "glb_no_coplanar_same_facing_overlaps": true,
+    "glb_no_images": true,
+    "raw_fbx_points_equal_glb_turned_180": true,
+    "no_floating_parts": true,
+    "collider_matches_visual_size": true,
+    "front_feature_on_glb_plus_z": true
+   },
+   "measured_geometry": "PASS"
+  },
+  "farm_stone_well": {
+   "checks": {
+    "tris_within_cap_fbx_glb": true,
+    "material_slots_<=3_named": true,
+    "pivot_and_ground_contact": true,
+    "fbx_glb_agree": true,
+    "uv_present": true,
+    "flat_shaded": true,
+    "glb_closed_edges": true,
+    "glb_no_inward_parts": true,
+    "glb_no_degenerate_tris": true,
+    "glb_no_coplanar_same_facing_overlaps": true,
+    "glb_no_images": true,
+    "raw_fbx_points_equal_glb_turned_180": true,
+    "no_floating_parts": true,
+    "collider_matches_visual_size": true
+   },
+   "measured_geometry": "PASS"
+  },
+  "farm_grain_millstone": {
+   "checks": {
+    "tris_within_cap_fbx_glb": true,
+    "material_slots_<=3_named": true,
+    "pivot_and_ground_contact": true,
+    "fbx_glb_agree": true,
+    "uv_present": true,
+    "flat_shaded": true,
+    "glb_closed_edges": true,
+    "glb_no_inward_parts": true,
+    "glb_no_degenerate_tris": true,
+    "glb_no_coplanar_same_facing_overlaps": true,
+    "glb_no_images": true,
+    "raw_fbx_points_equal_glb_turned_180": true,
+    "no_floating_parts": true,
+    "collider_matches_visual_size": true,
+    "front_feature_on_glb_plus_z": true
+   },
+   "measured_geometry": "PASS"
+  },
+  "farm_dairy_cluster": {
+   "checks": {
+    "tris_within_cap_fbx_glb": true,
+    "material_slots_<=3_named": true,
+    "pivot_and_ground_contact": true,
+    "fbx_glb_agree": true,
+    "uv_present": true,
+    "flat_shaded": true,
+    "glb_closed_edges": true,
+    "glb_no_inward_parts": true,
+    "glb_no_degenerate_tris": true,
+    "glb_no_coplanar_same_facing_overlaps": true,
+    "glb_no_images": true,
+    "raw_fbx_points_equal_glb_turned_180": true,
+    "no_floating_parts": true,
+    "collider_matches_visual_size": true,
+    "front_feature_on_glb_plus_z": true
+   },
+   "measured_geometry": "PASS"
+  }
+ },
+ "all_local_checks_pass": true
+}

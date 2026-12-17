@@ -1,0 +1,186 @@
+{
+ "status": "3D ENGINE HOLD",
+ "unity_test": "not run (pre-engine-test)",
+ "method": "Blender 5.2.1 FBX and glTF importers re-reading the exported files; an independent GLB binary parse; raw FBX vertex read-back; numpy/mathutils measurements",
+ "gates": {
+  "arcane_arch_wall_4m": {
+   "checks": {
+    "tris_within_cap_fbx_glb": true,
+    "material_slots_<=3_named": true,
+    "pivot_and_ground_contact": true,
+    "fbx_glb_agree": true,
+    "uv_present": true,
+    "flat_shaded": true,
+    "glb_closed_edges": true,
+    "glb_parts_face_outward": true,
+    "glb_triangles_have_area": true,
+    "glb_coplanar_parts_kept_apart": true,
+    "glb_materials_are_flat_colours": true,
+    "raw_fbx_points_equal_glb_turned_180": true,
+    "all_parts_connected_to_floor": true,
+    "collider_matches_visual_size": true,
+    "module_is_4m_grid_size": true,
+    "tiles_at_4m_with_clean_seams": true,
+    "all_masonry_joints_are_T_or_L": true
+   },
+   "measured_geometry": "PASS"
+  },
+  "arcane_tile_floor_4m": {
+   "checks": {
+    "tris_within_cap_fbx_glb": true,
+    "material_slots_<=3_named": true,
+    "pivot_and_ground_contact": true,
+    "fbx_glb_agree": true,
+    "uv_present": true,
+    "flat_shaded": true,
+    "glb_closed_edges": true,
+    "glb_parts_face_outward": true,
+    "glb_triangles_have_area": true,
+    "glb_coplanar_parts_kept_apart": true,
+    "glb_materials_are_flat_colours": true,
+    "raw_fbx_points_equal_glb_turned_180": true,
+    "all_parts_connected_to_floor": true,
+    "collider_matches_visual_size": true,
+    "module_is_4m_grid_size": true,
+    "tiles_at_4m_with_clean_seams": true,
+    "walkable_solid_collider_box": true,
+    "all_joints_in_3x3_field_are_T_joints": true
+   },
+   "measured_geometry": "PASS"
+  },
+  "arcane_brass_telescope": {
+   "checks": {
+    "tris_within_cap_fbx_glb": true,
+    "material_slots_<=3_named": true,
+    "pivot_and_ground_contact": true,
+    "fbx_glb_agree": true,
+    "uv_present": true,
+    "flat_shaded": true,
+    "glb_closed_edges": true,
+    "glb_parts_face_outward": true,
+    "glb_triangles_have_area": true,
+    "glb_coplanar_parts_kept_apart": true,
+    "glb_materials_are_flat_colours": true,
+    "raw_fbx_points_equal_glb_turned_180": true,
+    "all_parts_connected_to_floor": true,
+    "collider_matches_visual_size": true
+   },
+   "measured_geometry": "PASS"
+  },
+  "arcane_astrolabe_stand": {
+   "checks": {
+    "tris_within_cap_fbx_glb": true,
+    "material_slots_<=3_named": true,
+    "pivot_and_ground_contact": true,
+    "fbx_glb_agree": true,
+    "uv_present": true,
+    "flat_shaded": true,
+    "glb_closed_edges": true,
+    "glb_parts_face_outward": true,
+    "glb_triangles_have_area": true,
+    "glb_coplanar_parts_kept_apart": true,
+    "glb_materials_are_flat_colours": true,
+    "raw_fbx_points_equal_glb_turned_180": true,
+    "all_parts_connected_to_floor": true,
+    "collider_matches_visual_size": true
+   },
+   "measured_geometry": "PASS"
+  },
+  "arcane_chart_table": {
+   "checks": {
+    "tris_within_cap_fbx_glb": true,
+    "material_slots_<=3_named": true,
+    "pivot_and_ground_contact": true,
+    "fbx_glb_agree": true,
+    "uv_present": true,
+    "flat_shaded": true,
+    "glb_closed_edges": true,
+    "glb_parts_face_outward": true,
+    "glb_triangles_have_area": true,
+    "glb_coplanar_parts_kept_apart": true,
+    "glb_materials_are_flat_colours": true,
+    "raw_fbx_points_equal_glb_turned_180": true,
+    "all_parts_connected_to_floor": true,
+    "collider_matches_visual_size": true
+   },
+   "measured_geometry": "PASS"
+  },
+  "arcane_crystal_pillar": {
+   "checks": {
+    "tris_within_cap_fbx_glb": true,
+    "material_slots_<=3_named": true,
+    "pivot_and_ground_contact": true,
+    "fbx_glb_agree": true,
+    "uv_present": true,
+    "flat_shaded": true,
+    "glb_closed_edges": true,
+    "glb_parts_face_outward": true,
+    "glb_triangles_have_area": true,
+    "glb_coplanar_parts_kept_apart": true,
+    "glb_materials_are_flat_colours": true,
+    "raw_fbx_points_equal_glb_turned_180": true,
+    "all_parts_connected_to_floor": true,
+    "collider_matches_visual_size": true
+   },
+   "measured_geometry": "PASS"
+  },
+  "arcane_codex_stand": {
+   "checks": {
+    "tris_within_cap_fbx_glb": true,
+    "material_slots_<=3_named": true,
+    "pivot_and_ground_contact": true,
+    "fbx_glb_agree": true,
+    "uv_present": true,
+    "flat_shaded": true,
+    "glb_closed_edges": true,
+    "glb_parts_face_outward": true,
+    "glb_triangles_have_area": true,
+    "glb_coplanar_parts_kept_apart": true,
+    "glb_materials_are_flat_colours": true,
+    "raw_fbx_points_equal_glb_turned_180": true,
+    "all_parts_connected_to_floor": true,
+    "collider_matches_visual_size": true
+   },
+   "measured_geometry": "PASS"
+  },
+  "arcane_tome_chest": {
+   "checks": {
+    "tris_within_cap_fbx_glb": true,
+    "material_slots_<=3_named": true,
+    "pivot_and_ground_contact": true,
+    "fbx_glb_agree": true,
+    "uv_present": true,
+    "flat_shaded": true,
+    "glb_closed_edges": true,
+    "glb_parts_face_outward": true,
+    "glb_triangles_have_area": true,
+    "glb_coplanar_parts_kept_apart": true,
+    "glb_materials_are_flat_colours": true,
+    "raw_fbx_points_equal_glb_turned_180": true,
+    "all_parts_connected_to_floor": true,
+    "collider_matches_visual_size": true
+   },
+   "measured_geometry": "PASS"
+  },
+  "arcane_scrying_basin": {
+   "checks": {
+    "tris_within_cap_fbx_glb": true,
+    "material_slots_<=3_named": true,
+    "pivot_and_ground_contact": true,
+    "fbx_glb_agree": true,
+    "uv_present": true,
+    "flat_shaded": true,
+    "glb_closed_edges": true,
+    "glb_parts_face_outward": true,
+    "glb_triangles_have_area": true,
+    "glb_coplanar_parts_kept_apart": true,
+    "glb_materials_are_flat_colours": true,
+    "raw_fbx_points_equal_glb_turned_180": true,
+    "all_parts_connected_to_floor": true,
+    "collider_matches_visual_size": true
+   },
+   "measured_geometry": "PASS"
+  }
+ },
+ "all_local_checks_pass": true
+}
